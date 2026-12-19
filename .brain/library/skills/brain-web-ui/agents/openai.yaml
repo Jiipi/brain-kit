@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Web UI"
+  short_description: "Design and verify web interfaces with browser evidence"
+  default_prompt: "Use $brain-web-ui to handle this work with its focused workflow."

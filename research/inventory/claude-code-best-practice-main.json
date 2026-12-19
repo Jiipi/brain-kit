@@ -1,0 +1,3643 @@
+{
+  "repo": "claude-code-best-practice-main",
+  "snapshotSha256": "0960ef54a7038f17d460b28d4a3a243c860568749e48ba41c1c1f78a86b12800",
+  "files": [
+    {
+      "path": "!/claude-jumping.svg",
+      "size": 2830,
+      "sha256": "610a1abf24df71c340c106400207196524eaa1ecf1ed49011e02742541274450",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/claude-speaking.svg",
+      "size": 5353,
+      "sha256": "5574a5bf20ea2eee54ba2d351515cb8e98851d1a8279ecde4f1eecbf0bb76e08",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/codex-jumping.svg",
+      "size": 6880,
+      "sha256": "e406363c724c85ff7436b79a3fef88f2bc1992bfa2dc15e7f68ba2c368bba51b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/codex-speaking.svg",
+      "size": 11793,
+      "sha256": "6b6886ac759fdeddf3d41c1fbf78f01e1b82bcf648a3bdfee19f33953400ce17",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/gemini-jumping.svg",
+      "size": 8413,
+      "sha256": "64a521f32f299a2ab4d26154a3dbadbe3cbd1c63c9b48ad2e4d65267ff5733d1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/gemini-speaking.svg",
+      "size": 10844,
+      "sha256": "057418839417f7d9ae7fff43d8eb5726f392182e9e6db4ad17e4b4aba5e80ebf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/root/boris-slider.gif",
+      "size": 618376,
+      "sha256": "155377b08fccb645c487ef7d532f0a486f85a100e3f562ad9843a9ffd3e39e0d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/root/boris-slider.psd",
+      "size": 2051560,
+      "sha256": "d5ff8d19873b820935d6e300c07561bb01af514be01237f04873b514c91d0930",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "oversized-data"
+    },
+    {
+      "path": "!/root/github-trending-day.svg",
+      "size": 5222,
+      "sha256": "d56b4a75c6b366847199faa80cc4b543cf1f0d88aeeb243b4df1645a60d8a741",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/root/github-trending.png",
+      "size": 361426,
+      "sha256": "9ad81b69dc72bec111acd3872fd3d92b93d0995f19dfcfa99820eff129f9e164",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/root/supported-claudekit.svg",
+      "size": 344117,
+      "sha256": "32807af7a192906431682efbd3c1e38e9515ef36b6e8b77cb29ed75632df1b6e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/root/supported-disrupt.svg",
+      "size": 16367,
+      "sha256": "7a250f6b2d6393bc6f590fb24f5d09c3df3056d5bd9421ffe1467c625ce0b526",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/root/supported-label.svg",
+      "size": 398,
+      "sha256": "9c1794eeb76953d38f6c5bf126b0fff0b4819e90700d7803c4ff00825941a8c1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/a.svg",
+      "size": 521,
+      "sha256": "ac4c51ae8bc568894e48b316d973244b148a81274b64756f5b3990f881312dab",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/anthropic-academy.svg",
+      "size": 4090,
+      "sha256": "dedcd0c969a1660279599e2df7945b1fc325b26dfead51ba7975b6fb44a80316",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/best-practice.svg",
+      "size": 719,
+      "sha256": "f05e147f5e886668548a253851e1e0870df3cc3b041b10d023739c9f8b2ff9f2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/beta.svg",
+      "size": 691,
+      "sha256": "4d7613e7a8098e446659268f87fec836882de3bbdd7ce61b2b87ddcc693db748",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/billion-dollar-questions.svg",
+      "size": 2893,
+      "sha256": "a06fd4eb7add77b65f52c10b3d00663631a515cb09714123f333f2d8946d04dd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/boris-cherny.svg",
+      "size": 3202,
+      "sha256": "2e58ef2bbc56690cf6612eaa92cda50bdf43c58c40b8a497ae1bd492ff16805c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/c.svg",
+      "size": 489,
+      "sha256": "0cfba3fb41d1c7825fbaefc01cc962216832da06505f0ba2a2104dad696268a2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/cat-wu.svg",
+      "size": 3196,
+      "sha256": "4a0c822c2ea8cb27eb3211554ff63d3bb45e682941682df3e69f4e6657b625a4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/claude-certified-architect.svg",
+      "size": 4105,
+      "sha256": "0813dc3898ed0024ff65511c69b2494317c40dde83e828f953647ab0e45116d8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/claude-community-ambassador.svg",
+      "size": 4108,
+      "sha256": "9bb6032595a34973c41828402c63f97f6f434faf015e753d689a6cb5a24e2a2d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/claude-for-oss.svg",
+      "size": 4092,
+      "sha256": "4debd3af2f78c2c12c230a3dd2a473f1f855e12c4d15f622ca8f045938f831aa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/claude.svg",
+      "size": 3205,
+      "sha256": "4ff3fd0e8916b9db7d30d610988c47165dc3094fccd64aa65167db43078393ff",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/click-badges.svg",
+      "size": 473,
+      "sha256": "f36119675d99b1ded475903c7d8d7e62cbd5c07c752c2a0f6d7e8812c97ab8ca",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/community-davila7.svg",
+      "size": 700,
+      "sha256": "ab17f0075c479c966a6e04f17a0b30b7eada314edd51e83b0bcf2b32c7ff4914",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/community-dex.svg",
+      "size": 688,
+      "sha256": "d26cbbe3ca9e81dbbb99b8c4b2ca9e12ecf255f9b922dbb47020026c0d75bb80",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/community-karpathy.svg",
+      "size": 703,
+      "sha256": "ad900f0ca8aaf611410f25807ea7bec04af5fc68f0701ff84647b711e0d862ba",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/community-matt.svg",
+      "size": 691,
+      "sha256": "3c22c6130feae79a404102d14db166aa1e2a5c1632f79e66032b199ebbe0ed07",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/community-shayan.svg",
+      "size": 697,
+      "sha256": "c9de1a15071ee8f1ecd9cbf8e4ea1c95a861e0d5efc1ebfb299b76257d6e69d6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/community.svg",
+      "size": 706,
+      "sha256": "733ba7a53141bf6569d4cf9ba979d4ccdb4208e96cb5ddc82e04e4e5eb923872",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/developed-by.svg",
+      "size": 4080,
+      "sha256": "a4fcc9984aa5f58c0f9dadd12f59e14b230503cf5e90dc6c1c113944ceef3d5f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/how-to-implement.svg",
+      "size": 730,
+      "sha256": "3e0f1c6e40c5d485bdd4d57c14a9e1258d7a2a6cdcc9e397c91e6862ac7d3298",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/how-to-use-hd.svg",
+      "size": 1363,
+      "sha256": "21c37ebf994bc574661b4a51b0a1b6eb214924b01da16c00f39dac3a842f9cae",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/how-to-use.svg",
+      "size": 708,
+      "sha256": "8b622b69aef374d63acc6bc6a3780cdce310f1a4cbdc6ad696f95de4221e6ef6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/implemented-hd.svg",
+      "size": 1365,
+      "sha256": "908098bc9607226f50331d7a6598646dbf6b5d364182b733bb816f6528881b0b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/implemented.svg",
+      "size": 711,
+      "sha256": "411b618e8e15a2708154aabe2a7cb98e43d4735f7dd96cd3c2f1c29cf48e2306",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/lydia.svg",
+      "size": 3202,
+      "sha256": "49d2a85a3eaea54805dc81f3ee502bd8f92b3c981243aabeafd56f1cb586b9f8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/official.svg",
+      "size": 1356,
+      "sha256": "08cab32e4f6f9641fbc849cf171f122b0ec593879967bab5e29b05689fcc0e3b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/orchestration-workflow-hd.svg",
+      "size": 1399,
+      "sha256": "afb23b7bc61c54809d16fe2d8c10ea86e174e95acf0bcf8b4f34b2b62216e7dd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/orchestration-workflow.svg",
+      "size": 748,
+      "sha256": "25434f10f563222d774bf61d15ca7c1e04cd7f703f0b42901b701eeccae36fcd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/polar.svg",
+      "size": 1552,
+      "sha256": "f4f08e952ee94216f6565482485cd1f1f76db54eaff9c380776aeae4f4de7a18",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/s.svg",
+      "size": 546,
+      "sha256": "00e914dd304653aca3104aed13ba0e7e04b3703352385c39c4e5b9dc02047efd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/sponsor-heart.svg",
+      "size": 768,
+      "sha256": "c72652018bdb8a7a5be1372d453ab45d1e550511c6b121332063c6f18ca7f602",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/thariq.svg",
+      "size": 3205,
+      "sha256": "818af43ed4d63e0038b95eb4b39aef2f246e61dd19f3f8d61261fa43d8340876",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/video.svg",
+      "size": 694,
+      "sha256": "74c2535f2c244cdce61b1eab1c942174ca4adebdcf6dc44728f6a09c2b7608af",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/tags/whatsapp-claude-pakistan.svg",
+      "size": 1782,
+      "sha256": "e637d508b76b0175837bbaec17cf890b45c68f1ea3f028e6feb0e14c69329d52",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/thumbnail/50k-stars.html",
+      "size": 14168,
+      "sha256": "639d46cdec8f4abcedf45be7e59a64ef24390662254b0f2cbeba842287369cd9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "!/thumbnail/daily-workflows.html",
+      "size": 9459,
+      "sha256": "4947b8a430cf2444a9d13e3b51b6a491edd82fcfa1949fa2f4c8fd5399a5a05b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "!/thumbnail/presentation-1.png",
+      "size": 408998,
+      "sha256": "896a56649fb8ca4778d657c38a718839868c4b2364e3e688a5a091bfa9aa8c48",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/thumbnail/video-1.png",
+      "size": 278399,
+      "sha256": "b9514ba4c294ad7a9428607e37d0cddc7f24fe70605895f2f052062f6662df2c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/thumbnail/video-2.png",
+      "size": 367053,
+      "sha256": "c50267659abe2a50d671cd42f943b0d1712a6310a6216da934c635495f0646ba",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "!/thumbnail/video.psd",
+      "size": 5369899,
+      "sha256": "a02de513008de02959c358edfff962a8b28b5faa842c6750498a4386b3d7483f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "oversized-data"
+    },
+    {
+      "path": "!/video-presentation-transcript/1-video-workflow.html",
+      "size": 35426,
+      "sha256": "7cba9343185dbf49d9759cacdade3374a75061cb216a371e2f7b47a7b68a9faa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "!/video-presentation-transcript/1-video-workflow.md",
+      "size": 4556,
+      "sha256": "c3f2e34dba6b217beaf1813dff337f74cb4d6914d780982cdd5693fd61439ad2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/.gitignore",
+      "size": 107,
+      "sha256": "68698b4d9827198b7e842ee7085187c8f19e70a2a05d4a8e40eda6dce2a462b2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agent-memory/weather-agent/MEMORY.md",
+      "size": 788,
+      "sha256": "d845fc66e620392fe9cee94a35459434d6fbdb8a9e715c0f41fefcf243caeaa7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agent-memory/weather-agent/readings.md",
+      "size": 552,
+      "sha256": "538326d1a407132d8df4a11462fdbab29ff1229cafda53ba1afc0b2a32664da0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/development-workflows-research-agent.md",
+      "size": 4282,
+      "sha256": "78f37178ee3bedfbd9f931afc3d2fc5c769461248484fe3634ed5cd3a6b70bd2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/presentation-claude-code.md",
+      "size": 27511,
+      "sha256": "77b07da331f77d534e3008943b1f06124874c312a61dfc7791aa0cd13be4f03b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/presentation-claude-gemini.md",
+      "size": 67213,
+      "sha256": "4a0b456e47a227a5af3f325b550b7ae3d89d2dfd449ef1ddf8c48e0e3a6c7d06",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/presentation-vibe-coding.md",
+      "size": 8860,
+      "sha256": "fcd51a7070df65bc1dc333d8a42d0677330ee8e457c3e21c5125077e2db59f13",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/time-agent.md",
+      "size": 934,
+      "sha256": "2403e94c7b94051bbea9fe61a7eb707637e66827a1e2d4e60739deb490d46e9f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/weather-agent.md",
+      "size": 3259,
+      "sha256": "3fa40ad12d5041ab613d09b789be05f6c3055f948bb4d337487ed35ed723f27e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/workflows/best-practice/workflow-claude-commands-agent.md",
+      "size": 3617,
+      "sha256": "8afe4df1f85c2ee54422e2841b91b83b46769cbc136657c36dcf3d60b20d6705",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/workflows/best-practice/workflow-claude-settings-agent.md",
+      "size": 9669,
+      "sha256": "8c69c10d72e1b12f22e85e2f5da2adfb66fe4d698d37489e238f8048ba616013",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/workflows/best-practice/workflow-claude-skills-agent.md",
+      "size": 3741,
+      "sha256": "57519b507f5b9f553f99022b9ec01419dc3a3e62b01326ed2daffca18e72d04c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/workflows/best-practice/workflow-claude-subagents-agent.md",
+      "size": 3229,
+      "sha256": "57d9fe1acc69d52b16019ab5864d364d63bbf7c4a8878b3807c5f63957e8ad08",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/agents/workflows/best-practice/workflow-concepts-agent.md",
+      "size": 7132,
+      "sha256": "b02e8aa734bd6338b2dd9f5617e710832b90f66908ae2d9e4684e86087f4f2e6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/time-command.md",
+      "size": 600,
+      "sha256": "803df4e451d79a56827376f6161387206c92f9fdb924d0926c9adb7c3050cfb7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/weather-orchestrator.md",
+      "size": 2069,
+      "sha256": "7607d1f05d759651c4e31b5b3cc905c3b4a95a6d4a5850251f4a34cd9274dfcd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/agent-collections.md",
+      "size": 6579,
+      "sha256": "05250701d35e46aceab1d45aeacd36945e7239ed36e817de0289261e4e780995",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/best-practice/workflow-claude-commands.md",
+      "size": 7148,
+      "sha256": "6404207c19db72afbf07912c5d4bb2e166c2e6c5e470c3bc5c2f2992fe20c6c8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/best-practice/workflow-claude-settings.md",
+      "size": 15685,
+      "sha256": "818e5e1661cf067db2f0e45a5b85ef5065aa80d76fd32c5346a14ef37ebe7613",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/best-practice/workflow-claude-skills.md",
+      "size": 6919,
+      "sha256": "781a6dad0738e331f740dbdba48923b538e830c445ffab6455b69bee8b9fd399",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/best-practice/workflow-claude-subagents.md",
+      "size": 6520,
+      "sha256": "3bd0c2caed095cd2ccb245c434b989c5fc6f332747903ae86d4a3b9b5fcf5694",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/best-practice/workflow-concepts.md",
+      "size": 13392,
+      "sha256": "4c912b61933aaa5b3960a0dfb996abcfef3d2519261135de6534dda9bd8d965b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/development-workflows.md",
+      "size": 14485,
+      "sha256": "dec867346454acde0051e40dc8419eb9166af990c6b7da3e092c12f56138cd93",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/commands/workflows/skill-collections.md",
+      "size": 6826,
+      "sha256": "5b9d778644f094fc3e1c64ce5835cb617cfbc0ada0630e79ea8be8037037f942",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/hooks/config/hooks-config.json",
+      "size": 1126,
+      "sha256": "323ca71ba57988a981bf12d912f368963ddff65edd8fe49a12c883a5850831ef",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/hooks/HOOKS-README.md",
+      "size": 34297,
+      "sha256": "331d5dc12fc71f5f1a1635f892b263033f710e226edd46a109fab144c9248c4a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/hooks/scripts/hooks.py",
+      "size": 17747,
+      "sha256": "ff09777bea9d55465bf3e4e5c15a774e6cc59dd17d8116e939d12bdce22c95ab",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_permissionrequest/agent_permissionrequest.mp3",
+      "size": 48001,
+      "sha256": "278220e3cbed998e6f3346715b525c2530e10202e1e3c49413a5f218966ab8dc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_permissionrequest/agent_permissionrequest.wav",
+      "size": 172878,
+      "sha256": "fe4ca9aeb41bdaffa2cecf4fb975125d298bc9d3c5375ae4c579223031e8eeb8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_posttooluse/agent_posttooluse.mp3",
+      "size": 42986,
+      "sha256": "047bbc3e1e58247ced10b98fdda86b8295d76d13b02a7229323b4f8a35c26abc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_posttooluse/agent_posttooluse.wav",
+      "size": 290382,
+      "sha256": "f97b54a3a30b78f16a79618a907865342e094df4a8eb12c321ac94d1c5400345",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_posttoolusefailure/agent_posttoolusefailure.mp3",
+      "size": 48001,
+      "sha256": "a0e8e763b814102bb76acb2dcd7cd467bea508fa65859bf388f68919f313f3cd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_posttoolusefailure/agent_posttoolusefailure.wav",
+      "size": 172878,
+      "sha256": "5b762f12785b264d421e7096c69ee9e511625eec66f5868362256a7ab639dc04",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_pretooluse/agent_pretooluse.mp3",
+      "size": 44240,
+      "sha256": "552deaf6d1058c855344bcaf62a06cba07a3dc5112af3e2b3ab84ad363f148f9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_pretooluse/agent_pretooluse.wav",
+      "size": 304206,
+      "sha256": "eddab6cfd571cef4f403a9880af901069daff0ac7ead2ea045772213346d28a8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_stop/agent_stop.mp3",
+      "size": 44240,
+      "sha256": "9db5f608844801e020c545296ac6b5bebbf2e1c159b93a723a3a1f0d236661a0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_stop/agent_stop.wav",
+      "size": 304206,
+      "sha256": "a1d2c6020bd47730f1b312b3325d9d0cbd3dbce2eba8241dd2734db0b4de07ee",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_subagentstop/agent_subagentstop.mp3",
+      "size": 48001,
+      "sha256": "73910254d5629a5ebd036669f39295f74ed569747a05ad5064ec9d9ae0aa81ae",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/agent_subagentstop/agent_subagentstop.wav",
+      "size": 172878,
+      "sha256": "372a5cd8a04e364c8cb1c5a8bcc6caac25a5c8755049a443b0ed377cb79ec137",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/configchange/configchange.mp3",
+      "size": 40478,
+      "sha256": "57e84a9d60644c5264943bf3168cc9df9bd3311383ed3dc5608011ae5fca0ef9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/configchange/configchange.wav",
+      "size": 131406,
+      "sha256": "11353cd2a00bb9000681cd7dfa0e7ad914a3aaddd4c284b000f79961682b06c7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/cwdchanged/cwdchanged.mp3",
+      "size": 63047,
+      "sha256": "410f097263f08ac86b79120d8224f35dc1c67c5492d47bf26a3f6ebb9f550e69",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/cwdchanged/cwdchanged.wav",
+      "size": 152142,
+      "sha256": "a29e9fce4d9b6dbd2d7c97761654efd36a8d072f78da220e6099df96d8bdc00d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/elicitation/elicitation.mp3",
+      "size": 55524,
+      "sha256": "f4cf25aeae29a2ca10d1b1213414ee48cd366556792e1932825ebe00b09bb7a1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/elicitation/elicitation.wav",
+      "size": 110670,
+      "sha256": "3b43039706a346ad27b278b724a76609054f07ab1055d9b5a246b91cbcceff83",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/elicitationresult/elicitationresult.mp3",
+      "size": 62211,
+      "sha256": "b69ff7fe7467af8089c316f479f9b3b3c7f57be6559cbf27cbbd5387080d7e2c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/elicitationresult/elicitationresult.wav",
+      "size": 147534,
+      "sha256": "129de3893991e53409e98c23cb7159c571cca62d8d166e47dde8a19630c9a0f2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/filechanged/filechanged.mp3",
+      "size": 52598,
+      "sha256": "ad3505a935197af2e44e30e466e4af82859c6a0668754fa3ca111f9d762e3890",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/filechanged/filechanged.wav",
+      "size": 94542,
+      "sha256": "c3fd4a8516cadb2a4a3f5963f36d4f8a2003c1728f11a7b2cf8e1e1a2ec84790",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/instructionsloaded/instructionsloaded.mp3",
+      "size": 51763,
+      "sha256": "bb034c9c4014fb8fc82cdf7ad8e5d25524f0c7dc0bc10ce12e56330f83426624",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/instructionsloaded/instructionsloaded.wav",
+      "size": 193614,
+      "sha256": "d91f54f61202a8105101602b447fe4ff615673a5a3f9bc962379f497943c60c4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/messagedisplay/messagedisplay.mp3",
+      "size": 11592,
+      "sha256": "85a1f0e61fd5ce4ff33cb76c089efec5e42f3f3df4d31bf677ca10d9a8ea9ec9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/messagedisplay/messagedisplay.wav",
+      "size": 37626,
+      "sha256": "6bb11f910bff6c373dcf6793f61250a2cc9fda1cbd43dbbd5a98e09c59f91a1c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/notification/notification.mp3",
+      "size": 30138,
+      "sha256": "d808bf26292d13314d42ca10aefed83119b92a4e2f34cd4343b8d7e215d38110",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/notification/notification.wav",
+      "size": 165966,
+      "sha256": "87047996aa547791edb5614f7ec376676918e28fccbcc21115097971248c1263",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/permissiondenied/permissiondenied.mp3",
+      "size": 63047,
+      "sha256": "fdd687755df8ba76a446da4be8942044e7fe469ef4c68f71ba6e58fb4708ecea",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/permissiondenied/permissiondenied.wav",
+      "size": 152142,
+      "sha256": "e20aa1aaa77fdd32bd5bb2a6b0df4d6a8c983b5d555f089ce32b5b9994bf3e80",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/permissionrequest/permissionrequest.mp3",
+      "size": 40491,
+      "sha256": "0adab6e346359c593c31341d31ba49c49b283dbcd1d98f2ca7f652f661a2c121",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/permissionrequest/permissionrequest.wav",
+      "size": 131406,
+      "sha256": "c3701a3d30eb084b3c1997642a91288a50231bf1ec72f1df7cf19fbf994c9f55",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/postcompact/postcompact.mp3",
+      "size": 55942,
+      "sha256": "517f825acef44cc6a9629d53c856bdd5bfebfe364c38c95c652828f9fad661fb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/postcompact/postcompact.wav",
+      "size": 112974,
+      "sha256": "ddd66eee08b17549376806b8931db8d83183049b1a901b979c49d5afa88e016a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/posttoolbatch/posttoolbatch.mp3",
+      "size": 5325,
+      "sha256": "d1797e72de1052e0f7bf82312c15d2b676eaebac7a64683378366c64d903977b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/posttoolbatch/posttoolbatch.wav",
+      "size": 21074,
+      "sha256": "816a022dfa7c316c6ff99fb6543d0d9f9df211405d9f66d2de51a649d397dcc1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/posttooluse/posttooluse.mp3",
+      "size": 18852,
+      "sha256": "1c5cfa404241e52c11d7292b5e970b3b9b488dfc83cddc902b9f347cca236013",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/posttooluse/posttooluse.wav",
+      "size": 35358,
+      "sha256": "7a2ba6c3ff78fb18235b69cdf23bd59f515fbeb92397c6f3ebb7b36c67dac325",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/posttoolusefailure/posttoolusefailure.mp3",
+      "size": 56359,
+      "sha256": "a5325bd9dcdcfd968e92a83db8329be6435215533f692ca12f2747c260f57920",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/posttoolusefailure/posttoolusefailure.wav",
+      "size": 115278,
+      "sha256": "ead13794943275c938ee56d5ac00e1bca11f1331ba4653d4ed995c770f6fb7b1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/precompact/precompact.mp3",
+      "size": 55524,
+      "sha256": "9b0534cf85b926c2fc7b3b17bc604069d680e49b8fa2f47c925041981aab003b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/precompact/precompact.wav",
+      "size": 110670,
+      "sha256": "b1d1550876256171ea2872d8fd3993b5ed61932835e0cf4eb497e8bd6403eefa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/pretooluse/pretooluse-git-committing.mp3",
+      "size": 23868,
+      "sha256": "6600c45ed66fa50b0ce6dbeda6f93f4780fc538fa237169b75d3aa971f3b25a1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/pretooluse/pretooluse-git-committing.wav",
+      "size": 131406,
+      "sha256": "a67072889fe9d2676a8f7a08077a58a066c10f2b6b2afe0fa867c255963a047b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/pretooluse/pretooluse.mp3",
+      "size": 16896,
+      "sha256": "e61d0f6c65f42b213f90610192f60875ead0139f7e43cb777a4db152c6d44774",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/pretooluse/pretooluse.wav",
+      "size": 101454,
+      "sha256": "0b49f9c713efc1312a08fecd6e18c3cac7a255ac3818216ad76e14fd70dc9b7d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/sessionend/sessionend.mp3",
+      "size": 26794,
+      "sha256": "62b59c0c192241aea0344e32fdc3bea10ab89197afe8304a9207d030aa925edb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/sessionend/sessionend.wav",
+      "size": 147534,
+      "sha256": "72495fa073971d796d001e771f774154981b8543743b6b33d8494180622854bc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/sessionstart/sessionstart.mp3",
+      "size": 29720,
+      "sha256": "688979f610ecf40e51664bf22756b462ea09b17c26332afa35e96ccd184282aa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/sessionstart/sessionstart.wav",
+      "size": 163662,
+      "sha256": "ffc10eadeb64c495c49cd50b54499f234adb52eb519912414dc639f686ed79e6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/setup/Setup.mp3",
+      "size": 28775,
+      "sha256": "ac0713300dd8ea422f85a6e11d4900d5813a27bb72c50091fb3d395463746e8c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/setup/Setup.wav",
+      "size": 66894,
+      "sha256": "50069a1b6f08b226a96df2d132efa06ab8f192ab5c753a454e8530ce5894ee80",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/stop/stop.mp3",
+      "size": 50090,
+      "sha256": "0171ac41caac6322ff8b4d1234d12c72fa1fc83dc50f999bba6990bbbfe5ab60",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/stop/stop.wav",
+      "size": 80718,
+      "sha256": "10939c1739d68c0763d3cae323919b647c3fa0dac9cd10ed663d8b5dcf8e7808",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/stopfailure/stopfailure.mp3",
+      "size": 56777,
+      "sha256": "0fd383c8d6e2f5e3643db386895b3f5c1f5402544639d1005ca99083cf74211d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/stopfailure/stopfailure.wav",
+      "size": 117582,
+      "sha256": "c8c6ce9ddb666e9d0b098bccdf7faa44a9c1db74a0894c628319841b92f2d592",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/subagentstart/subagentstart.mp3",
+      "size": 61793,
+      "sha256": "58900c1acf65a96f1c024fb066922f9bc559e0ab8ec9b5af35a032bc126c289c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/subagentstart/subagentstart.wav",
+      "size": 145230,
+      "sha256": "c71b97e2e0365341bb7ec19df6160ae371879cbbae50740c60cc14cbb90cf15c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/subagentstop/subagentstop.mp3",
+      "size": 63047,
+      "sha256": "17430e4d17dc16c46960a9110ffc89cffe9bfcae92c3204d5a915a8783577468",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/subagentstop/subagentstop.wav",
+      "size": 152142,
+      "sha256": "3abd77ebaf11d9855d721cb3b02dbe37b6e1963aa68524256d56cd06039ff274",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/taskcompleted/taskcompleted.mp3",
+      "size": 45494,
+      "sha256": "9d6fe88402cf1fcb7d371211d4001ab9c748d23944e17f6844a0d60d8a0bf3e9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/taskcompleted/taskcompleted.wav",
+      "size": 159054,
+      "sha256": "6f59aa473e4de31a8d87f78a1ffd731d5139dab5f9027ed09621b93398eca016",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/taskcreated/taskcreated.mp3",
+      "size": 59285,
+      "sha256": "8bee516af03155171a8057a5601004a793e4cdfa687f1ab486d7391ac5a71469",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/taskcreated/taskcreated.wav",
+      "size": 131406,
+      "sha256": "7cfa92bdb5ab3c0b2495008ba38cbb8dcab7cdff96618eb0bcf47dfecfb0ed19",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/teammateidle/teammateidle.mp3",
+      "size": 36299,
+      "sha256": "f9a3e3677ce8dee3534027aab1be938d17d5928fd4d1c71d3f8b5d2e4746efb1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/teammateidle/teammateidle.wav",
+      "size": 108366,
+      "sha256": "638aacff5f022a3623e9d6bf440df17f774dcfabd780ad82723bd92a90a7f92b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/userpromptexpansion/userpromptexpansion.mp3",
+      "size": 68062,
+      "sha256": "28c0c4302c80a455c7ceeaa8bc0cd0ef7b0d95599b1616663ab69def3f2fd2d1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/userpromptexpansion/userpromptexpansion.wav",
+      "size": 179790,
+      "sha256": "d3b4dc1e70df956479005f7eacc383a76ed44f3397c0e310a8118eaf11e9b0de",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/userpromptsubmit/userpromptsubmit.mp3",
+      "size": 60539,
+      "sha256": "e1273082b782ea11330898ebbc123739044346979ed61bcc80bc883619820cbe",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/userpromptsubmit/userpromptsubmit.wav",
+      "size": 138318,
+      "sha256": "72d67735b2949c7e710b9d72c430d565a1b20531a272928bcf300c9eafa558c4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/worktreecreate/worktreecreate.mp3",
+      "size": 41732,
+      "sha256": "77be1ae180355b525ea064e44df288b8fdb6b252d25a184381828a9ec3c1a4b9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/worktreecreate/worktreecreate.wav",
+      "size": 138318,
+      "sha256": "6c6f2ee7351c38c6642ee0bf28dd9e6e8cd8ac27444002b22f3e2d37a4420961",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/worktreeremove/worktreeremove.mp3",
+      "size": 46748,
+      "sha256": "7a7b1dbfacc6136d4fd9327f42000122e365f732ea156f0aaaf7dca62b5116c8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/hooks/sounds/worktreeremove/worktreeremove.wav",
+      "size": 165966,
+      "sha256": "a3f2ff0d25599938fe0e28121ee1f9a57c428c85c6ef10fbb2768b3bd61924c3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".claude/rules/markdown-docs.md",
+      "size": 956,
+      "sha256": "8a29bb4c5e2f6d029dc89ceb0976865007a5ec681847a50f34b0b9ec1c9c4580",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/rules/presentation.md",
+      "size": 1949,
+      "sha256": "7e9f2f9894d8e3c15e4686f7da132ac805630d40dc71ae41097eca3b11cc88cd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/settings.json",
+      "size": 12061,
+      "sha256": "3d4ede9a1774997328056e704bd75f8a78eac850c6c2acbfc3ec3075939d7c72",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/agent-browser/SKILL.md",
+      "size": 7575,
+      "sha256": "84effb42371bac499123843088fe4304d8b7c5de765722e3ad92cc0f7cc68557",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/presentation/presentation-structure/SKILL.md",
+      "size": 3550,
+      "sha256": "5a39c508680a80592c7af47b3e99355fbd0c8a4e09d2333fac406cd4dfc61f4c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/presentation/presentation-styling/SKILL.md",
+      "size": 3156,
+      "sha256": "919e79acdfd80f006eb76726d9ba470e49bcf7245f849e17551e26a99c9f1b92",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/presentation/vibe-to-agentic-framework/SKILL.md",
+      "size": 13281,
+      "sha256": "378851567aabb87ab07ac32174247c8332405a35019a926eac3e70650237fc97",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/time-skill/SKILL.md",
+      "size": 807,
+      "sha256": "57ce908855a6c6ecfe22420e966bf863d1cf6b0684e951cb6c4c8bfaf68b2466",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/weather-fetcher/SKILL.md",
+      "size": 1588,
+      "sha256": "4350c64fd975416da3a1ed34c6f1add622b28413edc377994f4a320263cf661e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/weather-svg-creator/examples.md",
+      "size": 1784,
+      "sha256": "33c25099150c2e2884b7b0487f725b522185521bf2be2808ecd2a624b3267500",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/weather-svg-creator/reference.md",
+      "size": 1615,
+      "sha256": "1ff5ca7768d1d1e6127789a6d2bcc3a13285646b0add5727bbe448a5bdff1bf3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/weather-svg-creator/SKILL.md",
+      "size": 1247,
+      "sha256": "b157e73e8da5c5705dc0c56c83a47483b0db349ef66e8d0016cd0bbe972ebefa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".codex/config.toml",
+      "size": 62,
+      "sha256": "4de77ebf7e77c6659dbed84a00920273efd9a22912f74789e1f7f9cd1bb8479a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".codex/hooks/config/hooks-config.json",
+      "size": 312,
+      "sha256": "729a89ed4db0dc49bf32b5f2aed297f5c5786fa1d30761cf75e6ffdfc1df7ed2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".codex/hooks/HOOKS-README.md",
+      "size": 7943,
+      "sha256": "81dc0e1e5c17fac8bd6d723be731730bcd7c607af8a5e894e6830387441d5b41",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".codex/hooks/logs/.gitkeep",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "agents-main/plugins/plugin-eval/src/plugin_eval/layers/__init__.py"
+    },
+    {
+      "path": ".codex/hooks/scripts/hooks.py",
+      "size": 11252,
+      "sha256": "e51abff88463e0fc4b83cee74d8e2af6985eac87dc02899ec417053638f27068",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".codex/hooks/sounds/PermissionRequest/PermissionRequest.mp3",
+      "size": 55942,
+      "sha256": "cf847d9ecc79c4cd03ba352987a250f953055ffeebda2626aa99f4cb320589fc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/PermissionRequest/PermissionRequest.wav",
+      "size": 112974,
+      "sha256": "eb742058dd737ba0aaa5a1ed314c44f30951d647b0a46805f82f8a71522b9404",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/PostCompact/PostCompact.mp3",
+      "size": 52598,
+      "sha256": "44a85eee35c722259c0a55c573280233ba6943d8b763b9dcfbf06dc8ed3d01ef",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/PostCompact/PostCompact.wav",
+      "size": 94542,
+      "sha256": "a5df26308cf48e22e0def0444e0c33ccbc830f50206fc4d2d5dde5e59766ba68",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/PostToolUse/PostToolUse.mp3",
+      "size": 18852,
+      "sha256": "1c5cfa404241e52c11d7292b5e970b3b9b488dfc83cddc902b9f347cca236013",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "claude-code-best-practice-main/.claude/hooks/sounds/posttooluse/posttooluse.mp3"
+    },
+    {
+      "path": ".codex/hooks/sounds/PostToolUse/PostToolUse.wav",
+      "size": 35358,
+      "sha256": "7a2ba6c3ff78fb18235b69cdf23bd59f515fbeb92397c6f3ebb7b36c67dac325",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "claude-code-best-practice-main/.claude/hooks/sounds/posttooluse/posttooluse.wav"
+    },
+    {
+      "path": ".codex/hooks/sounds/PreCompact/PreCompact.mp3",
+      "size": 46328,
+      "sha256": "e3c5a131e627a55f8b81e44f2657a9d8b2139c93381b8bfa9a8583d16a95ef64",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/PreCompact/PreCompact.wav",
+      "size": 59982,
+      "sha256": "c01c1aa3173bfeab7dac50f40284880cc6b3935c21b737ca8e8551631e306b99",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/PreToolUse/PreToolUse.mp3",
+      "size": 16896,
+      "sha256": "e61d0f6c65f42b213f90610192f60875ead0139f7e43cb777a4db152c6d44774",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "claude-code-best-practice-main/.claude/hooks/sounds/pretooluse/pretooluse.mp3"
+    },
+    {
+      "path": ".codex/hooks/sounds/PreToolUse/PreToolUse.wav",
+      "size": 101454,
+      "sha256": "0b49f9c713efc1312a08fecd6e18c3cac7a255ac3818216ad76e14fd70dc9b7d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "claude-code-best-practice-main/.claude/hooks/sounds/pretooluse/pretooluse.wav"
+    },
+    {
+      "path": ".codex/hooks/sounds/SessionStart/SessionStart.mp3",
+      "size": 59285,
+      "sha256": "3f4f9c623ca43b20ac6ca4a852a65677e1e2cbd6d42c6b09dc8e3017b9ae0a4e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/SessionStart/SessionStart.wav",
+      "size": 131406,
+      "sha256": "56067a6d44f8c39560bd9bdfc3fad87ce69dd9e28fbb36d2575320410be5807a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/Stop/Stop.mp3",
+      "size": 46328,
+      "sha256": "d899d8f3b06d7e148f717b635f8d39c3aae1aa6ea9aa4b0ba18c93f2f73a6cf1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/Stop/Stop.wav",
+      "size": 59982,
+      "sha256": "8919439227cc6c96794ca462369a5bb2d78b71ab4ad2c7b420331b13e70be153",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/UserPromptSubmit/UserPromptSubmit.mp3",
+      "size": 56359,
+      "sha256": "0baac780b3c714704d07273b9d4ced4d10b006774756ed45b13cfe8e22359bac",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks/sounds/UserPromptSubmit/UserPromptSubmit.wav",
+      "size": 115278,
+      "sha256": "fba0214dd22e297944176a5f4ae3fbe6bd618f65d43a01f6dc443f96567e9843",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": ".codex/hooks.json",
+      "size": 2428,
+      "sha256": "d418db65046b586382bb6832824bbc0db83372004c5e1b5dc56ab2516994734d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "size": 311,
+      "sha256": "26d247f1858f4d0c59248a886557cc5076b83a7af63f8af030f02c28294e2ad5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".gitignore",
+      "size": 233,
+      "sha256": "867684047827b4a1537d72007cf3e385da9fdd13105bc272cdd3d3278910515b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".mcp.json",
+      "size": 388,
+      "sha256": "877a9f09ebca7f7b193bffef9204b79b9db3069eb3573f7d117d2aec2f3efe72",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/.claude/agents/time-agent.md",
+      "size": 753,
+      "sha256": "6d09cdec150e3b27f5e5d47c4b9885a7095bd420c768f4b333d020bbdfab3398",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/.claude/commands/time-orchestrator.md",
+      "size": 2227,
+      "sha256": "5eeb863b6bc9c7eab6492ed91d5207654328e64ff07864616859a890aa4dce1f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/.claude/skills/time-fetcher/SKILL.md",
+      "size": 619,
+      "sha256": "ebb2b8cbd17d976ff7e4768d03b055adf67aaa9c1b5fb2467e4584ffaeb44cac",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/.claude/skills/time-svg-creator/examples.md",
+      "size": 2949,
+      "sha256": "8c8e81454f6b08f37b419515461f56dbbdc86e6150d4409a71985b89fe1417b5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/.claude/skills/time-svg-creator/reference.md",
+      "size": 2383,
+      "sha256": "dd5a1a3b7efe524f3349c735ed0be5685485ccdd0e31c888ea81296e2d629a2f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/.claude/skills/time-svg-creator/SKILL.md",
+      "size": 1204,
+      "sha256": "c5464a3aeb2b7a2cef37c05329c9db88fa14495cd5c13303aecf41ac9e1a42fb",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/agent-teams-prompt.md",
+      "size": 3597,
+      "sha256": "b1898416034eddca3205c406bebcc332de2f184c95129c247a315edf947d0df1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agent-teams/output/dubai-time.svg",
+      "size": 990,
+      "sha256": "0da210ca038b5d83e7acd47950579b264ebab3ad9aedfe5bed5c42de6c53c4ed",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "agent-teams/output/output.md",
+      "size": 213,
+      "sha256": "3849c5439d71582fa375212b27e4c0f6d6f8c627e161bd1b25802077a527a90a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/assets/claude-memory/claude-memory-monorepo.jpg",
+      "size": 273480,
+      "sha256": "6092e0d5e91e027fe3397b2ca0039e9ca8b3afbd6e7864f276fbe28fdce97b4c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "best-practice/assets/claude-power-ups/dial-the-model-1.png",
+      "size": 84181,
+      "sha256": "128a05bdd2ed5c0b1c9cf2773026fa51990b37adc621f69f81349207bd4672e9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "best-practice/assets/claude-power-ups/dial-the-model-2.png",
+      "size": 88029,
+      "sha256": "e9e7dc8beaf19bfa5baa3858f6a42986bd7a8f9a6c8ec6d874964f8935655703",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "best-practice/assets/claude-power-ups/dial-the-model-3.png",
+      "size": 82076,
+      "sha256": "dd7713c202b79a81520aa7ca987c4be6bbdfba3efe1b58854da5f1a4d38b6947",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "best-practice/assets/claude-power-ups/powerup-menu.png",
+      "size": 145627,
+      "sha256": "513a8822665c4b82a28b2e8e1693b201467660a08356eca1cdb57d4a8488cbed",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "best-practice/claude-cli-startup-flags.md",
+      "size": 9932,
+      "sha256": "8299869af5ed15488cdddc13dacd2fcb2cda9e1c90f2e819e9b734ef55ce8973",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-commands.md",
+      "size": 26670,
+      "sha256": "7a194f5398ae72f732f82a92ae08e43dc593de468c687bdb65c9aa2d0a50309b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-mcp.md",
+      "size": 5120,
+      "sha256": "ac638632c7256a2db85613b35bcd0ba7b0a0b9513db44c22f8edcb2559527503",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-memory.md",
+      "size": 5375,
+      "sha256": "72cbd41221ba74eee1320c91af45b8e070afecfc6350235b9051389d0a03d565",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-power-ups.md",
+      "size": 1888,
+      "sha256": "1b06e54e5348c37ae11c0a34c06816e3297ea78aecb19c51ad81caf2ae3207e3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-settings.md",
+      "size": 149191,
+      "sha256": "dc5251aa2012dc019a6653a2306abdd2b09de699915d405dd5e161c06a7c5738",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-skills.md",
+      "size": 7268,
+      "sha256": "fcddf391554213d9ca89b14764730500b582b0c188fd638d76cfb07a73454de6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "best-practice/claude-subagents.md",
+      "size": 4134,
+      "sha256": "606ae6cbffc910450ed607e22bb73f23517c41433fda9dc71b8b8d0e8e288eda",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/agent-collections/changelog.md",
+      "size": 108163,
+      "sha256": "46546739d17c12135f3657be2434ba6391f0564a6aa25a87ee7d9972a4808b20",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/claude-commands/changelog.md",
+      "size": 60113,
+      "sha256": "f3bcdc464cb7e0dae07c418b6726c871cb4cff9660ae209887490c4c38c65371",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/claude-settings/changelog.md",
+      "size": 215776,
+      "sha256": "b4951bb4bdd1417db1752c129b707eb0fdfa3ab1f4f2218822fde29f5157dbbc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/claude-settings/verification-checklist.md",
+      "size": 14606,
+      "sha256": "8005fd5b479c9ad32e31932e0d120718dff67f9ada1d6aea393037ff4a4b02c9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/claude-skills/changelog.md",
+      "size": 32500,
+      "sha256": "cc6d79957c679f4a58b29746b099af267af42c7b117c9050898666a84a8e10fd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/claude-subagents/changelog.md",
+      "size": 46737,
+      "sha256": "e786197b10ef260ab357b0931068b094a8473ae9ae158ea9fd1b2219fee4bd9e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/claude-subagents/verification-checklist.md",
+      "size": 7725,
+      "sha256": "aed8c355df277ca64749f6de16b690f06c0e964e8a2a72c7e9f21e3748a4c344",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/concepts/changelog.md",
+      "size": 354202,
+      "sha256": "a34ba020023d3a38e1e076254bdfb59ecdc6b9686bd64856ef742b29d2ebe408",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/best-practice/concepts/verification-checklist.md",
+      "size": 6278,
+      "sha256": "94ca57798c7c137729142d455dff9222905109eab3e57d8c4ec581c04ca346e8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/cross-model-workflows/changelog.md",
+      "size": 2440,
+      "sha256": "f2afa37ce9faa5a70c6abdcf604fa2be952a7a32286c08e37f191dd30ade4faa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/development-workflows/changelog.md",
+      "size": 335424,
+      "sha256": "61ac5288fd47fc36b6fbf7d53ff6f19bb63a074bb2fd612e8061932c0f96ad15",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "changelog/skill-collections/changelog.md",
+      "size": 72882,
+      "sha256": "94843c213ceb2d8e4f250cb0c85527e0777ebe5d32f2d616d2c41c2dbc0604fc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CLAUDE.md",
+      "size": 7809,
+      "sha256": "9f9a7f3e400baf77b21d150effbda92cae1b3bbfdb2f9110e5906164ddc75f40",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/cross-model-workflow/assets/cross-model-workflow.png",
+      "size": 188440,
+      "sha256": "e60e7f94e83cd8cd7c3dbfec1184bd314a3ceef0b0278133e8985cd3b568e84a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "development-workflows/cross-model-workflow/cross-model-workflow.md",
+      "size": 4251,
+      "sha256": "6e0679819b58b81fca5f5434672ed1e68426464b968925da44e7dc1a29ac5a23",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/code-reviewer.md",
+      "size": 706,
+      "sha256": "b4641ed858bc2f9d8c0a2857d6018b0091f59508ef15c34b44c194a90ab1ae04",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/constitutional-validator.md",
+      "size": 9100,
+      "sha256": "e5572343e92557400c086c9f8eb2b3bdebe325c6899f739578561aac69967954",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/documentation-analyst-writer.md",
+      "size": 4275,
+      "sha256": "1bb69cc880f93a1e5f4febd655e1018d40df8cc52e0f0ba990e73e2cebd06bf7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/product-manager.md",
+      "size": 542,
+      "sha256": "f0fd1b7c59b042063968fdc211549d9b584e7af3e3030e8e017b9184c6132bff",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/requirement-parser.md",
+      "size": 8500,
+      "sha256": "d2bc42021c94011bdb2523858dc1661cf9d62ead70016c91bce0a29ea0d991ca",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/senior-software-engineer.md",
+      "size": 663,
+      "sha256": "ae0f41e70b1b06f2fa94007ebfc11b93e8f756e516e27a01169c5ee719c2c9df",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/technical-cto-advisor.md",
+      "size": 9828,
+      "sha256": "738d42eaffd6357a1e90ac360eb519b33fb26551e148fe49ae5ff43a879453e2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/agents/ux-designer.md",
+      "size": 455,
+      "sha256": "80de6817a95780837ae5120da911dfa10be5b448889265d556e1048822dca235",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/commands/rpi/implement.md",
+      "size": 16586,
+      "sha256": "2ba1c8ae518b646e2bb3b28aeba1aaf398ad972bb067a22b2c68bf31b09ccd5d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/commands/rpi/plan.md",
+      "size": 11943,
+      "sha256": "1417e095d66cb21a684205c26e8215114c69e178938055793e79eec3e140e3ce",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/.claude/commands/rpi/research.md",
+      "size": 12204,
+      "sha256": "a29b403477d4d909483414f276fbc5db37a8be6867d5547487885b26b604b808",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/rpi-workflow.md",
+      "size": 2718,
+      "sha256": "b2a159b1c0f686f736c8cfd05294bfc79d2101dbad23648d0e163f372796ad61",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "development-workflows/rpi/rpi-workflow.svg",
+      "size": 10653,
+      "sha256": "0a013ab8449d16e131faad6139dd3460556377ac3bc0598d25437f383a1cc83e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "implementation/assets/impl-agent-teams.png",
+      "size": 1211120,
+      "sha256": "5c75f1b43f2d6a2c64e8b76fbb464bd7c44c7021568b07a4d295e80120d84dd8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "implementation/assets/impl-goal-claude.png",
+      "size": 191755,
+      "sha256": "648f5ded44a23b1acddd8b96195dae83b1e6711021fe7fbeaa47e51888ab62ef",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "implementation/assets/impl-goal-codex.png",
+      "size": 199645,
+      "sha256": "d2c91b4d4bf55629652d13ef2f455230fabfdc803f0cbb277310997f991ac270",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "implementation/assets/impl-loop-1.png",
+      "size": 224998,
+      "sha256": "fa2e68cb3e68d3e847222557741ebd4cbb52ee3f156b94950a3aa41e009b6103",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "implementation/assets/impl-loop-2.png",
+      "size": 90408,
+      "sha256": "bb5a0b615b37bbfc53f75a3d6ee50a8867e4c73456d457aa988822384847bd3f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "implementation/claude-agent-teams-implementation.md",
+      "size": 4764,
+      "sha256": "f70c9d94f79a162bbc0d1a367797af14feb6bb174103451f4da55f1264d86fb8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "implementation/claude-commands-implementation.md",
+      "size": 3097,
+      "sha256": "d08ad13fe84998fa6a9273bec27f97e2c906376a5eba3f6b9b8f10246e8c1429",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "implementation/claude-goal-implementation.md",
+      "size": 3079,
+      "sha256": "4b071e60aadeaf200f51ac379408fcf2a1f53cee86329457d74daed77fe23b6f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "implementation/claude-scheduled-tasks-implementation.md",
+      "size": 1936,
+      "sha256": "0da1d03fb29fee26d0536576fc89fb0e39679272f48bd67f32c5f271a49d226c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "implementation/claude-skills-implementation.md",
+      "size": 3872,
+      "sha256": "936eefefb720355ea909e2dc7cbe95f49a6ab0dd641dd13d13ee7061db426bfd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "implementation/claude-subagents-implementation.md",
+      "size": 3280,
+      "sha256": "5310fce92c867ea81bf478a3964ef829847d3c5a84ee558fa88689a38902e59b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1073,
+      "sha256": "ff213c37152ebef37261ce48b413e9f2d62a156a7d105ba297cd5a0cfe18cbac",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "orchestration-workflow/orchestration-workflow.gif",
+      "size": 454498,
+      "sha256": "a19fd910b68284ddd240150a2c64e92994b8851c2756c62b9f3047a56a817eef",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "orchestration-workflow/orchestration-workflow.md",
+      "size": 9673,
+      "sha256": "1e0a4c01b646a3ccee4680705ca8dc465a2fed366652473ed434680ef05576f7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "orchestration-workflow/orchestration-workflow.svg",
+      "size": 4970,
+      "sha256": "b678bc2541c6ac6c2142e21b1079a6851f623c759269cabd7ec5575d88bd0b54",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "orchestration-workflow/output.md",
+      "size": 126,
+      "sha256": "ddb78174b73658dc476297042d3deb4a42da70f235eb35060d73d013d407ce32",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "orchestration-workflow/weather.svg",
+      "size": 524,
+      "sha256": "9d2b6aebeaffc129053aa7b8538f6c58be5cf67d4a35c795c18b01eba984d3a2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/2026-04-25-gdg-kolachi-cli-claude-code-gemini/index.html",
+      "size": 215275,
+      "sha256": "270412bfe665ad48f48cdc8286ecddbc828a3090de7debdb77f50e8e4bb2e8b1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "presentation/assets/concepts/agents/agent-created.png",
+      "size": 300851,
+      "sha256": "b77747190110b810cf902b08d9477ab46c7e81a76acdaa47b0d9915f830c29a0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/agents/agent-creation.mov",
+      "size": 16641298,
+      "sha256": "35f173cf1d1bbff555194982c04219fbd096eca7b54ee302ca80d0237530e21d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/agents/agent-tips-1.png",
+      "size": 178614,
+      "sha256": "7637735fbe5a059237517935a31bc7e8f71b0cb06e709a01dec00e1f9dacbd0d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/agents/agent-tips-2.png",
+      "size": 278152,
+      "sha256": "e202d6f28f00fee15e571e8fdc9e9681cec121026b136066e7db55012335d24e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/claudemd/claudemd-problem.png",
+      "size": 208057,
+      "sha256": "bea02d56111faa868a6b315bb4129a452eb0e7f92390c4eca33f33b9d9ddcdfa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/claudemd/claudemd-tips.png",
+      "size": 345658,
+      "sha256": "160a49a60e6b824fabf4476f473c3061ffcef1f293f81e870fc7afdd9c1323fa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/claudemd/claudemd.png",
+      "size": 84419,
+      "sha256": "07f44770c823d39bd84e143af3d73d28eecf40386549b0705f8fb1876be2f4f5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/context/context-window.jpeg",
+      "size": 35058,
+      "sha256": "f6be7881a70126d49e9a8186f9e6097f703e7ea201eae7680d764f2c704ec83c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/context/context.jpg",
+      "size": 577601,
+      "sha256": "168f80b2c407196f1a9bbf9243dac4ce550ab3d3bb5a9a336af3099609c6987a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/context/lost-in-the-middle.png",
+      "size": 125899,
+      "sha256": "85efef638dafdbbb228521f3905593296620f406b5ee3a0a693a692d10734845",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/skills/skill-created.jpg",
+      "size": 126788,
+      "sha256": "8e4056feb956d700e96bb8b4ffe15b17a49b8e68ba70e5d973e34c4f63265bd8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/vibe-coding-uncle-bob.png",
+      "size": 1559953,
+      "sha256": "390fcbce0e1f19976dbf85694bea2238cc1acc779caa67f3276930fc2939ce85",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/vibe-coding.jpg",
+      "size": 181263,
+      "sha256": "50d1cc9315d9515d0af8385844fce51238dfba717cbbbfa5d9d60386c2c55dad",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/concepts/workflow/gemini-orchestration-workflow.svg",
+      "size": 4718,
+      "sha256": "d3ff5fdb872e9c7061523172b48e37fd6e7f2e69fc3f30ede3e304b382c1ecf6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/hallucination/hallucinations-opus-strawperry.jpg",
+      "size": 270774,
+      "sha256": "bb0a68d13556e4747d6bc3526f986ab4394f982405170255b7ad995585877c06",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/hallucination/hallucinations-opus-year.jpg",
+      "size": 331315,
+      "sha256": "ce336e78e7a1db9b3ea397622f8be54da5f4a06a4d9cc19229a7d27c0615faa4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/harness/harness-limitation-1.jpg",
+      "size": 65535,
+      "sha256": "f7fcec8d32743d3f00f32173c56324efd2125dbea267017eb6199309c2a1491b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/harness/harness-limitation-2.jpg",
+      "size": 86303,
+      "sha256": "fc83a5b2195f3c39affb4019d614acca1447347f5301a0f11319b9e2f70fe6b8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/harness/harness-limitation-3.jpg",
+      "size": 126350,
+      "sha256": "026584a2ea40399a53d10c843294213aaaf0c675bcaeba2027361974615ee3f6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/harness/model-limitation.jpg",
+      "size": 125604,
+      "sha256": "06dd1df3e7e8e7d5e584480687cb54ccd6583571e6bcd0f55f56bbd10189a8cb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/harness/tool-calling.png",
+      "size": 550501,
+      "sha256": "e0c0361bcb5ddeb6189a5cc611d65a26a7fb8a786b9db290361a976d14e130e5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/disrupt-logo.png",
+      "size": 181367,
+      "sha256": "a564855d6c05bb68a8349189546a834d27c4ef8d1556df49d569af9bc239edfa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/disrupt.svg",
+      "size": 10469,
+      "sha256": "24677754157d80c6d930aac680ea79939e916a3486d6b461b4a40a5ae577c840",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/github-stars.png",
+      "size": 70549,
+      "sha256": "72ec18f488cefaf273fcbab693e90cb438cc330c81eaf043bed51097395c09af",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/github-trending.jpg",
+      "size": 36899,
+      "sha256": "47386bc035e5258c431dccba180bb63cc8d948861ba5147a18cd996c9311e4d4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/shayan.png",
+      "size": 309527,
+      "sha256": "2f0464eb310d071ef12354772572f0217e73250348db5674573870f6e6af7ac0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/uni-fast-logo.png",
+      "size": 67607,
+      "sha256": "d3b1059689ec521bdd9989c2314561000e7c9c3582cb13772bd42e376a445d8b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Shayan/uni-ned-logo.png",
+      "size": 124251,
+      "sha256": "11979b48fbb57ecbe90736aa5fc4dba2cf4aae0efff8ccc5349ed1390594470e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Umaid/animal-passport.jpeg",
+      "size": 3774,
+      "sha256": "3432af29a5357e7d63655c2371ab3ef81725c3eb3aa6363d9a506eefff0b1469",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Umaid/umaid-animal-passport.webp",
+      "size": 48948,
+      "sha256": "d1029d659b776553eaebc323599aa3746e293295b9d554be13243aa47df863ba",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/introduction/Umaid/umaid.png",
+      "size": 594520,
+      "sha256": "fa75d5ad8c2a05c35f8e4bec532cec318163d0e2d09f311a467b52d479a73ea3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/llm/llm-advanced.svg",
+      "size": 31274,
+      "sha256": "cc32311b8028495d7292f5bff0906b7a59a5b3c1d365dc5ca28e60aa3d1d45f2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/llm/llm-animation-tokenids.svg",
+      "size": 42001,
+      "sha256": "c839412e1b9b7033b8a0f885a89181fc9005fed0c25422c85ae51e4262d7c335",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/llm/llm-basic.svg",
+      "size": 20076,
+      "sha256": "4cce657800dc88b9d02745a87a845625c8f0547f6fada6df5761e7a20ea78eaf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/llm/tokens.jpg",
+      "size": 359125,
+      "sha256": "e5261590dd12233cf6c5700e0c30e2d882cacaa77f5b95d0e642337fd25e404a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/logo/gemini.svg",
+      "size": 1092,
+      "sha256": "ee929b737573ae88ded9379b93ba62a39cd04b3ae316101a9da167ed3233b7a7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/assets/logo/github.svg",
+      "size": 781,
+      "sha256": "2112db5fff68169116968953f36ce8c283beda060f4fc3a0b9b7559805a2c9f4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "presentation/claude-code-best-practice/index.html",
+      "size": 217233,
+      "sha256": "8e9808608d9e320567e6723d7b3acfe2f632344b05cbc0757a53cc62a92607fc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "presentation/vibe-coding-to-agentic-engineering/index.html",
+      "size": 102168,
+      "sha256": "4118329b8566adcc1300c2ea955adcb13168112fc7ae091b67edb159fc7efee4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.md",
+      "size": 75135,
+      "sha256": "0d87eb31ba0a956000c5bd6ea87fd3bf24b5649599af004169e8c6f5493b82fc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/assets/agent-command-skill-1.jpg",
+      "size": 76486,
+      "sha256": "5b16f94a33761c98294f0503060f3937cfad81645eb2cadb1a0246d1cc91c8b6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "reports/assets/agent-command-skill-2.png",
+      "size": 124073,
+      "sha256": "db74587a1d17fd9df5fdb2cb1a912df4316ebbd6ee0ee3accca69458bc52414c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "reports/assets/llm-degradation-2.png",
+      "size": 206078,
+      "sha256": "8d3accbfb04614b0380b932fe076603a1179b38f9120b8e1bdbaf1c5bf5d6c27",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "reports/assets/llm-degradation.png",
+      "size": 172430,
+      "sha256": "de643171d25d0062d98381acb2c2f5de671738a5c4a19cae19164c0d0afecb2f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "reports/assets/programmatic-tool-calling-diagram.svg",
+      "size": 9192,
+      "sha256": "f615a64eb56ed80a2ee047ee32ba56f04b20f49be563cdc43ee9c344642fdba7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "reports/assets/sdk-vs-cli-diagram.svg",
+      "size": 7513,
+      "sha256": "b530912b6e27108b1a0629863e567cf013e7757061fb01f396a5d263d33ec142",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "reports/claude-advanced-tool-use.md",
+      "size": 13790,
+      "sha256": "02148bd61ed1d54a397830f026fc5fb584d77c5db034e7943e856e8d95b55349",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-agent-command-skill.md",
+      "size": 8650,
+      "sha256": "c9859248273a8feaea57d45428c4b62b630a13e5a13e78c415134fda182a5364",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-agent-memory.md",
+      "size": 4044,
+      "sha256": "6641a2d528bba681eeb1e7b885e49e1c3ebe4ef585a3809de4969814c2ac4570",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-agent-sdk-vs-cli-system-prompts.md",
+      "size": 13118,
+      "sha256": "17f5e7d8a6a8b9688e54c1f1ba7bf8447d65a5b20f65118fa0478d535c3da6aa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-global-vs-project-settings.md",
+      "size": 10551,
+      "sha256": "30a2aaf53a8c060476e5371b9ab55692f4b3bea8356364e8adbd217d888dc491",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-in-chrome-v-chrome-devtools-mcp.md",
+      "size": 11497,
+      "sha256": "78256ab8446c7a7b410569e7d37e144f79070a3d19d7964a3d44097ae88ff6a8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-skills-for-larger-mono-repos.md",
+      "size": 7181,
+      "sha256": "1a229d8f7f50d629c13870dd3772d1215c46e9da6a98ec1af07cfe24eeef0e48",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-spinner-verbs-and-tips.md",
+      "size": 7956,
+      "sha256": "8bc78acd692f42f55bd089a0285d99037eb227a4d70db8bd41fc9eb3e90d061c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/claude-usage-and-rate-limits.md",
+      "size": 4059,
+      "sha256": "48a27d40d35783f782bc3c26b441484ef3646c3d014cd079ba5e446d75912865",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/learning-journey-weather-reporter-redesign.md",
+      "size": 12810,
+      "sha256": "5491a5e83ed80e6de211f822de250ab0d9a76204a8bc53d28d5d1bb180d03203",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/llm-day-to-day-degradation.md",
+      "size": 23651,
+      "sha256": "116decc0417e83e78825387b522d03c0c73d10053e93743f569c64454ba08018",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "reports/why-harness-is-important.md",
+      "size": 9633,
+      "sha256": "441bc05ecf39eabd8a99ed173e155807b79f674209196098afbc9fed0e352ed2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/0.png",
+      "size": 167844,
+      "sha256": "2f48488cc2de8bafeba72edbb5c459ebb19bf4714b92a02eec04c4fce3e6a6cf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/1.png",
+      "size": 460644,
+      "sha256": "b4baa8fb77b52ecdc93c51a2e1970c8ecc8455e357276a36ffb13b1fdcbc0375",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/10.png",
+      "size": 413641,
+      "sha256": "1b7e113c301601f148bfc15a382a74cdc7c7aa344583d4747a7a82b1c3fc1fa5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/11.png",
+      "size": 233529,
+      "sha256": "dc4653f245bd12ff7ec6ac72b1a3d0a7f849963a78fdafb6019296d6aae681c5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/12.png",
+      "size": 233777,
+      "sha256": "74d89c961627434ff7a815b81ebb660dcb17e4f2387c705345a6e2ae9f47ca02",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/13.png",
+      "size": 248897,
+      "sha256": "c2263220b99f8bb8268846726d71ae84c9ccf53b46e31442a2990e2e01878459",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/2.png",
+      "size": 618095,
+      "sha256": "b613552661fb7d18261be2dd506eef45fb58e8f332a923cec44a03d69a81a155",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/3.png",
+      "size": 84109,
+      "sha256": "e88584e5d10243019fe21ed7950819e33f8528d7c445b0ad6fe82b6a5cd0c94b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/4.png",
+      "size": 421673,
+      "sha256": "ec7ae4882a4028fdcdc42e2e46ad0726dfef69d7c7fc6969ea16f369401229fe",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/5.png",
+      "size": 418349,
+      "sha256": "4a848d2d5849ecaa308f8e4b89abd950401fffaec26e2ae83dd8f534896cd62b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/6.png",
+      "size": 232565,
+      "sha256": "97cb95f9c2de3cc2135936bf59754babb27c78ee371a2fb21a1e26135d151ae7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/7.png",
+      "size": 272262,
+      "sha256": "cf15e3218228dac617562f38038120b345a246aecdf32f9a4b0327776a5c3758",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/8.png",
+      "size": 272548,
+      "sha256": "3001addc6378baf1ab533bcd8debd534e9d01865078d1a13b2df49118e4d1334",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-1-3/9.png",
+      "size": 303717,
+      "sha256": "429ffa4954a742da4bf0ac8db84339055004cbfc74cf7f3e30a4ee76713a98ee",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/0.png",
+      "size": 127278,
+      "sha256": "4474d8b1727bc8da60f326a067eb6c15284fbf6ed19c26cb1856c583d36e1b05",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/1.png",
+      "size": 358073,
+      "sha256": "8d7226bf00ef6a86cef27bea965f57c631c16996e8e648c789dad81cc41f20d2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/10.png",
+      "size": 172517,
+      "sha256": "20254595702f1694e8611d7d715a02985cb7f9cb668bca83f2f37429c9e58425",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/2.png",
+      "size": 271515,
+      "sha256": "43ad804b5df2928d8236a3152446826820cb568d67485da397081b78b0f41b2a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/3.png",
+      "size": 203542,
+      "sha256": "65ca9783da84cc386d1ea3d9441395372f40916dad47f69a8768e552bac5b4bb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/4.png",
+      "size": 437875,
+      "sha256": "5ab95cf8532676c8ae93d4df7fd02890b3f31e4fc3bca4261edb665474301edf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/5.png",
+      "size": 467245,
+      "sha256": "de96a194d97d040d06798cb1e953a88961bf6514df848184a6b68a0b75f24f64",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/6.png",
+      "size": 143032,
+      "sha256": "30f559937a58954ae1aa5bcd4f3858a84da7f181bac506a6e5de11694ed96c9d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/7.png",
+      "size": 281329,
+      "sha256": "7fbf3c60eef4f2afa9f870a89459d5d1eb5cda7c100b53b7d3e4db955cea8c9f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/8.png",
+      "size": 566995,
+      "sha256": "bc4f38c6fa02bc4781dff67982a51848292ff3ada5eb4fd48fc40b5b9b97d613",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-1/9.png",
+      "size": 109293,
+      "sha256": "e159a80916117fdcbe58ca010259fa06f8140d433689e64009fc7f71019e7352",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/0.webp",
+      "size": 75940,
+      "sha256": "00f69cb8440924f5153172b23eb7884f7293886f568d8e2333cb1dc8bce3e6cb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/1.webp",
+      "size": 81958,
+      "sha256": "c59bbe8356f249fbf2fb1e0ccaef6b40ad21a1256e36c193ecb589f10cf81b43",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/10.webp",
+      "size": 50606,
+      "sha256": "2a678e3f9e5ad2939e3bdf2c4880e53c938c6e717de1409e13af033a92d01767",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/11.webp",
+      "size": 125166,
+      "sha256": "4a52943091f855645b0ab7b0ae99f40c1e7fa101140fb77fe7fc78abddf8d0fd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/12.webp",
+      "size": 79532,
+      "sha256": "9b985472939a6b9b1f43b9a37315da0d0cc59b5374dc2b4719a1208c3a5def4c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/2.webp",
+      "size": 42572,
+      "sha256": "c2d71c86f7c7f9f034cc08be48aeffeb2f4f36aaf38d8723ed0f56e829b2ffdb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/3.webp",
+      "size": 73850,
+      "sha256": "62a1bfdc7c2a5fc68a13c8f5e28ba486d16da08963a3f7582c8aadf362507e6f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/4.webp",
+      "size": 68612,
+      "sha256": "96d8c08749675e85a36ed73458b7beba4dce92ed9ae52f90d9f2a26edc6900c6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/5.webp",
+      "size": 101668,
+      "sha256": "06467c9c52fa82938233f3e8b0d65ee1f63841af7b7da199b7fb1e7a4e3c4b6e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/6.webp",
+      "size": 79226,
+      "sha256": "4a1fcbdba775d8ffb24b4b4cb67283d7d24680b1cb0d6c61988df3ad25b1f8cc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/7.webp",
+      "size": 56368,
+      "sha256": "64ed93ce24e230fedb6ae32b71e2f497e2f09f00566bc19ed642f24e1ac21e66",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/8.webp",
+      "size": 53834,
+      "sha256": "69c3b542ab3b577eac5553ba749e4fda48a9a365074eaaaa798b9727e155736c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-2-12/9.webp",
+      "size": 73862,
+      "sha256": "9f15a727ec3e03f2ec069cb6daea25f03fd2ff18ceaea0b132df73f5ffef8477",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-10/0.png",
+      "size": 404868,
+      "sha256": "4faa876117565049ef6ab4f300503684e25f626bdafe4b2b72c0557674b5aead",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-10/1.png",
+      "size": 203844,
+      "sha256": "f3e0bb4db5705b5aaba2b6b45d3554b7823c3c5b03a77b6988e4c76e3e982eb9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-25/1.png",
+      "size": 142027,
+      "sha256": "ccc2fadd702fa99812bf11ad98787d16b878a63740b490e13e6f00c5de37add3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-25/2.png",
+      "size": 267878,
+      "sha256": "d2f753fc426e76b7af72e78d1d7b5b5b20cd74c72f7b9bdef49ff013b6cd4f56",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/0.png",
+      "size": 70613,
+      "sha256": "b1b11af272320148fb6663ee76cb9b49c5047f0ea6015a1d5ca98b908b70d4ad",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/1.png",
+      "size": 510042,
+      "sha256": "86fddb0268681367aa34a86dc5300ab317526ec6ab8116f742eab074f5c516f2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/10.png",
+      "size": 135326,
+      "sha256": "460e8b0481030476a4e216c3a06503f27bc513c16f6d85f63aec8aed411f59ac",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/11.png",
+      "size": 90870,
+      "sha256": "14dc3f3056e4e6a0a83ff2816cbe95c715d74d1af043a6eebfd8cfb41189d089",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/12.png",
+      "size": 375266,
+      "sha256": "2b8f0ab2b4633528ab90f6bc39253c8198a4b288883e5c374ee88029d8d7ba50",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/13.png",
+      "size": 326574,
+      "sha256": "1d5144df81b9f1df32f0328bf4a10a252455a976955d1a4b6d10a30a4bbf938e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/14.png",
+      "size": 293842,
+      "sha256": "cb7541e5b6c0afddb2d98227c0abc29210b966ea08ee750d5c392e81bdd77129",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/15.png",
+      "size": 77555,
+      "sha256": "bd938bc0ac02c6c810097cc9a94af56093b2befa22873ec39fcb94303d0ae264",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/2.png",
+      "size": 404371,
+      "sha256": "9adf799aa4c3277d91ce7d29d95bb99cbc6cf35f633ac4e0c40cfc4313a7ae8c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/3.png",
+      "size": 398242,
+      "sha256": "ce656bb300de0fb2e0e41111ceaadc2034aa98a81f8e36bfcae3a60b7256359a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/4.png",
+      "size": 117067,
+      "sha256": "38de1b97c4d4f57ede467ba757e05380e65fe588d0c20d2c6f3d48be01c94490",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/5.png",
+      "size": 182607,
+      "sha256": "4f4633f27db9ffff026bed23a9a049bd87414306c1eb7cd7f37881c6c8c1455b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/6.png",
+      "size": 434227,
+      "sha256": "c26e418b76480c1b392fae77e3524abf476785b6f328fa4a0943987a2af08971",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/7.png",
+      "size": 357071,
+      "sha256": "7b1ac1251c5cc2c5099c868a55db9e4f66912db3637112bbdf20658da88a0fa9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/8.png",
+      "size": 148253,
+      "sha256": "8a5a6873b9e5f27bf33eeae98b527afaa8dcee5ff02e93e734fa1aa3b9b6c59c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-3-30/9.png",
+      "size": 134959,
+      "sha256": "5b3bde53f303c1dfac2b529bab76b7566b778836aeadcaf06f4240b174fafcb5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/0.png",
+      "size": 70674,
+      "sha256": "989f951a66d5e1eb49e7062bc63951e29420712b4a76efab3a428c414aeb04d8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/1.png",
+      "size": 311654,
+      "sha256": "704fd916f525a1c290b47b49f842f74adab913d3001c49aed5f426ca56a205fa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/2.png",
+      "size": 336795,
+      "sha256": "a7ac75ec80cfba798132bc9b7f041b3f2a6655398cd944a2c7ae3b9fab9c91c8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/3.png",
+      "size": 205274,
+      "sha256": "d93e9d5beccae5af28bd39b19eedb3d5507f60aa1553cfa282c636b5d948aafd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/4.png",
+      "size": 139152,
+      "sha256": "e8eca5a403b1fa844593c7be88e5f2238a73f7d41cfd0890938dc7aa8b27bf1e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/5.png",
+      "size": 148535,
+      "sha256": "5f4596fb5761df8588be65c06dd6a45a490b53fff1cbc7a781946a91509f59e3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/boris-26-4-16/6.png",
+      "size": 210541,
+      "sha256": "4b39a6ba3506b65b2430114432595f4400b9f781e16b866fa068304fb1528364",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/1.png",
+      "size": 339495,
+      "sha256": "8c0a16fc2563e311e57ab3a864a3e0660d5d98e5565436ba1f78df5af38362cb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/10.png",
+      "size": 129398,
+      "sha256": "b377ad3004eafb4f56285619881827e82978bcd7bd5abf1ccb6e0809745b5d80",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/11.png",
+      "size": 126324,
+      "sha256": "9afd8541fec22e2ef9aed6d416deac28567359eaa9012f0d05e9d31a6bdebf41",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/12.png",
+      "size": 146946,
+      "sha256": "7b03e0e76bcf53aacdd1f290bf85e11f8a870fe35ba3fe6de8ca1c33adb3d24f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/13.png",
+      "size": 249371,
+      "sha256": "4736e67c652b2b75b0e15ecfb3f1690661adabc6967bdc1341ebc4701ec553da",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/14.png",
+      "size": 128926,
+      "sha256": "71ae0edf15c1ba69109655a2a1316505b13c42827d6010dfae71d88c9f5f3434",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/15.png",
+      "size": 256989,
+      "sha256": "6eb7ac7c4ca94bc6522ebcb53303559cb7b3a35ba54d7eae8d5e65c51664b5dd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/16.png",
+      "size": 437578,
+      "sha256": "ae324033262095f4c3c2a0a121de580f265dd8011f36922f48f899df6db46769",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/17.png",
+      "size": 241795,
+      "sha256": "5c8c737776f7d81af4faf1ea2810867c3a552ebcc91a17b9207c116cd32d457a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/18.png",
+      "size": 397631,
+      "sha256": "914f0685f2fa579f9d1b76d51a75a258e68177674a0bf1a586bc0c2cec0ff3eb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/19.png",
+      "size": 193262,
+      "sha256": "332d7a111c80e4563b0c03a9568ce3e885594b92ed8611ec957aa3d2348ea416",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/2.png",
+      "size": 173152,
+      "sha256": "4e947da37072131b02a5b56798598f3cf77f3ec550dfa5d7d35294b5268f670a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/20.png",
+      "size": 295090,
+      "sha256": "ae537b2fb1f513b13991b9f4f10290a0eee38fbf17e18e3558f4778948f2b74a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/21.png",
+      "size": 520169,
+      "sha256": "26c53b1dc06d9fc8e570bb1b06f6084f5fac6cd842ee126092133148b5fbc934",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/22.png",
+      "size": 153636,
+      "sha256": "f71a64bad06756c84b444f54c3c091d318d13c798284d2396189ef1203509b02",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/23.png",
+      "size": 172488,
+      "sha256": "ff2781c1eddbd23a10cf03e1826db71fe45d5c19b71156c316c7b5c62bb603f6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/24.png",
+      "size": 155325,
+      "sha256": "2e48dbf1b721b5479bd25446840bb6dae771e69cdea8d25f00620bee0810ac20",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/25.png",
+      "size": 95162,
+      "sha256": "fba73370a7466042d85b791cdc2580942919ba7ed0ed5cc8671f1ff49cf7798a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/26.png",
+      "size": 70807,
+      "sha256": "ae04331de1533c914aff2ca009aca643f98f78f6da24054e4e41d74107a08f46",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/27.png",
+      "size": 143548,
+      "sha256": "ea37470bfcc23417cfbef8fd985442bd17e655c61949e8535229cbb8e8639d8b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/3.png",
+      "size": 356524,
+      "sha256": "03f67d9cd42fe0f4e7e3ba0892754fe6dc5efbf435deb36530716517ceb13844",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/4.png",
+      "size": 147376,
+      "sha256": "60a065bd0b9bf680e79bbdcf64583bf0c0122fa72b48116da170b66b3974837a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/5.png",
+      "size": 239190,
+      "sha256": "b03b0dede9eb3a1794900416a1fdadc1726b32ee9586dc9561964bef5a834322",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/6.png",
+      "size": 152017,
+      "sha256": "fa9abfafee7bc106419d983c818ef0b0efc99695e6a7c8384a90d1a58d3c17fd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/7.png",
+      "size": 181461,
+      "sha256": "e60e5d763ee76843e0942a4b66dfc4edbf411ac36fb07827bfce53f688748b26",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/8.png",
+      "size": 148577,
+      "sha256": "d401b1e7ff53f50da22e914455fe0120b7a0b3ecfe3083afa991d683b3bd0145",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-3-17/9.png",
+      "size": 143632,
+      "sha256": "93000c3484f8af59bf25508538866e180bc7c8516e833a0313452464abc052d1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/1.png",
+      "size": 674817,
+      "sha256": "9eedfa9ee02b589e34ef514f224c31c88f91e78126c779020d84560f1b1c2716",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/10.png",
+      "size": 620678,
+      "sha256": "0cda5cd4aa8f6357acbbb5924b668bd7b44ec5ea3daa48cebee1fae0a5037ca8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/11.png",
+      "size": 269541,
+      "sha256": "c1a31b7158e82454902a8fda877d51c42b46ebce45e5c5f3a390f668133254c7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/12.png",
+      "size": 465126,
+      "sha256": "0f8f306fc243a84098e25fab02fbf17c021cf6e0c6d628ed0f580e3998ca7b8f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/13.png",
+      "size": 482942,
+      "sha256": "e0717d77ab1e6d2b5d365f9a036ce722014a6edb00a47061c08e53e9e4ae2144",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/14.png",
+      "size": 333827,
+      "sha256": "17603459b61c6f2049f4597a1b3c1eeeabc0a1323c717fda2b8bee2c6cc97baf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/15.png",
+      "size": 386784,
+      "sha256": "d55c4c47f1e1fc928dfc7c94eab4356ab623129d638b4de70af319adb06b2b5e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/16.png",
+      "size": 214737,
+      "sha256": "ce380fcd0bdf20fd735b82617eb9efb4e700c680f5a1bbb230d242fbf5663acb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/17.png",
+      "size": 224058,
+      "sha256": "8a5a6ff495d3ebc37cd706909142cd5f9179b38e72ad44c03285c443e8a13329",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/18.png",
+      "size": 133664,
+      "sha256": "b1cf4db6f49ca22a107453f6f89c7d76c364b7a582b27233bd595c169065cfee",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/19.png",
+      "size": 594134,
+      "sha256": "b8b674ccfbdc942a0415c8f65c25888b2722e4697d3be14d561df547d7b5cf3a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/2.png",
+      "size": 332427,
+      "sha256": "3945f1e9fdf4530f3d65674c310d6864f1a53a6757f5ccd5a143bbd7c18d98b0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/3.png",
+      "size": 306650,
+      "sha256": "eb9858a5701d6a70edb8e49c0f2e664664bcf364ecf7b337e04cc390f0dd54f1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/4.png",
+      "size": 421927,
+      "sha256": "c88ca7fe855b280621b2706a31b4b257efecaa99a4932e6b4e9c76b03bfda461",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/5.png",
+      "size": 342382,
+      "sha256": "dff25c30ec91e3356f4c2fd480c5631d3d6c9f99bdb94b52269424ff74efd8a8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/6.png",
+      "size": 363734,
+      "sha256": "3995b05c7a4100621432cc74e7503922244ec91a175e7757736036bf3002d8bb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/7.png",
+      "size": 274364,
+      "sha256": "98a4728b1f04e5f3962d6dd89b7cf3636d2caf99a5dea4394fdbca80cabe4e21",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/8.png",
+      "size": 406536,
+      "sha256": "b684cc6d237e4c444b9178090141439163d17bcfb26f1f92783acb7545f8983c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/assets/thariq-26-4-16/9.png",
+      "size": 449861,
+      "sha256": "6f12850ca37b5ddec0bb2e4b4e965e0daf4974791278870ad9bfca6829783f29",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tips/claude-boris-10-tips-01-feb-26.md",
+      "size": 7395,
+      "sha256": "1f3a35cc279216b68e75c4dc51885d1ff81392065fadc7d7622a2b2e00ae5b69",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-boris-12-tips-12-feb-26.md",
+      "size": 7662,
+      "sha256": "648e465a79bfb214010b07152a6c03115ce75e0d73f68465a6f017e8c0c53c1a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-boris-13-tips-03-jan-26.md",
+      "size": 7045,
+      "sha256": "3098348b7132204b183e1e5ee6e43b97dae227f2bf05a515d06ccd0125ab3350",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-boris-15-tips-30-mar-26.md",
+      "size": 9544,
+      "sha256": "89c6c8f760ddbb2c0734f431b8d4dc5368c1fbbb7679c95cee765692c19375a9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-boris-2-tips-10-mar-26.md",
+      "size": 1872,
+      "sha256": "2eb438e427a20447e47086710be01f47d7c2a840a55e6f6051e4dd6c80a8a479",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-boris-2-tips-25-mar-26.md",
+      "size": 2331,
+      "sha256": "137d3f20cf78741cf531aba2af92e2ba2741e5157da25eb8d2e24724ffa918d7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-boris-6-tips-16-apr-26.md",
+      "size": 5289,
+      "sha256": "8f5c8d10a2547c55644cbef9885d60fa6aec760c8cd66ca6403152ac46c11f92",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-thariq-tips-16-apr-26.md",
+      "size": 10352,
+      "sha256": "a9dbff2b701a09dfb20164e626ed36f8b5d5a813d41d6a32c90abfcdb3b79714",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tips/claude-thariq-tips-17-mar-26.md",
+      "size": 14311,
+      "sha256": "4f94648a6c6a6382161c2d1c02e4d0e4f4b1a72eab49ecbf794bc9210e888b78",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tutorial/day0/assets/login.png",
+      "size": 82673,
+      "sha256": "3d5c16fc2a0e54746ab459e5b316187faff148ed5d4dbae8290659b76f2cc431",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "tutorial/day0/linux.md",
+      "size": 3749,
+      "sha256": "d70122893c7602f80c7e9be820bab758684e4222a0843bc62de7f24372db04a7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tutorial/day0/mac.md",
+      "size": 574,
+      "sha256": "3ddf94418a2f08a606ca29966f49a415610f45685bcc3d7c88a64cc0ab9c95c4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tutorial/day0/README.md",
+      "size": 1658,
+      "sha256": "ce1619900df079e4631ef3cda571603e024349dfbfcc686510922a212e40d9f7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tutorial/day0/windows.md",
+      "size": 774,
+      "sha256": "6bd787a67ed0eec1314d526a9f040beb516adfad1710775206cea1fe873ded7d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tutorial/day1/README.md",
+      "size": 6167,
+      "sha256": "7d0c306e3af74acfcd0f8519bca6c1c32e087f856bd2fd83b22758252cd1ca73",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-boris-lennys-podcast-19-feb-26.md",
+      "size": 110614,
+      "sha256": "7aad9fd087135d5ed6222735ca8276b8ffef8cf44e310d6ab54a058ddc25226d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-boris-pragmatic-engineer-04-mar-26.md",
+      "size": 121478,
+      "sha256": "45eb10dd450e98bf1b4e96ee8dc7e7b8c58f1d8a20535b08d2ebfc32233f6322",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-boris-ryan-peterman-15-dec-25.md",
+      "size": 98984,
+      "sha256": "6c20e05eb1ff52e664976f01f06ce0baed49e17c5614e2824cdbc9de94e0b056",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-boris-y-combinator-17-feb-26.md",
+      "size": 68587,
+      "sha256": "1773690eeb65295d075816222ca1fcc93caffaf1a6da64faf145a9b36ffdc271",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-cat-every-29-oct-25.md",
+      "size": 88796,
+      "sha256": "7c7a2784424de75e8e6ea2e61eb9a771c7898272c51acd2a545e9dba2de91ed6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-dex-mlops-community-24-mar-26.md",
+      "size": 36208,
+      "sha256": "126ddf8305839694927eda234598aa99795e85f19003741b8486af9ad0d4eea7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-karpathy-ai-engineer-02-may-26.md",
+      "size": 30145,
+      "sha256": "1941a386230a3b694cda9d29aded6e82deee572595cf2668f10ff7f711fc010f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "videos/claude-matt-pocock-24-apr-26.md",
+      "size": 88926,
+      "sha256": "87d58effa16d07454b30f5a302a1f775665e6a4f4624e510fb1908118fe8bd94",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

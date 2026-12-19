@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Planning"
+  short_description: "Turn goals into scoped, verifiable implementation plans"
+  default_prompt: "Use $brain-planning to handle this work with its focused workflow."

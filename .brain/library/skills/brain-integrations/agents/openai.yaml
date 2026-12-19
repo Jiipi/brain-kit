@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Integrations"
+  short_description: "Guide opt-in MCP integration presets without secrets"
+  default_prompt: "Use $brain-integrations to handle this work with its focused workflow."

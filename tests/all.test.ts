@@ -1,0 +1,9 @@
+import "./unit/config-managed.test.js";
+import "./unit/task-memory.test.js";
+import "./unit/personal-context.test.js";
+import "./unit/hooks.test.js";
+import "./unit/inspect.test.js";
+import "./golden/host-output.test.js";
+import "./behavioral/evals.test.js";
+import "./e2e/portable.test.js";
+import "./e2e/setup.test.js";

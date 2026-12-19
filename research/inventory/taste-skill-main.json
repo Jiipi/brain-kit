@@ -1,0 +1,471 @@
+{
+  "repo": "taste-skill-main",
+  "snapshotSha256": "3b93769e9b1497283f59accd8e5bc5eb2142ba61a35608959cacbcb11257ae0f",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "size": 501,
+      "sha256": "669b9a23f5b46326946465198829ff6d35a9b7fd36abc6b4a2ef652f02e615e2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "size": 447,
+      "sha256": "bc9ddf22f1025944447bf56197e35a65aef0f8921fc7e68c616d4599d3d8bbf4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "size": 959,
+      "sha256": "bb3a5ee79ef5a6d292b0298d7bba686200fad1bd6e1f71a7091fadf26a64ff63",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "size": 17,
+      "sha256": "38f3a3fac585c3c35d6ed2297baba8d2d22ea974fa9799f842771c2f7c42d916",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "assets/.gitkeep",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "agents-main/plugins/plugin-eval/src/plugin_eval/layers/__init__.py"
+    },
+    {
+      "path": "assets/readme-banner.webp",
+      "size": 99902,
+      "sha256": "2ee8933393eb15190040135b4a5a2ab87456c5269398d0089ae1b376c8cfccbe",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/readme-buttons/btn-agent-skills.webp",
+      "size": 17150,
+      "sha256": "b1c4844cd59ce0b61e448933beab8988f25228b36a948354adc97da9878c9f50",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/readme-buttons/btn-changelog.webp",
+      "size": 15476,
+      "sha256": "49650fcb4739ad331b83d1b82e58b4047d6bb2565e413bb0238dd611adba6df5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/readme-buttons/btn-mit.webp",
+      "size": 12962,
+      "sha256": "ce87211af13ccb11991b02ce220164be06f719be022dd87a14f52f950208b61c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/readme-buttons/btn-site.webp",
+      "size": 19080,
+      "sha256": "1b776c5c6d91b4d32047eddceed3e03635117da2898737d193fcac4f45df2d55",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/readme-buttons/btn-tools.webp",
+      "size": 19698,
+      "sha256": "0fb2189928c221441c6c9398fb85af0b820f73aef133aed2b66b6f57e7e3d10b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/readme-cta-tasteskill.svg",
+      "size": 4864,
+      "sha256": "bd9c6ffff65c3b50b47d358bbdb5a68d524153e7cd905c6ef9c6afdd0f3e101c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/sponsors/animations-dev.webp",
+      "size": 16024,
+      "sha256": "37d37fd9b4181c0dfc1260fe7f11265a0c7fb5ee7dd54558c6c6733aa7a72cea",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/sponsors/emil-animations-dev.webp",
+      "size": 39216,
+      "sha256": "64dde04e4594bea4f17b48214f30fee884462faabd70b98feac50703bbbd9ef4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/sponsors/imgly-logo.svg",
+      "size": 1174,
+      "sha256": "2dd10ba9f8005d6b52149db678d611678609e653d0870b42cdb083fe9506e85f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/sponsors/sentdm.png",
+      "size": 4382,
+      "sha256": "e22c024eba502cf83b1d86018d310d23430b8173093dda9f9686190df1db0b48",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/sponsors/vercel-logo.svg",
+      "size": 242,
+      "sha256": "e1346e2d4f4d2e81f01939f5e333720c527185471dcdae90304f476766c1633f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/taste-skill-logo.png",
+      "size": 17279,
+      "sha256": "0a1071bf1b34238add2519dccd4e727cd5d269ef91dd467ea664aa80d83efaad",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/taste-skill-logo.webp",
+      "size": 3280,
+      "sha256": "f59c2954a0a2a32c4a65a3599d2d2834a2a4068820aa34c8b2c902491bafc16c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/vercel-oss-program-badge.svg",
+      "size": 13296,
+      "sha256": "edd338b3735bc2668b84d11d6f98b2704c45fae93fa5918d5cfbdcd6b43cf041",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 8272,
+      "sha256": "55a81cbf8d45c5ca064b21d4ce61792e8d973c525cf2a65ee3e2c65f28b16f3b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/floria-bottom.webp",
+      "size": 170130,
+      "sha256": "cd9f6c6588b988a604ead58db5518b253f01388e1797388cf7578deb2f1894c9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "examples/floria-full.webp",
+      "size": 568180,
+      "sha256": "51cd51c4d436c4b9173efb336912213befd25b44d3aa2d9eb0bff12b155ea920",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "examples/floria-top.webp",
+      "size": 303012,
+      "sha256": "5de90622fc0adb6207102630ff5fcdd6505aa602a9aa90c28847345ff5c62ae0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1065,
+      "sha256": "4575a543ab88dad12ccea7d97e563d0bce5b448b06072e65d3264497dad326df",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.md",
+      "size": 14580,
+      "sha256": "40264d5e7be1a1b6105e60fefff310edbb19ca36a100547e0429d94bd5a1ac13",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/findings/empirical-results.md",
+      "size": 2820,
+      "sha256": "e48786188084a861079de1eb4f24a9896aed7318fb8a9254efc06c8e04ec36c3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/findings/references.md",
+      "size": 1512,
+      "sha256": "e2b1192c22274062b3beea8539024604df82fab5c009983f2bfa98a9d933b6c7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/README.md",
+      "size": 1870,
+      "sha256": "baec2b1cf754ce8c772cc169d9ab98c8440c314f47b126f39356df6aafc34a75",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/remediation/architectural-patterns.md",
+      "size": 3142,
+      "sha256": "d4503aee332ac71be509908a5c0455642af86b8c6aca2be561c6b7ab017fdade",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/remediation/parameter-tuning.md",
+      "size": 2856,
+      "sha256": "efa8888a0849947be26d7b7185f1ec689f56da7400d415943e5b53ceb67d881c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/remediation/prompt-engineering.md",
+      "size": 3261,
+      "sha256": "d702f06f68ccb367958e79b05093dc9dd5e6d37995569e89c8fb68fa720300d9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/remediation/reference-prompts.md",
+      "size": 2363,
+      "sha256": "b39dd6724397684081bdb41a8a407b60853d5152522fc4c1e305984cdb03fe0d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/root-causes/cognitive-shortcuts.md",
+      "size": 2124,
+      "sha256": "d0400b85c5f4f63904eab21689c00c218b227bb474d9a7b3c24607f21a6071f7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/root-causes/output-limits.md",
+      "size": 2568,
+      "sha256": "acd1cbf44e931409343dc588cac5b4d7254bc40040889b70be1ca1fb745dda85",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/root-causes/rlhf-and-compute.md",
+      "size": 2165,
+      "sha256": "c0563aaf6fd9cfc68f765ed0a0d12344d27bfc03a8706ff8791bf10327d2f981",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/laziness/root-causes/training-data-bias.md",
+      "size": 1666,
+      "sha256": "433b4fbec70c06aa710bc69492c58f9013360cb3ef63dddb485148359005cfdd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "research/README.md",
+      "size": 368,
+      "sha256": "6af3f83631c2fcb740df05ba5b1bad447745f5ee8677a12dbe41b5cdae765d62",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/build-emil-sponsor-row.mjs",
+      "size": 1112,
+      "sha256": "4e48beb43439e2f1136d36c1c1a00554bd6136700812b7f7d4890d5f4972ed18",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/convert-readme-assets-webp.mjs",
+      "size": 4228,
+      "sha256": "e3439bbef12845b07bb0475a34a9f4b8695a9db8d9621c40aebecb9d1dce9edd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/process-readme-buttons.mjs",
+      "size": 3010,
+      "sha256": "10090fe18260cea2b99306ad7b27e3ccfa7b907e6a25fe26960d988de0a38802",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/process-sponsor-badge.mjs",
+      "size": 2396,
+      "sha256": "31fe1016f562ab736ff7240d054ccb81592b23942e33f0885ca57c3d5c143996",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skill.sh",
+      "size": 897,
+      "sha256": "adfa39e7ef08dc030500de961cf40b4089463c7f4c302ad29bf20b21ae0fc53d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/brandkit/SKILL.md",
+      "size": 15992,
+      "sha256": "b0c4837e1bd140ca816ae54948754ddd2ac1e2a4d3619363777a80caf00b2ede",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/brutalist-skill/SKILL.md",
+      "size": 8456,
+      "sha256": "fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/gpt-tasteskill/SKILL.md",
+      "size": 7857,
+      "sha256": "2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/image-to-code-skill/SKILL.md",
+      "size": 36442,
+      "sha256": "4c060a8064a8b13380bc2ef3d6e6a1d0b1e316aa093cd9807d0ce9e4eeb037fa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/imagegen-frontend-mobile/SKILL.md",
+      "size": 40326,
+      "sha256": "8a33389979f3074fa0926678e266ad2eb9234624472254469fc1ad916b9caa24",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/imagegen-frontend-web/SKILL.md",
+      "size": 36854,
+      "sha256": "6b5c2256522fdba1e3313eafa3d743b960a7b13ec029d3e6586e04b23327c1f8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/llms.txt",
+      "size": 1846,
+      "sha256": "c34dc218fe2940a3944967add63e4220e43975f5b15b31b8a280e73055484301",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/minimalist-skill/SKILL.md",
+      "size": 7901,
+      "sha256": "36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/output-skill/SKILL.md",
+      "size": 2592,
+      "sha256": "e5bf48b1ae561511439cf71672209a10a88cee0968cc925909ff861dfa0a96a7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/redesign-skill/SKILL.md",
+      "size": 15060,
+      "sha256": "98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/soft-skill/SKILL.md",
+      "size": 10561,
+      "sha256": "e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/stitch-skill/DESIGN.md",
+      "size": 12053,
+      "sha256": "0ab6740c4ebb1966dbceddb823a66d4bf027e960efbd73faca56cbf8370ae2ad",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/stitch-skill/SKILL.md",
+      "size": 11851,
+      "sha256": "46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/taste-skill/SKILL.md",
+      "size": 87253,
+      "sha256": "aa194351b246b8b4799099d4ed7b033d29eab6e6e3d58d8d2172978be7b3ec89",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/taste-skill-v1/SKILL.md",
+      "size": 21195,
+      "sha256": "033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Personal Context"
+  short_description: "Use scoped profile, voice, and examples when relevant"
+  default_prompt: "Use $brain-personal-context to apply only the personal context relevant to this task."

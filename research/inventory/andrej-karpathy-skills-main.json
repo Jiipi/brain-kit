@@ -1,0 +1,78 @@
+{
+  "repo": "andrej-karpathy-skills-main",
+  "snapshotSha256": "383cedf9095bfecdfa48022e25e4d4380c5275cdd4eb23d8934c26091f324fd6",
+  "files": [
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "size": 758,
+      "sha256": "9e5d3a1e84c7a49eff1be18b698018c58fdef3bf6f6c94729c663f7577ca3032",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "size": 390,
+      "sha256": "52919436493fc5403e3022c45dff0d6a82f0047c02b17797e2bad14b3ec22ce9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".cursor/rules/karpathy-guidelines.mdc",
+      "size": 2638,
+      "sha256": "259cf32ac1a493b7bf863992bbb968079a2b6ffdce99dad092ec6f4e2764717d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CLAUDE.md",
+      "size": 2357,
+      "sha256": "694a2d721e41c385f3db492838c23299826df5ba9809e3b0721aac70021e196a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CURSOR.md",
+      "size": 1955,
+      "sha256": "ef0850c959524000801ce8ea6b8393b00196cb502ff407fb4a449b45e15ae937",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "EXAMPLES.md",
+      "size": 14838,
+      "sha256": "9bc0ba934077a0514bab0fc7a4ffad37ecd40bfddf57f29d0b8cef5e5b3d1f28",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.md",
+      "size": 6198,
+      "sha256": "daf314efb31894b86d68b67786c820bd8470bb2126e578ba9cd0e3e2667883f8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.zh.md",
+      "size": 6042,
+      "sha256": "39b2907faf3d2456100259977175a5ffa5dc464a535c7c916483390a46350a02",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "skills/karpathy-guidelines/SKILL.md",
+      "size": 2518,
+      "sha256": "6e22cc54cb02a5e98ae42d06d9d7292db0c1b43894831b32879beb0166b2aea7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

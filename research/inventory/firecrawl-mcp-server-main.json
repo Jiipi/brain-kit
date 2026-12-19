@@ -1,0 +1,736 @@
+{
+  "repo": "firecrawl-mcp-server-main",
+  "snapshotSha256": "400c26020bffc79438667bdd70941a21ae16d8b84212fac843cbad9fe230d285",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "size": 69,
+      "sha256": "ce958124b326786c6d3a688c291e08153060b6cafc51547e1052050af8d034af",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".eslintrc.json",
+      "size": 778,
+      "sha256": "f2ed486c7840443aa91b96f7624a3ade6fb0399e9f0099606df293d4c6087580",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 551,
+      "sha256": "30455fd3d3d8cc2b150b47e01126e807cf32ba7a629440c23590251e033b153f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/ci(1).yml",
+      "size": 551,
+      "sha256": "30455fd3d3d8cc2b150b47e01126e807cf32ba7a629440c23590251e033b153f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/.github/workflows/ci.yml"
+    },
+    {
+      "path": ".github/workflows/image-staging.yml",
+      "size": 949,
+      "sha256": "26f29c79aadf0ea4ded5f4a98d65c3f58d2e1c3164f78c666d2f8bcfa8b2e327",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/image-staging(1).yml",
+      "size": 949,
+      "sha256": "26f29c79aadf0ea4ded5f4a98d65c3f58d2e1c3164f78c666d2f8bcfa8b2e327",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/.github/workflows/image-staging.yml"
+    },
+    {
+      "path": ".github/workflows/image.yml",
+      "size": 904,
+      "sha256": "f4c584d57698927e0bd509da60a58d408617a3a127025f6b1b6618be20b04082",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/image(1).yml",
+      "size": 904,
+      "sha256": "f4c584d57698927e0bd509da60a58d408617a3a127025f6b1b6618be20b04082",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/.github/workflows/image.yml"
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "size": 2024,
+      "sha256": "bd733f33a00a2cbf27f3d3a686c15eb0969c929656b43089d5181bd4021940d3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/publish(1).yml",
+      "size": 2024,
+      "sha256": "bd733f33a00a2cbf27f3d3a686c15eb0969c929656b43089d5181bd4021940d3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/.github/workflows/publish.yml"
+    },
+    {
+      "path": ".gitignore",
+      "size": 265,
+      "sha256": "e9a68ddb1287aeac86a1b34dda6a09ace574eabcffd3f523799120ee53c0466c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".prettierrc",
+      "size": 125,
+      "sha256": "b707eeb2c8bf66aaf90a23e4a4ba05f0fd0153a60b2e664b447880cfa4e92097",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "(1).gitignore",
+      "size": 265,
+      "sha256": "e9a68ddb1287aeac86a1b34dda6a09ace574eabcffd3f523799120ee53c0466c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/.gitignore"
+    },
+    {
+      "path": "(1).prettierrc",
+      "size": 125,
+      "sha256": "b707eeb2c8bf66aaf90a23e4a4ba05f0fd0153a60b2e664b447880cfa4e92097",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/.prettierrc"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 5570,
+      "sha256": "8133207ca72e9092ea94e08776ce5f10da4d31a795f7996238c0cfe7b04f307c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CHANGELOG(1).md",
+      "size": 5570,
+      "sha256": "8133207ca72e9092ea94e08776ce5f10da4d31a795f7996238c0cfe7b04f307c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/CHANGELOG.md"
+    },
+    {
+      "path": "docker/entrypoint.sh",
+      "size": 690,
+      "sha256": "d464715a0588097336d57eac68d2cbad3745b62c95a1aa155e07ae0969c2c80f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docker/entrypoint(1).sh",
+      "size": 690,
+      "sha256": "d464715a0588097336d57eac68d2cbad3745b62c95a1aa155e07ae0969c2c80f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/docker/entrypoint.sh"
+    },
+    {
+      "path": "docker/nginx.conf",
+      "size": 9349,
+      "sha256": "3a8c48f8aa096c05507f9aa3e81f43a9e5387ef8126c3b981e05d272bcdd2802",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docker/nginx(1).conf",
+      "size": 9349,
+      "sha256": "3a8c48f8aa096c05507f9aa3e81f43a9e5387ef8126c3b981e05d272bcdd2802",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/docker/nginx.conf"
+    },
+    {
+      "path": "Dockerfile",
+      "size": 1381,
+      "sha256": "ffb36ca33533c900505a3c7ff0c27ded82376096a9902df1cebf847d493493d8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Dockerfile.service",
+      "size": 1333,
+      "sha256": "1d6a350d3e42d70b62a0379b4eec2c431073b7efa93c24fd393e320a610c4f12",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Dockerfile(1)",
+      "size": 1381,
+      "sha256": "ffb36ca33533c900505a3c7ff0c27ded82376096a9902df1cebf847d493493d8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/Dockerfile"
+    },
+    {
+      "path": "Dockerfile(1).service",
+      "size": 1333,
+      "sha256": "1d6a350d3e42d70b62a0379b4eec2c431073b7efa93c24fd393e320a610c4f12",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/Dockerfile.service"
+    },
+    {
+      "path": "docs/search-profile.md",
+      "size": 4143,
+      "sha256": "e7e9c9ffb67f46719cdca4a2de3bd23b2656d353ab7fc5fc1a80a7ae2a9f6529",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/search-profile(1).md",
+      "size": 4143,
+      "sha256": "e7e9c9ffb67f46719cdca4a2de3bd23b2656d353ab7fc5fc1a80a7ae2a9f6529",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/docs/search-profile.md"
+    },
+    {
+      "path": "glama.json",
+      "size": 101,
+      "sha256": "8bc686d7adbf06f2bbe64f2054011a9e27386537d70e460779f94b2385225f76",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "glama(1).json",
+      "size": 101,
+      "sha256": "8bc686d7adbf06f2bbe64f2054011a9e27386537d70e460779f94b2385225f76",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/glama.json"
+    },
+    {
+      "path": "img/fire.png",
+      "size": 2726130,
+      "sha256": "b5c10fa59c54bca84f68b34d41ecda76e0f73a307cf909ebfb327d7f868547c8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "img/fire(1).png",
+      "size": 2726130,
+      "sha256": "b5c10fa59c54bca84f68b34d41ecda76e0f73a307cf909ebfb327d7f868547c8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/img/fire.png"
+    },
+    {
+      "path": "img/firecrawl-logo.png",
+      "size": 102873,
+      "sha256": "469f859f6636e34dd1961e236ab583db715ad6a1f1aa8b2e48dde61d6e027da4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "img/firecrawl-logo(1).png",
+      "size": 102873,
+      "sha256": "469f859f6636e34dd1961e236ab583db715ad6a1f1aa8b2e48dde61d6e027da4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/img/firecrawl-logo.png"
+    },
+    {
+      "path": "img/firecrawl-wordmark.png",
+      "size": 35708,
+      "sha256": "a75ddd3127dbc74eb265121b54addcf6e0f74edeb88e47e43bc841a2fa3f23d9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "img/firecrawl-wordmark(1).png",
+      "size": 35708,
+      "sha256": "a75ddd3127dbc74eb265121b54addcf6e0f74edeb88e47e43bc841a2fa3f23d9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/img/firecrawl-wordmark.png"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1065,
+      "sha256": "9c12811442b47e27f690be7cf0252f6bf93ddee18476f13e0fc6b4badb09c22c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "LICENSE(1)",
+      "size": 1065,
+      "sha256": "9c12811442b47e27f690be7cf0252f6bf93ddee18476f13e0fc6b4badb09c22c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/LICENSE"
+    },
+    {
+      "path": "package.json",
+      "size": 2191,
+      "sha256": "acf47bc1a847f03574561f9ac0443141a91d6f26bd5ce44b639c36ac0e04fe8d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "package(1).json",
+      "size": 2191,
+      "sha256": "acf47bc1a847f03574561f9ac0443141a91d6f26bd5ce44b639c36ac0e04fe8d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/package.json"
+    },
+    {
+      "path": "patches/fastmcp@4.3.2.patch",
+      "size": 4805,
+      "sha256": "4ce43b72d62ea76fc9a1cc3a6244a4258d3311a6d369cbe171b5186b3139b489",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "patches/fastmcp@4.3.2(1).patch",
+      "size": 4805,
+      "sha256": "4ce43b72d62ea76fc9a1cc3a6244a4258d3311a6d369cbe171b5186b3139b489",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/patches/fastmcp@4.3.2.patch"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "size": 107590,
+      "sha256": "092a8a8de9be2d972896bfadd726ea0aaa6ee2d19b401ff348e1719a23b9139f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "generated-lockfile"
+    },
+    {
+      "path": "pnpm-lock(1).yaml",
+      "size": 107590,
+      "sha256": "092a8a8de9be2d972896bfadd726ea0aaa6ee2d19b401ff348e1719a23b9139f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/pnpm-lock.yaml"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "size": 110,
+      "sha256": "aa797af352a8f53be2ac8a16fa7fc1f84f7ef31d79dca59df218a7bdf76391c5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "pnpm-workspace(1).yaml",
+      "size": 110,
+      "sha256": "aa797af352a8f53be2ac8a16fa7fc1f84f7ef31d79dca59df218a7bdf76391c5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/pnpm-workspace.yaml"
+    },
+    {
+      "path": "README.md",
+      "size": 36679,
+      "sha256": "298194cdf03241443970e60fc85844a644ee2ce1c4103f6bbc1636b1bcea0fb0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README(1).md",
+      "size": 36679,
+      "sha256": "298194cdf03241443970e60fc85844a644ee2ce1c4103f6bbc1636b1bcea0fb0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/README.md"
+    },
+    {
+      "path": "scripts/agent-metadata-policy.mjs",
+      "size": 12626,
+      "sha256": "7b72ed24fa4b269b5cc6c18ba9b9cbbaefa0937c028c3d29e917b73648379e3d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/agent-metadata-policy(1).mjs",
+      "size": 12626,
+      "sha256": "7b72ed24fa4b269b5cc6c18ba9b9cbbaefa0937c028c3d29e917b73648379e3d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/scripts/agent-metadata-policy.mjs"
+    },
+    {
+      "path": "server.json",
+      "size": 850,
+      "sha256": "0268ad3481e544e99e5eb8bf53b3aa81ccd759533cd2e7feac7a0400a7487414",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "server(1).json",
+      "size": 850,
+      "sha256": "0268ad3481e544e99e5eb8bf53b3aa81ccd759533cd2e7feac7a0400a7487414",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/server.json"
+    },
+    {
+      "path": "smithery.yaml",
+      "size": 812,
+      "sha256": "abaff1652257b4cf7a50c0f291dcfb1a2d76c7637965fe6a932b06f3f0a8a665",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "smithery(1).yaml",
+      "size": 812,
+      "sha256": "abaff1652257b4cf7a50c0f291dcfb1a2d76c7637965fe6a932b06f3f0a8a665",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/smithery.yaml"
+    },
+    {
+      "path": "src/developer.ts",
+      "size": 4740,
+      "sha256": "96056c7e68471d861ffa0f6b8ba42ef20c97b775347b9e48046b610bcaf3ab4e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/developer(1).ts",
+      "size": 4740,
+      "sha256": "96056c7e68471d861ffa0f6b8ba42ef20c97b775347b9e48046b610bcaf3ab4e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/developer.ts"
+    },
+    {
+      "path": "src/index.ts",
+      "size": 121083,
+      "sha256": "4f4caa7743ca04e915df8ef890ee049da232271f2fb86f68953b08698472226e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/index(1).ts",
+      "size": 121083,
+      "sha256": "4f4caa7743ca04e915df8ef890ee049da232271f2fb86f68953b08698472226e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/index.ts"
+    },
+    {
+      "path": "src/keyless-client-ip.ts",
+      "size": 1046,
+      "sha256": "ac915955036ba35b76d1537dc7efd92e30c3d109e54210d9f8aedea84263cdba",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/keyless-client-ip(1).ts",
+      "size": 1046,
+      "sha256": "ac915955036ba35b76d1537dc7efd92e30c3d109e54210d9f8aedea84263cdba",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/keyless-client-ip.ts"
+    },
+    {
+      "path": "src/legacy/index.md",
+      "size": 47354,
+      "sha256": "faf62bd4b82bf7abc98c9cc28f98f9afb28a6b7ea2352d1a61902c4adc845c30",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/legacy/index(1).md",
+      "size": 47354,
+      "sha256": "faf62bd4b82bf7abc98c9cc28f98f9afb28a6b7ea2352d1a61902c4adc845c30",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/legacy/index.md"
+    },
+    {
+      "path": "src/monitor.ts",
+      "size": 16300,
+      "sha256": "1905f58c46d7c6bac754ae7cff936ee395108757fffed6874259c0d4bcfc6f68",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/monitor(1).ts",
+      "size": 16300,
+      "sha256": "1905f58c46d7c6bac754ae7cff936ee395108757fffed6874259c0d4bcfc6f68",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/monitor.ts"
+    },
+    {
+      "path": "src/research.ts",
+      "size": 17172,
+      "sha256": "7b0c47e7a4a1ba8d3fc050afdc8938feb910098877a4edf2c140e9ec706fb25b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/research(1).ts",
+      "size": 17172,
+      "sha256": "7b0c47e7a4a1ba8d3fc050afdc8938feb910098877a4edf2c140e9ec706fb25b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/research.ts"
+    },
+    {
+      "path": "src/session-credential.ts",
+      "size": 2643,
+      "sha256": "6e437f5af3b24ff7eee4e9735bfcba2acca6864ed3e97bb865b492c7597ab25d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/session-credential(1).ts",
+      "size": 2643,
+      "sha256": "6e437f5af3b24ff7eee4e9735bfcba2acca6864ed3e97bb865b492c7597ab25d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/session-credential.ts"
+    },
+    {
+      "path": "src/www-authenticate.ts",
+      "size": 130,
+      "sha256": "8514db5e3e1bf2c041c2ef995531ccb43b6ace55de87db703a9e67280c25cdda",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/www-authenticate(1).ts",
+      "size": 130,
+      "sha256": "8514db5e3e1bf2c041c2ef995531ccb43b6ace55de87db703a9e67280c25cdda",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/src/www-authenticate.ts"
+    },
+    {
+      "path": "tests/agent-metadata-policy.test.mjs",
+      "size": 6412,
+      "sha256": "9f6ce200686d27d18ec493694886b5062f87d52346453f37d823b579f02c42f4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/agent-metadata-policy.test(1).mjs",
+      "size": 6412,
+      "sha256": "9f6ce200686d27d18ec493694886b5062f87d52346453f37d823b579f02c42f4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tests/agent-metadata-policy.test.mjs"
+    },
+    {
+      "path": "tests/mcp-search-profile.test.mjs",
+      "size": 31025,
+      "sha256": "a65af46080a1d13c571b53754a2cc937477bbb0cc8c42b16685e62fa985baa72",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/mcp-search-profile.test(1).mjs",
+      "size": 31025,
+      "sha256": "a65af46080a1d13c571b53754a2cc937477bbb0cc8c42b16685e62fa985baa72",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tests/mcp-search-profile.test.mjs"
+    },
+    {
+      "path": "tests/mcp-smoke.test.mjs",
+      "size": 79033,
+      "sha256": "1e75fec110949510138d145ad978241fcab0f6abafd22cd07eca044d6c5c00fd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/mcp-smoke.test(1).mjs",
+      "size": 79033,
+      "sha256": "1e75fec110949510138d145ad978241fcab0f6abafd22cd07eca044d6c5c00fd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tests/mcp-smoke.test.mjs"
+    },
+    {
+      "path": "tests/nginx-config.test.mjs",
+      "size": 4699,
+      "sha256": "28292495ec545e94fd9c22e8f368b21834a8a7290f1be563df299cbe9c3c0219",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/nginx-config.test(1).mjs",
+      "size": 4699,
+      "sha256": "28292495ec545e94fd9c22e8f368b21834a8a7290f1be563df299cbe9c3c0219",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tests/nginx-config.test.mjs"
+    },
+    {
+      "path": "tests/readme-security.test.mjs",
+      "size": 535,
+      "sha256": "7cd15de759de1e86e16b9078abc42bf3664db7f78cabda67960007b9f4fcdd11",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/readme-security.test(1).mjs",
+      "size": 535,
+      "sha256": "7cd15de759de1e86e16b9078abc42bf3664db7f78cabda67960007b9f4fcdd11",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tests/readme-security.test.mjs"
+    },
+    {
+      "path": "tests/www-authenticate.test.mjs",
+      "size": 599,
+      "sha256": "7594808104124ef3f9b7a60971f32ff5b45cf81173b8e6e1a308901dbb84f25d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/www-authenticate.test(1).mjs",
+      "size": 599,
+      "sha256": "7594808104124ef3f9b7a60971f32ff5b45cf81173b8e6e1a308901dbb84f25d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tests/www-authenticate.test.mjs"
+    },
+    {
+      "path": "tsconfig.json",
+      "size": 329,
+      "sha256": "13c25c087872a297b8d0c40d88223cd613c302fe35807120451f270f5edf65ae",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tsconfig(1).json",
+      "size": 329,
+      "sha256": "13c25c087872a297b8d0c40d88223cd613c302fe35807120451f270f5edf65ae",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tsconfig.json"
+    },
+    {
+      "path": "tsup.config.ts",
+      "size": 254,
+      "sha256": "3ab47544599727a2882ef2d0283295b1ef4d56695717e7aef340dd540eac48a1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tsup.config(1).ts",
+      "size": 254,
+      "sha256": "3ab47544599727a2882ef2d0283295b1ef4d56695717e7aef340dd540eac48a1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/tsup.config.ts"
+    },
+    {
+      "path": "VERSIONING.md",
+      "size": 3957,
+      "sha256": "da49db4b04b448bd2838c694d993d80f59e4ac10f8b1ce71cc4cbf5476d69af9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VERSIONING(1).md",
+      "size": 3957,
+      "sha256": "da49db4b04b448bd2838c694d993d80f59e4ac10f8b1ce71cc4cbf5476d69af9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "firecrawl-mcp-server-main/VERSIONING.md"
+    }
+  ]
+}

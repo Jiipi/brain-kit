@@ -1,0 +1,31 @@
+{
+  "brain-kit": {
+    "enabled": true,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node \"../.brain/bin/brain.mjs\" hook SessionStart --host antigravity",
+        "timeout": 5
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"../.brain/bin/brain.mjs\" hook PreToolUse --host antigravity",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node \"../.brain/bin/brain.mjs\" hook Stop --host antigravity",
+        "timeout": 10
+      }
+    ]
+  }
+}

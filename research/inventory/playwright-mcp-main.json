@@ -1,0 +1,278 @@
+{
+  "repo": "playwright-mcp-main",
+  "snapshotSha256": "9632244f4dcf3e74e7299814c603f646925b3c6e064a0ec8d7bb9ff5a6348012",
+  "files": [
+    {
+      "path": ".azure-pipelines/publish.yml",
+      "size": 4141,
+      "sha256": "a8cdc1a18e202b4c2e2a3ea0eacab9f240bc96df2da4fd558bde1c0c9c7c78ce",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude/skills/release.md",
+      "size": 4860,
+      "sha256": "6b0f2cf11f73cad88dd25d60fc57af857f0997f8087b1fbedc28b0452b58eb7f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".devcontainer/devcontainer.json",
+      "size": 560,
+      "sha256": "d97f130e95fc696d38ce042cdacbcd38bddc9bedeea9aa91a59acc636267a60f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 1803,
+      "sha256": "d74e76700a89e91699c253af306d67afafb0a02ebda2d263f02a18e1249dd0b8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "size": 5809,
+      "sha256": "070281eae3185cdd1e2aeec7d86c48132b68ecc0e6212267807ecf380552c330",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".gitignore",
+      "size": 95,
+      "sha256": "8ed27c83e5a37755f8238ee2b81458e323cd70e98923bd13c4d9547008d1eb82",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".npmignore",
+      "size": 55,
+      "sha256": "16a2b260285c007d879feead0ca03e5d2884ce18eb3088189098f59d5a1b9e3c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CLAUDE.md",
+      "size": 1352,
+      "sha256": "e4cf26b7670c61bd23be10c66a4879467e5c9f3e341603116b147b803b4ef244",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "cli.js",
+      "size": 1192,
+      "sha256": "70dab09ab9a5bc1943fb78e2655f00af7349f9931073833919f19c5d7d786ad6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "config.d.ts",
+      "size": 7667,
+      "sha256": "e69a084dfc507560d9c3cc2e71e7998282d8564d2d3e6e9900e5b42c77996a31",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 6684,
+      "sha256": "38d5a0879da77ef822b5732bc568b5b4d30772121d5c56211711d39a5dd16fa3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Dockerfile",
+      "size": 2220,
+      "sha256": "41e83e38643c3c8cf741d0030926ad106a3d0b832efb82d265525ed3b38a6d11",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "index.d.ts",
+      "size": 901,
+      "sha256": "ccd9400e038c1036a35e28575c59ce0f6722324d5c4119540ef710626c816d24",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "index.js",
+      "size": 747,
+      "sha256": "28c639173fb79f5cae1ed44519995cea0dd2aee2f4a48a2511f06f153802b946",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "LICENSE",
+      "size": 11552,
+      "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "package-lock.json",
+      "size": 45026,
+      "sha256": "3e6e9abb1999fe6b764dcc1e88edc04dcea2171ac7a0a8ddb49e358b961d0cdf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "generated-lockfile"
+    },
+    {
+      "path": "package.json",
+      "size": 1530,
+      "sha256": "f42e3f730da45db21bd2edfb01679a6a33a56126514dae09444d2ca88123ef8b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "playwright.config.ts",
+      "size": 1153,
+      "sha256": "36edc3cf584bb0c2589dcdd3cfdc47bf066d9579cfc6e05c960a3018a394b86c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.md",
+      "size": 61992,
+      "sha256": "8cd70d767f678bc655e3ad18f92ba88d9606046d18c281b65db3ad29efaac7f3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "roll.js",
+      "size": 1601,
+      "sha256": "773d07819112e2dcbaf08d5a4406fad45b2e1dafe5ab5dfc5f7bb5a508057a64",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 2656,
+      "sha256": "7b6976eec43edfa68b79a459dd089c56b7a395916dbf1a01bd11e6d86e12128f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "server.json",
+      "size": 497,
+      "sha256": "035c0501a0bd9f9e36a6b1f2f5f8237cd9e79ca89e394e1ed1b1ec9f408d67e3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "src/README.md",
+      "size": 281,
+      "sha256": "3d00272808ea1d6e079ae69638aa9f2b713309d0c082ee5d23aa6aa2d58587d5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/capabilities.spec.ts",
+      "size": 2513,
+      "sha256": "dfef9cacaee45711c0f571610ba358d652d4ec05bba508e1722fc90b3090df4a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/cli.spec.ts",
+      "size": 966,
+      "sha256": "4cfec191df5ecaeedf1ec262e5c3837ba2eaa25ee7b9c6eda91c2224c127360c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/click.spec.ts",
+      "size": 1580,
+      "sha256": "57f512b5956927ce1bbab2d4b1c3d6a69c761b88c5875cc208667b52cbda716f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/core.spec.ts",
+      "size": 982,
+      "sha256": "44d262c31ebb03dbabcf8761b2d5ec622b27fe1db1cb5338c0d26730b1e47021",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/fixtures.ts",
+      "size": 9662,
+      "sha256": "41809ee7c1e84c1f284afdd3903a50e0bc31a5b6a24a99429890b0ab47684e88",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/library.spec.ts",
+      "size": 1199,
+      "sha256": "234936b9c19ad37afea00e3b5a08c1461de08c7fde662742944eba0669fa94ca",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/testserver/cert.pem",
+      "size": 1809,
+      "sha256": "9c5776071c4c1fdfcacc9b5bf0180e286f37909bb6d6676a08293916a8e78088",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "cryptographic-artifact"
+    },
+    {
+      "path": "tests/testserver/index.ts",
+      "size": 5458,
+      "sha256": "c9b3c0d40c0ea53c6946195dd7985d24bf743a1b56dd53b3c0f5c6b8545dd13a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/testserver/key.pem",
+      "size": 3272,
+      "sha256": "f61fad657e42eeca0d813fec896d6933aa53f7870a32c0e11a4be8b9b722510e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "cryptographic-artifact"
+    },
+    {
+      "path": "tests/testserver/san.cnf",
+      "size": 418,
+      "sha256": "06b09d03e877e754e0576f5528a7f9c985a9a8f37fcbb2afaa50518783a18abf",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "update-readme.js",
+      "size": 8697,
+      "sha256": "e94b284bd551cba8cfc6a1e960870ba0ce8ae380e9baa119138f448e220e80a4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Simplification"
+  short_description: "Reduce accidental complexity without behavior drift"
+  default_prompt: "Use $brain-simplification to handle this work with its focused workflow."

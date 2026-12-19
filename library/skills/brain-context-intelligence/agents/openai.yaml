@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Context Intelligence"
+  short_description: "Use optional codebase context tools deliberately"
+  default_prompt: "Use $brain-context-intelligence to handle this work with its focused workflow."

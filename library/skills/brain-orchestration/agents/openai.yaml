@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Orchestration"
+  short_description: "Route non-trivial work through the verified brain loop"
+  default_prompt: "Use $brain-orchestration to handle this work with its focused workflow."

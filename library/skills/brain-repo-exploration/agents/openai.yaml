@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Repo Exploration"
+  short_description: "Map an unfamiliar repository before changing it"
+  default_prompt: "Use $brain-repo-exploration to handle this work with its focused workflow."

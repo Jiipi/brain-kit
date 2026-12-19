@@ -1,0 +1,373 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-19T19:29:48.114Z",
+  "outputs": [
+    {
+      "path": ".agents/rules/brain-kit.md",
+      "hash": "7ac41490a5ed361dabf8f83e29a7af28ccdd8cbae3ba73b5f2c9d56d3bf69987",
+      "kind": "generated-file"
+    },
+    {
+      "path": ".agents/skills/brain-debugging/agents/openai.yaml",
+      "hash": "df407bfdc020076d079ce8323a7d70ef21fc673f9ba3a978b1fd63380c6e158d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-debugging/references/root-cause-template.md",
+      "hash": "1d19d50f8c716dcda6bdf9d9ca9ed22f7f7d3f2267d753a36082ee3ee3cb412d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-debugging/SKILL.md",
+      "hash": "717bb988029785b83c1c91bd8e7ac81ac059983747723c441a1a9084665b0d0b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-delegation/agents/openai.yaml",
+      "hash": "cbd00fec0303aee0d7277eda179809770e5189fb981f3db6a60873ee5143bd2d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-delegation/references/delegation-contract.md",
+      "hash": "ad362ecc3cad090ca654d3c6a2b7c07520117f759d861a99ce5504a905b66874",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-delegation/SKILL.md",
+      "hash": "9e04757b34af647ac291c5ee784c9c87def3ae2f48775e832401f3a1433dcf98",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-implementation/agents/openai.yaml",
+      "hash": "cb36179a550ebd5d368f4976ff7454aa1d6f9d109858bb39f32f73f73263ff37",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-implementation/SKILL.md",
+      "hash": "b813b332c99fc4f6b7615f91f10e9300c916e8f463d9b68f5b83d247adcbcf24",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-memory/agents/openai.yaml",
+      "hash": "49fbd30897fefe22608a7cfb341c153727b42ebcd416677084da89ce6d0c4765",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-memory/references/memory-policy.md",
+      "hash": "0924676384e34daaa158f9f6c1a106933c99396e5f06d08cc2e87369970100e9",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-memory/SKILL.md",
+      "hash": "f1b080c501a6d0ef5995b7157f8eca40d53cb37e29c6d7f5f180eef60fdeed64",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-orchestration/agents/openai.yaml",
+      "hash": "47d9c61900b956642f7de44dc01e982381eca6c0e0d2df43c8069c4221a7b878",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-orchestration/references/task-contract.md",
+      "hash": "564b5c1b27685f4a2fd1e81d8b29ef5660f5c4cb31e2813a99c5936d8fdbea52",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-orchestration/SKILL.md",
+      "hash": "e9d1dfd2890c68ef326735de9b846b2cceadaac81bb9bcacb840d6bb1218e65d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-personal-context/agents/openai.yaml",
+      "hash": "c7774e9601c89027e797ae6dbbbb7c1b931317c9886efc190feab34c58e7a40d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-personal-context/references/context-policy.md",
+      "hash": "b90042f9e50ead55dd5d19d70e339f9ba075f1efa7cd081b9afa81495808a207",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-personal-context/SKILL.md",
+      "hash": "653f90a8c9c7c896069ab459ee8c5b677007f1a00e9d9b8b5cb1f85baa5699be",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-planning/agents/openai.yaml",
+      "hash": "28221b51cd42093fab821c384397e4853c0234e17becf32364b98c05dbac4b3a",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-planning/references/risk-matrix.md",
+      "hash": "81984d82615948014c87a3244ceb3dea4bef22bbcd0da8555f8f0aff61526afa",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-planning/SKILL.md",
+      "hash": "a7c72c7d2fd5eb701ce42535227b0e0da5480529fcd1c5acdb2a4e1fee8eaba3",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-repo-exploration/agents/openai.yaml",
+      "hash": "65127a93c8ce17f99a101e03698c4998e0df5e29531854501b24cabd8695e84c",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-repo-exploration/references/exploration-checklist.md",
+      "hash": "31a1c5664b9b83b7e3861a9594103386a69f1df1bc2da0a543d43053d9b1bfc2",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-repo-exploration/SKILL.md",
+      "hash": "4850fca241bb231862e97d8b08ec7cdbd398f146e7fe378326c3803c96a68da0",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-review/agents/openai.yaml",
+      "hash": "522a1123a2b7479ef5a529a246c19a7fdb3f113d598ea4b54ba0d3b1e4e654f0",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-review/references/severity.md",
+      "hash": "0200550704a637583af2e39e203ef84c9517375a73c32cc85deaa0b5244bf8d5",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-review/SKILL.md",
+      "hash": "cea251367d6eb503e4497ba3abf1a5a2f6db0ad6f39c1584a0752ac96a29ada8",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-simplification/agents/openai.yaml",
+      "hash": "200af59bca06828d95b94358f030ba4c64fe9c48a1246e5a556a277b22081e10",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-simplification/references/simplification-review.md",
+      "hash": "8aac49667bd13ad611fc32b64ba141ab7a8cefae0544664a656e8e1dccb6b80b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-simplification/SKILL.md",
+      "hash": "0c84034c20e2f33e3c471008369f24583e32559ca51d4203dea50b4cfad8184b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-verification/agents/openai.yaml",
+      "hash": "1fcf6c5cd25122b3e5b170ff177273b68558d0f6bc214b71bfe7b684f5aadcc7",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-verification/references/evidence.md",
+      "hash": "ba6b48ed5349dcb062463d3a85e937645b4c5b8ba90adbe86d88b93719184b1b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".agents/skills/brain-verification/SKILL.md",
+      "hash": "3f4c4dc85055de1ea30ff4fe037d16e2d56018609eb5c61c288ee3ec166914a3",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-debugging/agents/openai.yaml",
+      "hash": "df407bfdc020076d079ce8323a7d70ef21fc673f9ba3a978b1fd63380c6e158d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-debugging/references/root-cause-template.md",
+      "hash": "1d19d50f8c716dcda6bdf9d9ca9ed22f7f7d3f2267d753a36082ee3ee3cb412d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-debugging/SKILL.md",
+      "hash": "717bb988029785b83c1c91bd8e7ac81ac059983747723c441a1a9084665b0d0b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-delegation/agents/openai.yaml",
+      "hash": "cbd00fec0303aee0d7277eda179809770e5189fb981f3db6a60873ee5143bd2d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-delegation/references/delegation-contract.md",
+      "hash": "ad362ecc3cad090ca654d3c6a2b7c07520117f759d861a99ce5504a905b66874",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-delegation/SKILL.md",
+      "hash": "9e04757b34af647ac291c5ee784c9c87def3ae2f48775e832401f3a1433dcf98",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-implementation/agents/openai.yaml",
+      "hash": "cb36179a550ebd5d368f4976ff7454aa1d6f9d109858bb39f32f73f73263ff37",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-implementation/SKILL.md",
+      "hash": "b813b332c99fc4f6b7615f91f10e9300c916e8f463d9b68f5b83d247adcbcf24",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-memory/agents/openai.yaml",
+      "hash": "49fbd30897fefe22608a7cfb341c153727b42ebcd416677084da89ce6d0c4765",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-memory/references/memory-policy.md",
+      "hash": "0924676384e34daaa158f9f6c1a106933c99396e5f06d08cc2e87369970100e9",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-memory/SKILL.md",
+      "hash": "f1b080c501a6d0ef5995b7157f8eca40d53cb37e29c6d7f5f180eef60fdeed64",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-orchestration/agents/openai.yaml",
+      "hash": "47d9c61900b956642f7de44dc01e982381eca6c0e0d2df43c8069c4221a7b878",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-orchestration/references/task-contract.md",
+      "hash": "564b5c1b27685f4a2fd1e81d8b29ef5660f5c4cb31e2813a99c5936d8fdbea52",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-orchestration/SKILL.md",
+      "hash": "e9d1dfd2890c68ef326735de9b846b2cceadaac81bb9bcacb840d6bb1218e65d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-personal-context/agents/openai.yaml",
+      "hash": "c7774e9601c89027e797ae6dbbbb7c1b931317c9886efc190feab34c58e7a40d",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-personal-context/references/context-policy.md",
+      "hash": "b90042f9e50ead55dd5d19d70e339f9ba075f1efa7cd081b9afa81495808a207",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-personal-context/SKILL.md",
+      "hash": "653f90a8c9c7c896069ab459ee8c5b677007f1a00e9d9b8b5cb1f85baa5699be",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-planning/agents/openai.yaml",
+      "hash": "28221b51cd42093fab821c384397e4853c0234e17becf32364b98c05dbac4b3a",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-planning/references/risk-matrix.md",
+      "hash": "81984d82615948014c87a3244ceb3dea4bef22bbcd0da8555f8f0aff61526afa",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-planning/SKILL.md",
+      "hash": "a7c72c7d2fd5eb701ce42535227b0e0da5480529fcd1c5acdb2a4e1fee8eaba3",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-repo-exploration/agents/openai.yaml",
+      "hash": "65127a93c8ce17f99a101e03698c4998e0df5e29531854501b24cabd8695e84c",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-repo-exploration/references/exploration-checklist.md",
+      "hash": "31a1c5664b9b83b7e3861a9594103386a69f1df1bc2da0a543d43053d9b1bfc2",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-repo-exploration/SKILL.md",
+      "hash": "4850fca241bb231862e97d8b08ec7cdbd398f146e7fe378326c3803c96a68da0",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-review/agents/openai.yaml",
+      "hash": "522a1123a2b7479ef5a529a246c19a7fdb3f113d598ea4b54ba0d3b1e4e654f0",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-review/references/severity.md",
+      "hash": "0200550704a637583af2e39e203ef84c9517375a73c32cc85deaa0b5244bf8d5",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-review/SKILL.md",
+      "hash": "cea251367d6eb503e4497ba3abf1a5a2f6db0ad6f39c1584a0752ac96a29ada8",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-simplification/agents/openai.yaml",
+      "hash": "200af59bca06828d95b94358f030ba4c64fe9c48a1246e5a556a277b22081e10",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-simplification/references/simplification-review.md",
+      "hash": "8aac49667bd13ad611fc32b64ba141ab7a8cefae0544664a656e8e1dccb6b80b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-simplification/SKILL.md",
+      "hash": "0c84034c20e2f33e3c471008369f24583e32559ca51d4203dea50b4cfad8184b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-verification/agents/openai.yaml",
+      "hash": "1fcf6c5cd25122b3e5b170ff177273b68558d0f6bc214b71bfe7b684f5aadcc7",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-verification/references/evidence.md",
+      "hash": "ba6b48ed5349dcb062463d3a85e937645b4c5b8ba90adbe86d88b93719184b1b",
+      "kind": "generated-skill"
+    },
+    {
+      "path": ".claude/skills/brain-verification/SKILL.md",
+      "hash": "3f4c4dc85055de1ea30ff4fe037d16e2d56018609eb5c61c288ee3ec166914a3",
+      "kind": "generated-skill"
+    }
+  ],
+  "blocks": [
+    {
+      "path": "AGENTS.md",
+      "hash": "9253c5d083c3a34d169c4236c266c1c69cf29c43d78806bce3387e3a5b30ca86",
+      "marker": "brain-kit:v1"
+    },
+    {
+      "path": "CLAUDE.md",
+      "hash": "9253c5d083c3a34d169c4236c266c1c69cf29c43d78806bce3387e3a5b30ca86",
+      "marker": "brain-kit:v1"
+    },
+    {
+      "path": ".gitignore",
+      "hash": "843a950285d7b0365e8caabd01b1d604b0658d634211a90f1ee0bf4ec09884f1",
+      "marker": "brain-kit:v1"
+    }
+  ],
+  "hooks": [
+    {
+      "path": ".codex/hooks.json",
+      "host": "codex",
+      "hash": "7a8ac1ca6643f1d5d5b59eeb619b084ffb4775a9ef3a85859a1e692f6c112ade"
+    },
+    {
+      "path": ".claude/settings.json",
+      "host": "claude",
+      "hash": "dd20495d1dc3ec327ad8d86507a69b2bf4602416cb42db98c1ce377441395c9d"
+    },
+    {
+      "path": ".agents/hooks.json",
+      "host": "antigravity",
+      "hash": "d4351e3d633fac3e0dc6eceb7309d050caa3c4f0b2a116359e5f6e276d5497fb"
+    }
+  ],
+  "backups": {
+    ".gitignore": "backups/2026-08-14T18-22-48-218Z/.gitignore.bak",
+    "AGENTS.md": "backups/2026-12-19T19-16-17-624Z/AGENTS.md.bak",
+    "CLAUDE.md": "backups/2026-12-19T19-16-17-629Z/CLAUDE.md.bak",
+    ".codex/hooks.json": "backups/2026-12-19T19-16-17-634Z/.codex__hooks.json.bak",
+    ".claude/settings.json": "backups/2026-12-19T19-16-17-638Z/.claude__settings.json.bak",
+    ".agents/hooks.json": "backups/2026-12-19T19-29-47-710Z/.agents__hooks.json.bak"
+  }
+}

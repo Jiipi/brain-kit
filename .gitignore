@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+*.bak
+.DS_Store
+<!-- brain-kit:v1:start -->
+.brain/state/
+.brain/cache/
+.brain/backups/
+.brain/*.tmp
+<!-- brain-kit:v1:end -->

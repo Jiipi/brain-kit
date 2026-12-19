@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Release"
+  short_description: "Prepare reviewable releases without pushing or deploying"
+  default_prompt: "Use $brain-release to handle this work with its focused workflow."

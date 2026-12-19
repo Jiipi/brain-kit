@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/brain-kit/task.schema.json",
+  "title": "Brain Kit task record v1",
+  "type": "object",
+  "required": ["version", "id", "goal", "scope", "acceptanceCriteria", "mutation", "status", "verification", "stopContinuations", "createdAt", "updatedAt"],
+  "properties": {
+    "version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^task-" },
+    "goal": { "type": "string", "minLength": 1 },
+    "scope": { "type": "array", "items": { "type": "string" } },
+    "acceptanceCriteria": { "type": "array", "items": { "type": "string" } },
+    "mutation": { "type": "boolean" },
+    "status": { "enum": ["active", "blocked", "complete"] },
+    "plan": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "required": ["step", "status", "updatedAt"],
+        "additionalProperties": false,
+        "properties": {
+          "step": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "status": { "enum": ["pending", "in_progress", "completed"] },
+          "updatedAt": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "verification": { "type": "array" },
+    "blocker": { "type": "string" },
+    "stopContinuations": { "type": "integer", "minimum": 0, "maximum": 2 },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "completedAt": { "type": "string", "format": "date-time" }
+  }
+}

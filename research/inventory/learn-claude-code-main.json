@@ -1,0 +1,3368 @@
+{
+  "repo": "learn-claude-code-main",
+  "snapshotSha256": "ee5fa0ad72a5f6ad1bde06f12e397c1f263e7d1df2a845615fc782f50b270a4d",
+  "files": [
+    {
+      "path": ".env.example",
+      "size": 2524,
+      "sha256": "7e26b938ef5e9d5b867c4c1548bdd74366366422eaeaa9f72b929fa7e71a7f77",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 673,
+      "sha256": "8c1fe39554a1913793105b3143e5fa38af0a990d0d72b189e77318884133d852",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/sync-upstream.yml",
+      "size": 1366,
+      "sha256": "34c7dbb007ada5dccbf91cb9a218e95e5acde86aa8817e74029cfc5a21494e52",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "size": 1163,
+      "sha256": "2ce88f09cb19acae84c5d4e44258a16426c9959baa845fc6d9dd2afad1c613fd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".gitignore",
+      "size": 5155,
+      "sha256": "4af1fe3d94548ea53fe6f003670ca21504c250225dc3ee4a58c0693dc4db6386",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/__init__.py",
+      "size": 203,
+      "sha256": "13c7c74a2105c252e981134bf850182958655c688a66d2e07adf4f9322d2cd0d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s_full.py",
+      "size": 36455,
+      "sha256": "d47357e01443353a3e4b7aaef164b4bf1c3b2d569137a1bdf00a7ff457d2ced2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s01_agent_loop.py",
+      "size": 4053,
+      "sha256": "784e5364f8ce5a807acf4390c76c7fa74407d42343bb63204a5889ca67831994",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s02_tool_use.py",
+      "size": 5683,
+      "sha256": "b9acf74bb6e1d37915c47d8e5c56cbf9850fed885bb95ba1a70163574df4d9f5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s03_todo_write.py",
+      "size": 8527,
+      "sha256": "7d6245801455da1a31f9e79282b116d5a1b7eff873780687366104fde6df48d6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s04_subagent.py",
+      "size": 7896,
+      "sha256": "270c5e158bc0896ae0ed75e43e8649ba82c90d478347b597e3036567a543b97e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s05_skill_loading.py",
+      "size": 8524,
+      "sha256": "8040a14ecf180aae73af24a5620d7bf964ae6da702b43b8e10242ab29850b816",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s06_context_compact.py",
+      "size": 10443,
+      "sha256": "68c4e82411224de8a8bdb7f4721e0ac281607b4fc440af488156a46a87c49d67",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s07_task_system.py",
+      "size": 10109,
+      "sha256": "376ba13a9b18a1f324a02c7d8ed1b4725e0b1592d70b735468b3dc920dbba87d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s08_background_tasks.py",
+      "size": 9350,
+      "sha256": "4d8d0f4a218c820880d08bb65c49b1c64faf99fc68ad4506be4866589bbad9c2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s09_agent_teams.py",
+      "size": 16847,
+      "sha256": "3f5c3238285c5c78685d062e19e75b6a6e21c8fe9ca5ec98fcd42a1196c5af6e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s10_team_protocols.py",
+      "size": 21040,
+      "sha256": "6d5cc571be184c78765d201a234c38ac0c29945693d6b80278b867a1202b9a89",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s11_autonomous_agents.py",
+      "size": 25033,
+      "sha256": "9882ca5f164294901b8932f4695f8751d2096d6ddc757701c5b7829bcddacccf",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "agents/s12_worktree_task_isolation.py",
+      "size": 25883,
+      "sha256": "9ce7c6e425ab3c8a94b4e7451d70d54b262d7ff6ee3fa8eaebf50e596c1b5906",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 2940,
+      "sha256": "5ccb9d7cecd111fbe4353c1b0c02442253ade22eb75c5f93bf7886aa11917063",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s01-the-agent-loop.md",
+      "size": 3583,
+      "sha256": "6d808563ea59cbe56a03155a953f9a0c4414919f2a74904c8b51098bd24232e8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s02-tool-use.md",
+      "size": 3407,
+      "sha256": "c73d8f1f6450432ae9d35f903bf80d899bc87808cc0b1473d05aeba27bcba0c2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s03-todo-write.md",
+      "size": 3318,
+      "sha256": "be247a2e8d71bc05aeb72178364e96808c418d8e684b39dda243678f9fab9237",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s04-subagent.md",
+      "size": 3529,
+      "sha256": "69ba5b6445378d7c246b57254869a9215f34b78f1f32fc301fe559f524258bf3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s05-skill-loading.md",
+      "size": 3685,
+      "sha256": "f40474453d0b4d966dcdc77e26109d722a19dff96196df6bfd2ff9fa6270e419",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s06-context-compact.md",
+      "size": 4316,
+      "sha256": "23c6d49a9818fa8a4f3de291bdb3f46e80956f3e0375981bdf871a82e0a19e5f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s07-task-system.md",
+      "size": 5147,
+      "sha256": "282ce45d2ea86d9ffc6dd7084a81cc6c9218a80cfa873adf1686efb7f0d52d99",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s08-background-tasks.md",
+      "size": 3638,
+      "sha256": "1d0f8242b213bfd543b43448a9010def49abde0daf16d447a19dd61b2c34b69a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s09-agent-teams.md",
+      "size": 4474,
+      "sha256": "a38ffdc1d79cf66c779fc4202a6d4552e8810cde4f8f1064d4a3325400144c59",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s10-team-protocols.md",
+      "size": 3964,
+      "sha256": "fb6e97971abfdaed132b234120fb74d1a5a57c894c0c1a59cf64d398ee1c6791",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s11-autonomous-agents.md",
+      "size": 4707,
+      "sha256": "3b271385427b1e336bc7a11659b9d8a1ac0ad0f56a5d0d7b8328821b2835e128",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/en/s12-worktree-task-isolation.md",
+      "size": 5017,
+      "sha256": "9ed217f22ef7862cb590463247471ae6860d299ada3201ae2b79b38296626909",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/ja/s01-the-agent-loop.md",
+      "size": 3970,
+      "sha256": "c9c2f69e345d8179b8a7c87fdca0a2908308d0fed3e16b60a14dd4d1fdb62415",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s02-tool-use.md",
+      "size": 3686,
+      "sha256": "2201b48c690d190091dc691500cfd990a58d394017ca84273766d589da5e0177",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s03-todo-write.md",
+      "size": 3665,
+      "sha256": "1ddc35d7008f942f62aeb5a1a987b7c88b217b5c588a37d1e28816a2a49be3f1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s04-subagent.md",
+      "size": 3860,
+      "sha256": "dfb7d9ef46f978417f7345f39fddb0ae27ea43f2a69b7b04a951954d6f7c9fdd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s05-skill-loading.md",
+      "size": 3972,
+      "sha256": "990987501be3084c41dab50054956c9304838d2cc2e3ed75b6825b2b4c768914",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s06-context-compact.md",
+      "size": 4635,
+      "sha256": "c24ea829ee373525311fba27905ecb7205d34452e9fc1543adb884355af6cdbf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s07-task-system.md",
+      "size": 5765,
+      "sha256": "650d4f16a52f3ff6d9712d4f95bab361913edff653da923949d1e14b2b2b5962",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s08-background-tasks.md",
+      "size": 3918,
+      "sha256": "000463a8a21f701b1fa87a71a60e42011b6167d854cd1ce1fdac6dd456aa6394",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s09-agent-teams.md",
+      "size": 4908,
+      "sha256": "02e1506253123e268ea77d32ba1518230c41aae0609076743a0406eeea78e47b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s10-team-protocols.md",
+      "size": 4352,
+      "sha256": "51a2747033a61acc3dc4b126ede1028e32f5759ef91fbf601eafe480cc29a8c9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s11-autonomous-agents.md",
+      "size": 5300,
+      "sha256": "545022a385e73b4c498490e0e128ec29a3d52b7a6297a7a458ce661de288b63a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/ja/s12-worktree-task-isolation.md",
+      "size": 5592,
+      "sha256": "0a0d444d910fabdac198b5bd1aa4312d734464755755b6cbfe33b974802fd1a4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s01-the-agent-loop.md",
+      "size": 3665,
+      "sha256": "4d40a78832530dd4994e2a7b89b10a9c27c0f678b2a69278a012db67dc85a07f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s02-tool-use.md",
+      "size": 3451,
+      "sha256": "80e739f9c3c4b26d10eec27464b5a8a2f858170792a4dbc61a12ed8e16a74c43",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s03-todo-write.md",
+      "size": 3462,
+      "sha256": "cf72e8faa2ca69e9d7b40fb953737f0ca5afd8bd6f8d955a8f5c79a39369ff24",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s04-subagent.md",
+      "size": 3645,
+      "sha256": "17dc2b6c4695abbf1737b1b7f7a8aec6bdb00d40211801237e047fd336a5ade0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s05-skill-loading.md",
+      "size": 3790,
+      "sha256": "d9200d6ca07a2f78865789d8e8cdd757857183726c863e10788bb132b7998ee8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s06-context-compact.md",
+      "size": 4381,
+      "sha256": "6cf5191d7710b4fd9ea4414789fd660ae9ffd70cf1e677a6439ec8707d50a1b1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s07-task-system.md",
+      "size": 5037,
+      "sha256": "c9e6307c692ceffc4c762f499d457ddff59217ade89aa129ab815fc1233cead4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s08-background-tasks.md",
+      "size": 3643,
+      "sha256": "7a66167c5bb01275d14663d73f0b8ea6c32400862b0266d66da282f0bbf4e394",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s09-agent-teams.md",
+      "size": 4624,
+      "sha256": "c5e551fff3649a13aed08de22cbbaf8876d278786886e437959025d034961e18",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s10-team-protocols.md",
+      "size": 3963,
+      "sha256": "b75d56dbf705e504446311205fa9a0fa8f42e9c016f4b1bc69b14d17af69cae7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s11-autonomous-agents.md",
+      "size": 4847,
+      "sha256": "740eaf753f5f6f83315af5a6492afb3a90e6794cb7f4d0819dda79881216a40a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "docs/zh/s12-worktree-task-isolation.md",
+      "size": 4986,
+      "sha256": "cbc8d5f2031593f40c4d67eb71f1bd7107cae9670e207846de309d2b2f04d79c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1068,
+      "sha256": "204ff5ee216c8f895268a23b66d959f82aa4d868e871e0690fbf2844eff8a26b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README-ja.md",
+      "size": 33430,
+      "sha256": "638ec3c316656d22b7acd65118c0c3da0eab1ddfe6700300d98394e873eae9e7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README-zh.md",
+      "size": 26736,
+      "sha256": "ca0ac80fa8093f2d4d134f75b89d7690987da0756f3004b87a3540eca66c8d80",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README.md",
+      "size": 25581,
+      "sha256": "f8d8ab0dc8fe8ac2f62125b1ce165932c0bb98c92b04f99bf897995b6680b3ba",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "requirements.txt",
+      "size": 50,
+      "sha256": "afb62cc77dcf2c0e33a6c9ffb5cd0e416dfce9238e98356256898651aab7057c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s01_agent_loop/code.py",
+      "size": 4364,
+      "sha256": "1c3e16eafb6a5ea1ab313e5d6a95d47238d1074091f1a4c8768bf3c17f75940b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s01_agent_loop/images/agent-loop.en.svg",
+      "size": 5542,
+      "sha256": "892ff6a632034d245f40ec5a47a7f384501061621cb59a89d692a106b2644dc8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s01_agent_loop/images/agent-loop.ja.svg",
+      "size": 5825,
+      "sha256": "8d22fe996a88257eaa087a7052daf4285fdaef30627b785998ae820d79f5b457",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s01_agent_loop/images/agent-loop.svg",
+      "size": 5605,
+      "sha256": "e4cfee663fad87ba2d5b2eac32404bf8b688d062a691bb8b9bf074a71ed600da",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s01_agent_loop/README.ja.md",
+      "size": 5492,
+      "sha256": "39da2f466d270e9f89f5b2606ffca164876670f13bd015ffb674781a5fd765db",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s01_agent_loop/README.md",
+      "size": 4684,
+      "sha256": "a7e8ad652f05c837d520200db4afb730d8ac0b9bb91b4492a5d73431e21ea85c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s01_agent_loop/README.zh.md",
+      "size": 4530,
+      "sha256": "66ce2472c7cc8271bc067046398a8356482fc0fbb33312f52d1e36b96540ed21",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s02_tool_use/code.py",
+      "size": 6932,
+      "sha256": "21f201d2ddef17bcb4aad631e7c2f18e9b0bd6ba7eab33c478ce3a123ff01e57",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s02_tool_use/images/tool-dispatch.en.svg",
+      "size": 6781,
+      "sha256": "4a6977b5df0e71afa99dc54321fb2b8cc9d164faf6a5c8c964a4f79e6502323f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s02_tool_use/images/tool-dispatch.ja.svg",
+      "size": 7028,
+      "sha256": "4e54b6381357aec2958adf28df12e8dc9929db3eef7ac189d8a8159cfef32b04",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s02_tool_use/images/tool-dispatch.svg",
+      "size": 6774,
+      "sha256": "feddc453fde1c7d043aef9b48cc5667491ec6eb5f4338301ad2334df6cb34b1c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s02_tool_use/README.ja.md",
+      "size": 5667,
+      "sha256": "02aebdeca7eb8ef0a4371baf6cba308a5a8157c8e29a21d431ba8f8d419f8445",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s02_tool_use/README.md",
+      "size": 4874,
+      "sha256": "db4600d0c2140f457ab6eea45aa5a10b24d121f3ca624ce133700998be93e41e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s02_tool_use/README.zh.md",
+      "size": 4703,
+      "sha256": "4dd3e28f2a123143939fe20ac6744ac52ae3026dacece7bc2f2d92a70c00336e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s03_permission/code.py",
+      "size": 8804,
+      "sha256": "dfe09572d4296c2ec993ea76f9f95e14bc81e2275fbafa9a6bdf689b5ecc13c8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s03_permission/images/permission-overview.en.svg",
+      "size": 6233,
+      "sha256": "25a0ec031622d460f2019442386049b612f61d739cbd278ae9db3915e7fa38d8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s03_permission/images/permission-overview.ja.svg",
+      "size": 6385,
+      "sha256": "4ca7dffbad0bf85639b1ccc1eccb9e633287ae419dd9e8c9f005a53c9ae1516d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s03_permission/images/permission-overview.svg",
+      "size": 6255,
+      "sha256": "3592616c6a1ee3ae721c2ce8328910cde93a7d60fb12a4586d72337cd845a247",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s03_permission/images/permission-pipeline.en.svg",
+      "size": 4159,
+      "sha256": "857574ce16a466e633304fefbd3f8ccea3b632397109adedcd75bf2d6e72c0b1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s03_permission/images/permission-pipeline.ja.svg",
+      "size": 4316,
+      "sha256": "0aed6b67270c14c88cfa1beeb353c6f73f553c1df50a81eb7455c06dbe714f38",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s03_permission/images/permission-pipeline.svg",
+      "size": 4236,
+      "sha256": "fc69aa4106f45d39734b47fa29d4e01b43aa9c1998d3a44f884bd8a888f1dbe3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s03_permission/README.ja.md",
+      "size": 6333,
+      "sha256": "b26820f5a5f5de341acdabf1541e4fd7210a0035fe68ba7003d150e5c1e3ea91",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s03_permission/README.md",
+      "size": 5475,
+      "sha256": "8c3b5935d7d5f8e461efe4c9c8cefab3065b5202c5ed5ae181053b2f7c138251",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s03_permission/README.zh.md",
+      "size": 5174,
+      "sha256": "5ab739727a22b1f04c582338685278ad970d71e4a30f929e3fddbcc3a39eee10",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s04_hooks/code.py",
+      "size": 9750,
+      "sha256": "b04a09eb7dbf5f2b0f02ffe39c5d4176f79039928263920690661539abc6f529",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s04_hooks/images/hooks-overview.en.svg",
+      "size": 6758,
+      "sha256": "56ad3bbaf30bf0ede457871dde0142da01735ee641eefed0fe1172ac2419966f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s04_hooks/images/hooks-overview.ja.svg",
+      "size": 6853,
+      "sha256": "5b17f64032e1026d53113153e822e3e4c8630f20cc4a722f0572f9a17cb3c75f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s04_hooks/images/hooks-overview.svg",
+      "size": 6753,
+      "sha256": "3156431e32cf2a325890891e3143c7c0faac13c9594758537ef123caf2c7d82b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s04_hooks/README.ja.md",
+      "size": 9299,
+      "sha256": "0e262056322629a37774e9a957353dff4bef50176226ec6f6712e62e0999566f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s04_hooks/README.md",
+      "size": 8245,
+      "sha256": "b8375a4388d1bc96702935bae1b9fc66fc52ec9abbe24554f7ab245dd50c62bc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s04_hooks/README.zh.md",
+      "size": 7923,
+      "sha256": "2c16736ac14a16fefd961f80eb796700bbb8ef14748a29415566c1b4f2a04436",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s05_todo_write/code.py",
+      "size": 13021,
+      "sha256": "16188070b2bf2606c425877503052d75acd061bebf163e4c59b568cc9df846fc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s05_todo_write/example/hello.py",
+      "size": 85,
+      "sha256": "ed15cd965a373932041088f6a9cac7058cc2e55ffe26da730013fd9643ce8731",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s05_todo_write/images/todo-overview.en.svg",
+      "size": 5716,
+      "sha256": "74f4115b1db4dcdd6b50180684ec05cfb630f2e99b623aad975c2708296a3130",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s05_todo_write/images/todo-overview.ja.svg",
+      "size": 5871,
+      "sha256": "f70a450b391ad4a3fb124750edf1d1d3e49a6e3a056c869e154be8298be484ec",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s05_todo_write/images/todo-overview.svg",
+      "size": 5742,
+      "sha256": "81eae3cf51d1d0d7066417688a1634c0be0a24dfc6d0b088ae0dbc4b985675cf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s05_todo_write/README.ja.md",
+      "size": 6531,
+      "sha256": "1886a60e9a58ccd1bbb6a05e20cb332326e829a10270b3bce86ac03a15099019",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s05_todo_write/README.md",
+      "size": 5504,
+      "sha256": "c17cc19a0f95e47fd56da0e9912d6057800faedaab4017bab26d4a445e354f26",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s05_todo_write/README.zh.md",
+      "size": 5330,
+      "sha256": "e54e8fc7d3f8b188f1b5359215069ae5453ce56e8b91965467c48fbdd55e9fd6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s06_subagent/code.py",
+      "size": 11907,
+      "sha256": "ab5dfb0a6112d1108fb21e96aaeca1a59f2d41c7a64ddb66440712848506d981",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s06_subagent/images/subagent-overview.en.svg",
+      "size": 8262,
+      "sha256": "9bbe119546f9a15f9b086ef152b1b89cf3b9fda75a2114f273c6006d17ac8623",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s06_subagent/images/subagent-overview.ja.svg",
+      "size": 8569,
+      "sha256": "d53c1e83cec10ad5b55b359ae29253b59708fe8789e191a3ffb915df255603d0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s06_subagent/images/subagent-overview.svg",
+      "size": 8330,
+      "sha256": "655ad317e0537aafaac43e746ffbcf8be145989b63720da2eb0222fc1c4dd9c5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s06_subagent/README.ja.md",
+      "size": 5276,
+      "sha256": "ca363d1c9b010aa3134b57ca9072256beac4c6764d4c23594cff4fe34b612db1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s06_subagent/README.md",
+      "size": 4549,
+      "sha256": "6614717c594f521639f49103e8ace2478095c77ffbb2f8fff9c6e8f2babb628d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s06_subagent/README.zh.md",
+      "size": 4336,
+      "sha256": "c291eb56dc1a5b00c737574ea6a81c87118a57c206c8333bcd31ad471feedbc7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s07_skill_loading/code.py",
+      "size": 11940,
+      "sha256": "23de3bd25387de25b144b55a4b33f86db467ccbdfb3515c61fca070d9534fdc0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s07_skill_loading/images/skill-overview.en.svg",
+      "size": 4765,
+      "sha256": "0908ede8ce1b82124d938273171ae5d3fd4a2e4cd1cf63b7d42344553aeb9d45",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s07_skill_loading/images/skill-overview.ja.svg",
+      "size": 4818,
+      "sha256": "a25ff07df22acf770954d99c1147fb44c10350f9b07ddf0fc6f17b4556b87e77",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s07_skill_loading/images/skill-overview.svg",
+      "size": 4778,
+      "sha256": "b3d41062948810e63f313e09f1766f70babf7e60264c265839f390ef910561d9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s07_skill_loading/README.ja.md",
+      "size": 5000,
+      "sha256": "6a69506275f541e21867ab7f68afa9adda506193d0b88ace3121a67c81050439",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s07_skill_loading/README.md",
+      "size": 4407,
+      "sha256": "fb95ce09d2212a784db79f6325b0d7d480185672878226f7358dedd12631ccf2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s07_skill_loading/README.zh.md",
+      "size": 4373,
+      "sha256": "fc5ccaab228368018767610b89c52e275e340eab356e8199a4d009ae5481cf5d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s08_context_compact/code.py",
+      "size": 18461,
+      "sha256": "ba82d4596c67e097d1a35bae789fbff08a84c74f125dd845c33a9961b1af50d0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s08_context_compact/images/auto-compact.en.svg",
+      "size": 5826,
+      "sha256": "721253416ae176c1d17701e731d7853206b1324870214f4b9220411fe75c307b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/auto-compact.ja.svg",
+      "size": 5887,
+      "sha256": "9eecc9d9be30c60f7e5b380aa7f54a2dd438b4df0129fa36c3f183565e443a5d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/auto-compact.svg",
+      "size": 5786,
+      "sha256": "cc68856f593211d0be75aaf3234a4640cdcde716e7372448e04623923096fdfd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/compact-overview.en.svg",
+      "size": 9194,
+      "sha256": "e0702e36dd300d75616d13bd122e59c3013bb77d46ac9f4dc8516994e17dd0a8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/compact-overview.ja.svg",
+      "size": 9360,
+      "sha256": "0c68745ef792713372a3d066a0d87fc3fc4f9cd4fc56caa056fcbd66057a3c3f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/compact-overview.svg",
+      "size": 9286,
+      "sha256": "e8220b1b197e24e9a666dec0021dbd9f73babdfe78d15bfe871582a8f8412fbb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/compaction-layers.en.svg",
+      "size": 6768,
+      "sha256": "1527b9ca3ae6ed1e25b1922f5f4a7908ab252b2fc2c439d423528522d9c8465d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/compaction-layers.ja.svg",
+      "size": 6996,
+      "sha256": "e85d7528cd64da08d1ff95e9fcd09c98a4edd8f980ae81e04a7bc63547606b77",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/compaction-layers.svg",
+      "size": 6784,
+      "sha256": "296d0f47d28b8c00d852613704ee22f8304a715b80914d374d944cf6ef3dc9a1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/layer1-budget.en.svg",
+      "size": 3616,
+      "sha256": "e8afd28edaeceadd2a5aa72def284f3b27215717957715752d0e36342d0a1cdc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/layer1-budget.ja.svg",
+      "size": 3752,
+      "sha256": "f8dae3845929ac297bb0e846022ab32f5b70cf7aaac705455e04d541c90857a8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/layer1-budget.svg",
+      "size": 3602,
+      "sha256": "6d07b074a75903e4e7a2702e6b05a666e30f9858c0b207ff2a04c15e14863ada",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/micro-compact.en.svg",
+      "size": 4415,
+      "sha256": "95744dbbcc9f8791307070ab176f272a474a3c023d28f9f3cd2c2f7d268a0ef1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/micro-compact.ja.svg",
+      "size": 4592,
+      "sha256": "a1e4c9b8f97033a60d7b01f80b42903ffa6ad97afec9d333d75f4f44b42c30dd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/images/micro-compact.svg",
+      "size": 4383,
+      "sha256": "f903640830c1af327d39cc38307d4daf0bea2c3d39788c1548078560813b387f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s08_context_compact/README.ja.md",
+      "size": 16099,
+      "sha256": "e5d0de278caeae5f3b16b52ad91fbcfc148363f012793a9668115070b97ce8cf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s08_context_compact/README.md",
+      "size": 13451,
+      "sha256": "80ad45b29093d1f6bfa8163a12b08e6332c6ac7dea85d6f88c79f53ebc33cd8d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s08_context_compact/README.zh.md",
+      "size": 12970,
+      "sha256": "c39314e0321d2c5eb48a882c6d61b371b07f52aaef82d06808625a919293d2f7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s09_memory/code.py",
+      "size": 26306,
+      "sha256": "f98074402a9f6d3123ea03a04969d29cb5ddb50876c8ec797dc7745a7704bd29",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s09_memory/images/memory-overview.en.svg",
+      "size": 7227,
+      "sha256": "96051f17e9f2e29afdc62cff23a79f1d687676bb5934765ed0f9925faf2d48c6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s09_memory/images/memory-overview.ja.svg",
+      "size": 7300,
+      "sha256": "efe4a824fa1d204d50b3bacabeaaf9aeab2062c68afb7f7536b804742bcb005a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s09_memory/images/memory-overview.svg",
+      "size": 7214,
+      "sha256": "9428b7cb5861023926d96ab24d71c71274b37586ef624ea20088a89da4491d19",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s09_memory/images/memory-subsystems.en.svg",
+      "size": 4624,
+      "sha256": "852ca88b14cebfe23bb10a798124af67e717d647b1b7010e492b394abceb5b93",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s09_memory/images/memory-subsystems.ja.svg",
+      "size": 4756,
+      "sha256": "3f46333272fec6c188ca0278677b2bd55fbcace000669040a76f232b5779733a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s09_memory/images/memory-subsystems.svg",
+      "size": 4623,
+      "sha256": "27279c8efb646b9ea7eefe86abee932e2bf18dee4f81dbd45adf45627c00dec5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s09_memory/README.ja.md",
+      "size": 9662,
+      "sha256": "6c82186fe8e5bc24a1b5aaacbfc2c2b3e915257159dd69f1bf7b73b850b82ef6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s09_memory/README.md",
+      "size": 8482,
+      "sha256": "2eb687784aa1399a0549cb5a7fd829fa5ce41562714e48242d4878b1070d576f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s09_memory/README.zh.md",
+      "size": 8010,
+      "sha256": "ba156951430b89ab8a73fdbd3523e0cd1936ecd38540177e63d1ba58f50a85cb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s10_task_system/code.py",
+      "size": 17596,
+      "sha256": "42decd1da870ebac922ce6136a5a40eefbb9be4548ea1396115bc1efd9640ed7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s10_task_system/images/task-dag.en.svg",
+      "size": 4043,
+      "sha256": "c689db27e1bfd46c07a07fa5cf89e79295d41cba4a639cf5790205784d22cd84",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s10_task_system/images/task-dag.ja.svg",
+      "size": 4096,
+      "sha256": "fc90c10c211bc1140c766a525c4616883e7515976f135c5fc8668120a0fd329a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s10_task_system/images/task-dag.svg",
+      "size": 4042,
+      "sha256": "888923ee0be24bfe390941a44c6fd03e09faa003b4b587cd827fcfdbd5e5e7b8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s10_task_system/images/task-system-overview.en.svg",
+      "size": 6885,
+      "sha256": "6bd75a692d453feee6676ee609868c7dca2438ca5fc24074e9be0d1cad89bc56",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s10_task_system/images/task-system-overview.ja.svg",
+      "size": 7068,
+      "sha256": "34dc3c2cb1790783ddca39faf7d05f4462aad282a9df6bdad29d7c0bb6a8862a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s10_task_system/images/task-system-overview.svg",
+      "size": 6883,
+      "sha256": "5573fd7bb00a9f5e6574a5e50628fb190b02349f76a7579337559333786d0165",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s10_task_system/README.ja.md",
+      "size": 9658,
+      "sha256": "638aa8281517262e3dbc0419b071e5c5e5c73dd12c67e19cf9d2336b42d25077",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s10_task_system/README.md",
+      "size": 8439,
+      "sha256": "f544c08297f055535d7d9eec2539ec7db4a688b79dda505cba88db8b0f73f066",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s10_task_system/README.zh.md",
+      "size": 7998,
+      "sha256": "4c01221b01fc83a8da43e58b3e0da27045a38688fcc55917bb61040e975a246e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s11_background_tasks/code.py",
+      "size": 15926,
+      "sha256": "94631f5c1b855276347f217fdc2616e6e4ebe9b38350c4250da5d6d6bffe5d2b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s11_background_tasks/images/background-tasks-overview.en.svg",
+      "size": 7656,
+      "sha256": "037db8cbe769f2f1c784d74b72415219b1f32e4482622cf7b1445d5f2a00dc08",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s11_background_tasks/images/background-tasks-overview.ja.svg",
+      "size": 7796,
+      "sha256": "c8ad08f081541818ad310471558968a5d3baa2a943c1f2402495fe61e156739c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s11_background_tasks/images/background-tasks-overview.svg",
+      "size": 7609,
+      "sha256": "ee50ca9a3e8f2aba6c50c80962a73ac7634795cd250e898b49aa4ac2613e831c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s11_background_tasks/README.ja.md",
+      "size": 8582,
+      "sha256": "0b3233df05f44a70ff380d2a443fa58e12eed3273a0caaaeaa641d606b34c2e7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s11_background_tasks/README.md",
+      "size": 7395,
+      "sha256": "eaac859e963538a7c0060c84daf60d658f241bc1f66708308103ece97d2af8b2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s11_background_tasks/README.zh.md",
+      "size": 6882,
+      "sha256": "33508a7a0ef6c279e20349c70036caaeca86e4d7e30345bf2996da42325f168a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s12_cron_scheduler/code.py",
+      "size": 24422,
+      "sha256": "69a849143feb9684ed89ead2e9477d73ac86ec29aeda65cc0df3c918c73ebf0b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s12_cron_scheduler/images/cron-scheduler-overview.en.svg",
+      "size": 9043,
+      "sha256": "0e42358f1e28f08e29ddb9d76452497f407559ddbbbcb17670b8f647f9e4cafb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s12_cron_scheduler/images/cron-scheduler-overview.ja.svg",
+      "size": 9096,
+      "sha256": "3c6df4ab93049ca314a35d02f90f2378090859d650d6c6dd5cde6a8b8af3e8c6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s12_cron_scheduler/images/cron-scheduler-overview.svg",
+      "size": 9012,
+      "sha256": "5d6ce9d058c872d8eefd605b30ec64893fef81a52dbea20327c0112a54b0dd51",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s12_cron_scheduler/README.ja.md",
+      "size": 7081,
+      "sha256": "323f38897009b220dd4a7849b759ddfff22ab6c47114513164f87fbadbd4dd80",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s12_cron_scheduler/README.md",
+      "size": 6245,
+      "sha256": "ece56ede2d2cf1d3eaa8e9342f977c43ceee144456d123d7c8014635250619be",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s12_cron_scheduler/README.zh.md",
+      "size": 5846,
+      "sha256": "46a20944c8ebf04ae941ba3e789d71e8a620e07c60f267ea1f5bad0859b95101",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s13_agent_teams/code.py",
+      "size": 67403,
+      "sha256": "a7df05dcb8637f6e7acc3b08b66d111c2b6cdbaa3a5093171a086dcc68a88c82",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s13_agent_teams/images/agent-teams-overview.en.svg",
+      "size": 8691,
+      "sha256": "3e5067217a73997634d2a777a9c0fb29d78a742a20a8a78643dafb7bae955fc2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/agent-teams-overview.ja.svg",
+      "size": 8937,
+      "sha256": "01d7158b2401cc309110b49d0fdf3f05c202361cf0a8429ae2bea88ff36b585b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/agent-teams-overview.svg",
+      "size": 8638,
+      "sha256": "650838da3f74fe207f3131f7f2495111561a770e3f739dc69632e21d244d2910",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/team-protocols-overview.en.svg",
+      "size": 11449,
+      "sha256": "d75af2a02b4790beb30c01e0e600ad201f3950e42d0ef1eb8e5144a8171bcabb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/team-protocols-overview.ja.svg",
+      "size": 11807,
+      "sha256": "4130bb75629ca190988570f3d99c48424058f70f798dbaaa888e105633304bb2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/team-protocols-overview.svg",
+      "size": 11444,
+      "sha256": "ee472888233ff0fbedacbe3d8f98b70606a6689464abd797911e7fffd0d150ca",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/team-topology.en.svg",
+      "size": 4653,
+      "sha256": "e2071b48b554392fdbd1b5ce65d779996d3d48022abc3b0419dbf020b1c91df0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/team-topology.ja.svg",
+      "size": 4717,
+      "sha256": "37680056245c869ecf2640f9c707693f95e3dbf47fb5f1eac0cead4f4eba8ca4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/images/team-topology.svg",
+      "size": 5240,
+      "sha256": "0e10800c387237b5fddf65e9c4ec738635100bff7731fe7b80dbe662514cb715",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s13_agent_teams/README.ja.md",
+      "size": 23619,
+      "sha256": "94278affc85aa225f541e30050eeecdebcbc4e280cc99c16fa987cec426abc40",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s13_agent_teams/README.md",
+      "size": 19950,
+      "sha256": "880411efe911b4a96e70bc58e332e8074e2fd70dfb575f41455ae5ceb0b12c36",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s13_agent_teams/README.zh.md",
+      "size": 18653,
+      "sha256": "943e3200f03441336180e9d286707c58a95f83e5b7f56992d62450f4f13789aa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s14_mcp_plugin/code.py",
+      "size": 17875,
+      "sha256": "0bdc20b274a665544e6a69f3e1b18f896b96cb27ff723e0ad143ddb8e470d8b4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s14_mcp_plugin/images/mcp-architecture.en.svg",
+      "size": 7834,
+      "sha256": "a3e3290b0b83108d699cd4e7061de17360cdae2c6a66813c59b787f07ee1c953",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s14_mcp_plugin/images/mcp-architecture.ja.svg",
+      "size": 7873,
+      "sha256": "7ea9316e09016797d1e92370dacc6421ef9a5ad275744972706809d70aa9bdd0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s14_mcp_plugin/images/mcp-architecture.svg",
+      "size": 7835,
+      "sha256": "797607aaae1dcd1b500560aa6a4937f731778d43328b412172af79b7ebdc7cef",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s14_mcp_plugin/README.ja.md",
+      "size": 7549,
+      "sha256": "fab6f8211a1e4a177d1144f5a1a975c12db4fcbcbee51045d72a89f1e0b702fa",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s14_mcp_plugin/README.md",
+      "size": 6853,
+      "sha256": "bb8a05cda876cc5a9544e71cc9a17ade1c7ea20467261265b4f5e34952267076",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s14_mcp_plugin/README.zh.md",
+      "size": 6557,
+      "sha256": "14a2775ea110a5d105371e86ba2486ee44940a58a75b2192ed047c1826fef204",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s15_integrated_harness/code.py",
+      "size": 117612,
+      "sha256": "46b4a03a3f3239b797235d582e9eb53588ececa560c7823d3c7a9b5cfd04dc51",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s15_integrated_harness/images/system-architecture.en.svg",
+      "size": 7827,
+      "sha256": "f8252a95100dcb11ca99fc06034ff6e0b99d9dc6d392fa2902c3a09412273a85",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s15_integrated_harness/images/system-architecture.ja.svg",
+      "size": 7852,
+      "sha256": "66526949d92351b6570896bf3bf54b1e825c80ba57760b35d3ed8375c1674505",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s15_integrated_harness/images/system-architecture.svg",
+      "size": 7976,
+      "sha256": "c32c9e081806589e087e9b89fbac45c4d2199e55a809f78dbfc463446f495a4e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s15_integrated_harness/README.ja.md",
+      "size": 13774,
+      "sha256": "443b166783f486a7791b0a090bf431e70edb5704a09ff0fd952c9c9facb633ae",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s15_integrated_harness/README.md",
+      "size": 12435,
+      "sha256": "454239bde29115e1ee61743f916cceea20622f59ef762ac39633ae93fbd4ce91",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s15_integrated_harness/README.zh.md",
+      "size": 11566,
+      "sha256": "38c264169954051e1142e91f425ccf47b704ff79cefcee7a4900a7ef06c8e6da",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s16_workflow_runtime/code.py",
+      "size": 32230,
+      "sha256": "5d8389b584e47c046272d1646c31649ad3bac372e4a1bd59fd540914e2e50fca",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s16_workflow_runtime/images/workflow-runtime-overview.svg",
+      "size": 9635,
+      "sha256": "8cad5dc5cffcb2d7408cd0ad3519eae382b9eea1926b6b61f979391279b97615",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s16_workflow_runtime/README.ja.md",
+      "size": 16160,
+      "sha256": "cee270b11ad05e9014ac527ab77d1e785eafe1a1641132e6d1add646957a1b0f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s16_workflow_runtime/README.md",
+      "size": 14707,
+      "sha256": "cf1983c7b772a4838fbb5318116ae88a0c06ce5306243f120575f83c9919e9d2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s16_workflow_runtime/README.zh.md",
+      "size": 14043,
+      "sha256": "2d2524b1f4c7367bc81c72967588fbc86865ab5b3efad55562db4e88bfaf590b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s17_goal_loop/code.py",
+      "size": 29981,
+      "sha256": "7901eb904461d2430cd6182bab02e3804704ac54498813f689689416139ea1ce",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s17_goal_loop/images/goal-loop-overview.svg",
+      "size": 5869,
+      "sha256": "c1eaf0ec03d5072e39b9c763c8ca6329b89af80d84f688493e9c7e62f10bb57a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "s17_goal_loop/README.ja.md",
+      "size": 11364,
+      "sha256": "c438b5ae8e97933c59acb0d54a893dd95cbb8b72c5bd10eb9d0ff2869dbbc5a2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "s17_goal_loop/README.md",
+      "size": 9905,
+      "sha256": "c07feeba8cebcc9da9aca04cc5e7d9e15450b6dc1f58af157ed81863fbd64c4a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "s17_goal_loop/README.zh.md",
+      "size": 9054,
+      "sha256": "3b65a0ff23bb65480ca7f7c6b7d22ce057ea566f32ab06d7bc0b606eee3bcd20",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "skills/agent-builder/references/agent-philosophy.md",
+      "size": 8030,
+      "sha256": "41287bef444626c478e9bebb4681f54e4f152b93a3f4f211e1a70226d57e19c1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/agent-builder/references/minimal-agent.py",
+      "size": 4148,
+      "sha256": "9d793b109c2313e26940ef5e5989c7d99f075b1ae21cc7fd6520643aaf6eb9a3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/agent-builder/references/subagent-pattern.py",
+      "size": 7773,
+      "sha256": "8278721a64e37c424ef25ce66bf214085b66b7fbcd6e4247ff55876db101139f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/agent-builder/references/tool-templates.py",
+      "size": 7881,
+      "sha256": "d586bfa91ba1696ca9a74487b84c48247f8e2cd73e7b4e155282255ecb854a13",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/agent-builder/scripts/init_agent.py",
+      "size": 9933,
+      "sha256": "c5d74afebec08c04dee87fd547bf9b9c09e250e247ed4585ce8d4e2a51e0dc73",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/agent-builder/SKILL.md",
+      "size": 4713,
+      "sha256": "4b88e0f4c19caf58f38ca6bd27e55d8ab94ebf0ad54d4ffb7da83559e020dbc7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/code-review/SKILL.md",
+      "size": 4266,
+      "sha256": "a64c8c43b4962f2600aa97fba826b615f9c3e8d1bf3656abbeadd148f65f8f25",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/mcp-builder/SKILL.md",
+      "size": 4918,
+      "sha256": "1f0d78f420282374f87b9c6f0dfaad97397d840c7e47f4c878f01d00ab905b9a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/pdf/SKILL.md",
+      "size": 2581,
+      "sha256": "b143723126a9951c556063edbdf15fce252a505e11c85a3fdbaa221f1116d178",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_agent_teams_runtime.py",
+      "size": 78702,
+      "sha256": "21475cb3a943a265c2d0ff42f9046e7a5556450243ffe80a96d883705cbba9a9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_agents_smoke.py",
+      "size": 603,
+      "sha256": "eb76caf0641943568c47a374f4c38869c21765a5aa2f5b9a9746b20d390a9441",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_background_tasks.py",
+      "size": 5319,
+      "sha256": "7cb4c48c5fa2a4db085a5e1b81d314f1047bbeb5196cc11fe9e411548f2b4b19",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_chapter_readmes.py",
+      "size": 1036,
+      "sha256": "ec6104752720ca9ac382db789440c1bc60dbff999bceb55a887176069f21a00a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_compaction_tool_pairs.py",
+      "size": 9729,
+      "sha256": "374e4d0097c0f973bd89f5aebb6a6b384944d3ecd94837a9bddb0f33e2bb20de",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_cron_scheduler.py",
+      "size": 6266,
+      "sha256": "80b81c37241f47f5ccb8c4d854223c41550633689302ff434872a2f19c83cb4c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_goal_loop.py",
+      "size": 16044,
+      "sha256": "5f7a8370b0fda46a1f50b50c1132748fe55629429312092c12b3cfae55d67574",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_s_full_background.py",
+      "size": 2134,
+      "sha256": "227176e09fb15dabdc38354333eb65c89b5e71682f0ab5c3cac7201b3abaf30c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_s06_subagent.py",
+      "size": 4361,
+      "sha256": "50dddd6eb7a396a664b8a13a967302cafe723e71403320ca6ccbecb0041cc28e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_skill_loading.py",
+      "size": 2820,
+      "sha256": "f9e9089d604ce99224cce4d6d70dd20e98bb1574e4384e42b5e35ded47c9b712",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_task_system.py",
+      "size": 5388,
+      "sha256": "c59930c356b25008c91ca533a5c8e5baf6c677badc7635c963417bcf48c632f5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_todo_write_string_input.py",
+      "size": 7458,
+      "sha256": "74146f5f024861c98296e58c51e3373e84d10b0fe55cb6dde21368504ae75742",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_web_scenarios.py",
+      "size": 5991,
+      "sha256": "c948cc7f890f365c47ccaaa31d442df2dedde13597a2bdfb01b83740fc1ec2b6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/test_workflow_goal_lessons.py",
+      "size": 16557,
+      "sha256": "39f27b659ac3ab89c0806c824fba348d670c6632f18b1c5fdb9d1f0612255646",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/.gitignore",
+      "size": 492,
+      "sha256": "a147aa6b74a07f7af25e9d91f423976eac7b753264c7e6581321782f96c24757",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/next.config.ts",
+      "size": 181,
+      "sha256": "448217a2711a71c916fbbc47c70918ae905e16b16aa48a5507ffdc7aa05e826c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/package-lock.json",
+      "size": 132377,
+      "sha256": "62166e85596a36110829b8c2cc55527f1552254b3e732f5fb5c11c4764123d74",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "generated-lockfile"
+    },
+    {
+      "path": "web/package.json",
+      "size": 916,
+      "sha256": "e07c7d156c1ac0f4b70dee19f81e5f955e3f601229a2a283ed7383f37e6f4620",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/postcss.config.mjs",
+      "size": 94,
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/public/course-assets/s01_agent_loop/agent-loop.en.svg",
+      "size": 5542,
+      "sha256": "892ff6a632034d245f40ec5a47a7f384501061621cb59a89d692a106b2644dc8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s01_agent_loop/images/agent-loop.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s01_agent_loop/agent-loop.ja.svg",
+      "size": 5825,
+      "sha256": "8d22fe996a88257eaa087a7052daf4285fdaef30627b785998ae820d79f5b457",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s01_agent_loop/images/agent-loop.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s01_agent_loop/agent-loop.svg",
+      "size": 5605,
+      "sha256": "e4cfee663fad87ba2d5b2eac32404bf8b688d062a691bb8b9bf074a71ed600da",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s01_agent_loop/images/agent-loop.svg"
+    },
+    {
+      "path": "web/public/course-assets/s02_tool_use/tool-dispatch.en.svg",
+      "size": 6781,
+      "sha256": "4a6977b5df0e71afa99dc54321fb2b8cc9d164faf6a5c8c964a4f79e6502323f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s02_tool_use/images/tool-dispatch.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s02_tool_use/tool-dispatch.ja.svg",
+      "size": 7028,
+      "sha256": "4e54b6381357aec2958adf28df12e8dc9929db3eef7ac189d8a8159cfef32b04",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s02_tool_use/images/tool-dispatch.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s02_tool_use/tool-dispatch.svg",
+      "size": 6774,
+      "sha256": "feddc453fde1c7d043aef9b48cc5667491ec6eb5f4338301ad2334df6cb34b1c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s02_tool_use/images/tool-dispatch.svg"
+    },
+    {
+      "path": "web/public/course-assets/s03_permission/permission-overview.en.svg",
+      "size": 6233,
+      "sha256": "25a0ec031622d460f2019442386049b612f61d739cbd278ae9db3915e7fa38d8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s03_permission/images/permission-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s03_permission/permission-overview.ja.svg",
+      "size": 6385,
+      "sha256": "4ca7dffbad0bf85639b1ccc1eccb9e633287ae419dd9e8c9f005a53c9ae1516d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s03_permission/images/permission-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s03_permission/permission-overview.svg",
+      "size": 6255,
+      "sha256": "3592616c6a1ee3ae721c2ce8328910cde93a7d60fb12a4586d72337cd845a247",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s03_permission/images/permission-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s03_permission/permission-pipeline.en.svg",
+      "size": 4159,
+      "sha256": "857574ce16a466e633304fefbd3f8ccea3b632397109adedcd75bf2d6e72c0b1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s03_permission/images/permission-pipeline.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s03_permission/permission-pipeline.ja.svg",
+      "size": 4316,
+      "sha256": "0aed6b67270c14c88cfa1beeb353c6f73f553c1df50a81eb7455c06dbe714f38",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s03_permission/images/permission-pipeline.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s03_permission/permission-pipeline.svg",
+      "size": 4236,
+      "sha256": "fc69aa4106f45d39734b47fa29d4e01b43aa9c1998d3a44f884bd8a888f1dbe3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s03_permission/images/permission-pipeline.svg"
+    },
+    {
+      "path": "web/public/course-assets/s04_hooks/hooks-overview.en.svg",
+      "size": 6758,
+      "sha256": "56ad3bbaf30bf0ede457871dde0142da01735ee641eefed0fe1172ac2419966f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s04_hooks/images/hooks-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s04_hooks/hooks-overview.ja.svg",
+      "size": 6853,
+      "sha256": "5b17f64032e1026d53113153e822e3e4c8630f20cc4a722f0572f9a17cb3c75f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s04_hooks/images/hooks-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s04_hooks/hooks-overview.svg",
+      "size": 6753,
+      "sha256": "3156431e32cf2a325890891e3143c7c0faac13c9594758537ef123caf2c7d82b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s04_hooks/images/hooks-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s05_todo_write/todo-overview.en.svg",
+      "size": 5716,
+      "sha256": "74f4115b1db4dcdd6b50180684ec05cfb630f2e99b623aad975c2708296a3130",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s05_todo_write/images/todo-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s05_todo_write/todo-overview.ja.svg",
+      "size": 5871,
+      "sha256": "f70a450b391ad4a3fb124750edf1d1d3e49a6e3a056c869e154be8298be484ec",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s05_todo_write/images/todo-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s05_todo_write/todo-overview.svg",
+      "size": 5742,
+      "sha256": "81eae3cf51d1d0d7066417688a1634c0be0a24dfc6d0b088ae0dbc4b985675cf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s05_todo_write/images/todo-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s06_subagent/subagent-overview.en.svg",
+      "size": 8262,
+      "sha256": "9bbe119546f9a15f9b086ef152b1b89cf3b9fda75a2114f273c6006d17ac8623",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s06_subagent/images/subagent-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s06_subagent/subagent-overview.ja.svg",
+      "size": 8569,
+      "sha256": "d53c1e83cec10ad5b55b359ae29253b59708fe8789e191a3ffb915df255603d0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s06_subagent/images/subagent-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s06_subagent/subagent-overview.svg",
+      "size": 8330,
+      "sha256": "655ad317e0537aafaac43e746ffbcf8be145989b63720da2eb0222fc1c4dd9c5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s06_subagent/images/subagent-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s07_skill_loading/skill-overview.en.svg",
+      "size": 4765,
+      "sha256": "0908ede8ce1b82124d938273171ae5d3fd4a2e4cd1cf63b7d42344553aeb9d45",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s07_skill_loading/images/skill-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s07_skill_loading/skill-overview.ja.svg",
+      "size": 4818,
+      "sha256": "a25ff07df22acf770954d99c1147fb44c10350f9b07ddf0fc6f17b4556b87e77",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s07_skill_loading/images/skill-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s07_skill_loading/skill-overview.svg",
+      "size": 4778,
+      "sha256": "b3d41062948810e63f313e09f1766f70babf7e60264c265839f390ef910561d9",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s07_skill_loading/images/skill-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/auto-compact.en.svg",
+      "size": 5826,
+      "sha256": "721253416ae176c1d17701e731d7853206b1324870214f4b9220411fe75c307b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/auto-compact.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/auto-compact.ja.svg",
+      "size": 5887,
+      "sha256": "9eecc9d9be30c60f7e5b380aa7f54a2dd438b4df0129fa36c3f183565e443a5d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/auto-compact.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/auto-compact.svg",
+      "size": 5786,
+      "sha256": "cc68856f593211d0be75aaf3234a4640cdcde716e7372448e04623923096fdfd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/auto-compact.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/compact-overview.en.svg",
+      "size": 9194,
+      "sha256": "e0702e36dd300d75616d13bd122e59c3013bb77d46ac9f4dc8516994e17dd0a8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/compact-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/compact-overview.ja.svg",
+      "size": 9360,
+      "sha256": "0c68745ef792713372a3d066a0d87fc3fc4f9cd4fc56caa056fcbd66057a3c3f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/compact-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/compact-overview.svg",
+      "size": 9286,
+      "sha256": "e8220b1b197e24e9a666dec0021dbd9f73babdfe78d15bfe871582a8f8412fbb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/compact-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/compaction-layers.en.svg",
+      "size": 6768,
+      "sha256": "1527b9ca3ae6ed1e25b1922f5f4a7908ab252b2fc2c439d423528522d9c8465d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/compaction-layers.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/compaction-layers.ja.svg",
+      "size": 6996,
+      "sha256": "e85d7528cd64da08d1ff95e9fcd09c98a4edd8f980ae81e04a7bc63547606b77",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/compaction-layers.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/compaction-layers.svg",
+      "size": 6784,
+      "sha256": "296d0f47d28b8c00d852613704ee22f8304a715b80914d374d944cf6ef3dc9a1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/compaction-layers.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/layer1-budget.en.svg",
+      "size": 3616,
+      "sha256": "e8afd28edaeceadd2a5aa72def284f3b27215717957715752d0e36342d0a1cdc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/layer1-budget.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/layer1-budget.ja.svg",
+      "size": 3752,
+      "sha256": "f8dae3845929ac297bb0e846022ab32f5b70cf7aaac705455e04d541c90857a8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/layer1-budget.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/layer1-budget.svg",
+      "size": 3602,
+      "sha256": "6d07b074a75903e4e7a2702e6b05a666e30f9858c0b207ff2a04c15e14863ada",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/layer1-budget.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/micro-compact.en.svg",
+      "size": 4415,
+      "sha256": "95744dbbcc9f8791307070ab176f272a474a3c023d28f9f3cd2c2f7d268a0ef1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/micro-compact.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/micro-compact.ja.svg",
+      "size": 4592,
+      "sha256": "a1e4c9b8f97033a60d7b01f80b42903ffa6ad97afec9d333d75f4f44b42c30dd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/micro-compact.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s08_context_compact/micro-compact.svg",
+      "size": 4383,
+      "sha256": "f903640830c1af327d39cc38307d4daf0bea2c3d39788c1548078560813b387f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s08_context_compact/images/micro-compact.svg"
+    },
+    {
+      "path": "web/public/course-assets/s09_memory/memory-overview.en.svg",
+      "size": 7227,
+      "sha256": "96051f17e9f2e29afdc62cff23a79f1d687676bb5934765ed0f9925faf2d48c6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s09_memory/images/memory-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s09_memory/memory-overview.ja.svg",
+      "size": 7300,
+      "sha256": "efe4a824fa1d204d50b3bacabeaaf9aeab2062c68afb7f7536b804742bcb005a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s09_memory/images/memory-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s09_memory/memory-overview.svg",
+      "size": 7214,
+      "sha256": "9428b7cb5861023926d96ab24d71c71274b37586ef624ea20088a89da4491d19",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s09_memory/images/memory-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s09_memory/memory-subsystems.en.svg",
+      "size": 4624,
+      "sha256": "852ca88b14cebfe23bb10a798124af67e717d647b1b7010e492b394abceb5b93",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s09_memory/images/memory-subsystems.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s09_memory/memory-subsystems.ja.svg",
+      "size": 4756,
+      "sha256": "3f46333272fec6c188ca0278677b2bd55fbcace000669040a76f232b5779733a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s09_memory/images/memory-subsystems.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s09_memory/memory-subsystems.svg",
+      "size": 4623,
+      "sha256": "27279c8efb646b9ea7eefe86abee932e2bf18dee4f81dbd45adf45627c00dec5",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s09_memory/images/memory-subsystems.svg"
+    },
+    {
+      "path": "web/public/course-assets/s10_task_system/task-dag.en.svg",
+      "size": 4043,
+      "sha256": "c689db27e1bfd46c07a07fa5cf89e79295d41cba4a639cf5790205784d22cd84",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s10_task_system/images/task-dag.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s10_task_system/task-dag.ja.svg",
+      "size": 4096,
+      "sha256": "fc90c10c211bc1140c766a525c4616883e7515976f135c5fc8668120a0fd329a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s10_task_system/images/task-dag.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s10_task_system/task-dag.svg",
+      "size": 4042,
+      "sha256": "888923ee0be24bfe390941a44c6fd03e09faa003b4b587cd827fcfdbd5e5e7b8",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s10_task_system/images/task-dag.svg"
+    },
+    {
+      "path": "web/public/course-assets/s10_task_system/task-system-overview.en.svg",
+      "size": 6885,
+      "sha256": "6bd75a692d453feee6676ee609868c7dca2438ca5fc24074e9be0d1cad89bc56",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s10_task_system/images/task-system-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s10_task_system/task-system-overview.ja.svg",
+      "size": 7068,
+      "sha256": "34dc3c2cb1790783ddca39faf7d05f4462aad282a9df6bdad29d7c0bb6a8862a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s10_task_system/images/task-system-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s10_task_system/task-system-overview.svg",
+      "size": 6883,
+      "sha256": "5573fd7bb00a9f5e6574a5e50628fb190b02349f76a7579337559333786d0165",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s10_task_system/images/task-system-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s11_background_tasks/background-tasks-overview.en.svg",
+      "size": 7656,
+      "sha256": "037db8cbe769f2f1c784d74b72415219b1f32e4482622cf7b1445d5f2a00dc08",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s11_background_tasks/images/background-tasks-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s11_background_tasks/background-tasks-overview.ja.svg",
+      "size": 7796,
+      "sha256": "c8ad08f081541818ad310471558968a5d3baa2a943c1f2402495fe61e156739c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s11_background_tasks/images/background-tasks-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s11_background_tasks/background-tasks-overview.svg",
+      "size": 7609,
+      "sha256": "ee50ca9a3e8f2aba6c50c80962a73ac7634795cd250e898b49aa4ac2613e831c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s11_background_tasks/images/background-tasks-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s12_cron_scheduler/cron-scheduler-overview.en.svg",
+      "size": 9043,
+      "sha256": "0e42358f1e28f08e29ddb9d76452497f407559ddbbbcb17670b8f647f9e4cafb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s12_cron_scheduler/images/cron-scheduler-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s12_cron_scheduler/cron-scheduler-overview.ja.svg",
+      "size": 9096,
+      "sha256": "3c6df4ab93049ca314a35d02f90f2378090859d650d6c6dd5cde6a8b8af3e8c6",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s12_cron_scheduler/images/cron-scheduler-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s12_cron_scheduler/cron-scheduler-overview.svg",
+      "size": 9012,
+      "sha256": "5d6ce9d058c872d8eefd605b30ec64893fef81a52dbea20327c0112a54b0dd51",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s12_cron_scheduler/images/cron-scheduler-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/agent-teams-overview.en.svg",
+      "size": 8691,
+      "sha256": "3e5067217a73997634d2a777a9c0fb29d78a742a20a8a78643dafb7bae955fc2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/agent-teams-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/agent-teams-overview.ja.svg",
+      "size": 8937,
+      "sha256": "01d7158b2401cc309110b49d0fdf3f05c202361cf0a8429ae2bea88ff36b585b",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/agent-teams-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/agent-teams-overview.svg",
+      "size": 8638,
+      "sha256": "650838da3f74fe207f3131f7f2495111561a770e3f739dc69632e21d244d2910",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/agent-teams-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/team-protocols-overview.en.svg",
+      "size": 11449,
+      "sha256": "d75af2a02b4790beb30c01e0e600ad201f3950e42d0ef1eb8e5144a8171bcabb",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/team-protocols-overview.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/team-protocols-overview.ja.svg",
+      "size": 11807,
+      "sha256": "4130bb75629ca190988570f3d99c48424058f70f798dbaaa888e105633304bb2",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/team-protocols-overview.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/team-protocols-overview.svg",
+      "size": 11444,
+      "sha256": "ee472888233ff0fbedacbe3d8f98b70606a6689464abd797911e7fffd0d150ca",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/team-protocols-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/team-topology.en.svg",
+      "size": 4653,
+      "sha256": "e2071b48b554392fdbd1b5ce65d779996d3d48022abc3b0419dbf020b1c91df0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/team-topology.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/team-topology.ja.svg",
+      "size": 4717,
+      "sha256": "37680056245c869ecf2640f9c707693f95e3dbf47fb5f1eac0cead4f4eba8ca4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/team-topology.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s13_agent_teams/team-topology.svg",
+      "size": 5240,
+      "sha256": "0e10800c387237b5fddf65e9c4ec738635100bff7731fe7b80dbe662514cb715",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s13_agent_teams/images/team-topology.svg"
+    },
+    {
+      "path": "web/public/course-assets/s14_mcp_plugin/mcp-architecture.en.svg",
+      "size": 7834,
+      "sha256": "a3e3290b0b83108d699cd4e7061de17360cdae2c6a66813c59b787f07ee1c953",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s14_mcp_plugin/images/mcp-architecture.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s14_mcp_plugin/mcp-architecture.ja.svg",
+      "size": 7873,
+      "sha256": "7ea9316e09016797d1e92370dacc6421ef9a5ad275744972706809d70aa9bdd0",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s14_mcp_plugin/images/mcp-architecture.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s14_mcp_plugin/mcp-architecture.svg",
+      "size": 7835,
+      "sha256": "797607aaae1dcd1b500560aa6a4937f731778d43328b412172af79b7ebdc7cef",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s14_mcp_plugin/images/mcp-architecture.svg"
+    },
+    {
+      "path": "web/public/course-assets/s15_integrated_harness/system-architecture.en.svg",
+      "size": 7827,
+      "sha256": "f8252a95100dcb11ca99fc06034ff6e0b99d9dc6d392fa2902c3a09412273a85",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s15_integrated_harness/images/system-architecture.en.svg"
+    },
+    {
+      "path": "web/public/course-assets/s15_integrated_harness/system-architecture.ja.svg",
+      "size": 7852,
+      "sha256": "66526949d92351b6570896bf3bf54b1e825c80ba57760b35d3ed8375c1674505",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s15_integrated_harness/images/system-architecture.ja.svg"
+    },
+    {
+      "path": "web/public/course-assets/s15_integrated_harness/system-architecture.svg",
+      "size": 7976,
+      "sha256": "c32c9e081806589e087e9b89fbac45c4d2199e55a809f78dbfc463446f495a4e",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s15_integrated_harness/images/system-architecture.svg"
+    },
+    {
+      "path": "web/public/course-assets/s16_workflow_runtime/workflow-runtime-overview.svg",
+      "size": 9635,
+      "sha256": "8cad5dc5cffcb2d7408cd0ad3519eae382b9eea1926b6b61f979391279b97615",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s16_workflow_runtime/images/workflow-runtime-overview.svg"
+    },
+    {
+      "path": "web/public/course-assets/s17_goal_loop/goal-loop-overview.svg",
+      "size": 5869,
+      "sha256": "c1eaf0ec03d5072e39b9c763c8ca6329b89af80d84f688493e9c7e62f10bb57a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "learn-claude-code-main/s17_goal_loop/images/goal-loop-overview.svg"
+    },
+    {
+      "path": "web/public/file.svg",
+      "size": 391,
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "web/public/globe.svg",
+      "size": 1035,
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "web/public/next.svg",
+      "size": 1375,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "web/public/vercel.svg",
+      "size": 128,
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "web/public/window.svg",
+      "size": 385,
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "web/README.md",
+      "size": 1450,
+      "sha256": "60b55ff7df79af72590f9524208e46642bc32bdc175cdad41349681c0e2f958f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/scripts/extract-content.ts",
+      "size": 14309,
+      "sha256": "778d2c163536c462f9bddf37dc73beb5ea2f19edef6059de509e0036ce258e9d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/[version]/client.tsx",
+      "size": 2571,
+      "sha256": "b112b70172a762f242321987185b9e1212e3166a1be7df899f2fc65c3a9668dc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/[version]/diff/diff-content.tsx",
+      "size": 7645,
+      "sha256": "bb8a053299b7d688b84c7b87f218ab40f54fee7829b4b7c1d47365649d550028",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/[version]/diff/page.tsx",
+      "size": 403,
+      "sha256": "34b7c87a2cf937133f25d07a112ecf0f2d9daa0bda28107d42cb7bdbe34c3ef7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/[version]/page.tsx",
+      "size": 4601,
+      "sha256": "a5490eb26d897d963a03b5fd1b82f4cd1903560084945d31f5baf4e822f0df3c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/compare/page.tsx",
+      "size": 12764,
+      "sha256": "63a50309996673932b430c5d06d9fbf1d2d7436b0b0177926abbc7e4fdb97b44",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/layers/page.tsx",
+      "size": 5507,
+      "sha256": "8b6a21eb2f592f9cdede7a8611e16052adf06700613940462318e38cf24d70b8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/layout.tsx",
+      "size": 280,
+      "sha256": "ca1838bb372af90bd4f591ce385502d593e94aa1252f48d1110dd4dd07fc6ca7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/(learn)/timeline/page.tsx",
+      "size": 468,
+      "sha256": "8ad45f07970b5c52ad7f14b3a9132db8c0d72839b59816b3a219a883e8a3c7f4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/layout.tsx",
+      "size": 1821,
+      "sha256": "96020e3f5a88d7b4241c51283692ed404d2e5f19e1b4461d50d5cbcfd8aaab55",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/[locale]/page.tsx",
+      "size": 9571,
+      "sha256": "804fa22baeb263003f2c89bd63b1f0f3c5e5d29cdb3896a79523555c93d16e89",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/favicon.ico",
+      "size": 25931,
+      "sha256": "2b8ad2d33455a8f736fc3a8ebf8f0bdea8848ad4c0db48a2833bd0f9cd775932",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "web/src/app/globals.css",
+      "size": 10281,
+      "sha256": "c596c5a1989fd4aead016cec3650751d47ef1e2f7ae88eac9e6a44850a98126a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/app/page.tsx",
+      "size": 104,
+      "sha256": "d7b85a0023740d5392613b9fb6a8894be48c402276e7ee53bc22305f6e8c8e63",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/architecture/arch-diagram.tsx",
+      "size": 7542,
+      "sha256": "aa03a9863c135d4e0eecb15f04b3e318970a3cd47e520bc5560654757b770a99",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/architecture/design-decisions.tsx",
+      "size": 5613,
+      "sha256": "f532ab19702e9db86f574526e350e94c68c86901de6fbc66caafb98e030950ee",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/architecture/execution-flow.tsx",
+      "size": 12286,
+      "sha256": "099f65b98c3b256dbc364a4672d0b8e7bea728a3db3d9b518383672fd62e819e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/architecture/message-flow.tsx",
+      "size": 2548,
+      "sha256": "0491445b869b17ea445902d01b54700f982f98c9311e08d901ea811e6a64c146",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/code/source-viewer.tsx",
+      "size": 3446,
+      "sha256": "36f32c79bb009763b5f8c34a0137c75a2bc1f803f7a6213b1e99f5d6f1393bb7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/diff/code-diff.tsx",
+      "size": 7466,
+      "sha256": "a0fe4a591cbb6780f3c729cd5652184d1d87390a1d49766a34aa5a96c1ad6e51",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/diff/whats-new.tsx",
+      "size": 4101,
+      "sha256": "fefc37795b32740842e2012924ac6136ea10ac11ef74421fefce9714b920a40e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/docs/doc-renderer.tsx",
+      "size": 2685,
+      "sha256": "f928509977804d86ff28c021d55d3ced7bae8aa0c23ac840dabb0dcce280e518",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/layout/header.tsx",
+      "size": 5992,
+      "sha256": "42b495ce70c156c9514fe2fc73da6d25b91da7af9db56a15507a1a0474b1a377",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/layout/sidebar.tsx",
+      "size": 2404,
+      "sha256": "643ebc5bd58206da53db80d6e71e2b9185c1abac50d7ddae34d55e33d17d45c8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/simulator/agent-loop-simulator.tsx",
+      "size": 4714,
+      "sha256": "612cb56460a33358739319ec91adf0e61208f99b62ea72c30f894ba4c8e50bf8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/simulator/simulator-controls.tsx",
+      "size": 3098,
+      "sha256": "359fe8d0d05106dad0beb584a336816ee5d4b259a63bfd177d385f70384e1b19",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/simulator/simulator-message.tsx",
+      "size": 2899,
+      "sha256": "b3abd5e23e8bdaf03f67409de1b15c08d5cc29adfcb4e9ce8258be06cef7e029",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/timeline/timeline.tsx",
+      "size": 7885,
+      "sha256": "2b81bfd5e49eea804edbd5329a0388de53098d976631710c2f666fe188aa3e88",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/ui/badge.tsx",
+      "size": 923,
+      "sha256": "d3e9584b2aea7d9cbe1b945c7b7e6ed1fccea14db6bb6db98260cc94b1a15e3f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/ui/card.tsx",
+      "size": 840,
+      "sha256": "4448211e62dce964c37364113de493879bd7207b9fd20a2811eb1db3ce1f106b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/ui/tabs.tsx",
+      "size": 1118,
+      "sha256": "74ce863229a6c2ec96f0df9a9e93e614894db36b7c9757c6dd731604c22b401c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/index.tsx",
+      "size": 1398,
+      "sha256": "b666a30b2ed18e85eadb7b57da99ec69b391f3d14d1f82d12e765c248193e8eb",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s01-agent-loop.tsx",
+      "size": 15634,
+      "sha256": "0984b395d3384baea87a25547cfd5e92e3e262d1d0d019d4ce07ae4c9253cf64",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s02-tool-dispatch.tsx",
+      "size": 13778,
+      "sha256": "f15f0f7439809feb158d042d4dad01dcdfe95b5ed05f67611edbd12248986758",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s03-permission.tsx",
+      "size": 14834,
+      "sha256": "da2b422e7cb9ccea6414310e2ad0e0709d6da8593fe727e9372e1de2788bf7e5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s03-todo-write.tsx",
+      "size": 11878,
+      "sha256": "fa1f9e2c7727a91f2755238b3407a89c32ea1c9d9679a38d375bec373cc91db0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s04-hooks.tsx",
+      "size": 9715,
+      "sha256": "27a4efef5dde37e13d86eceecb498df0d30f5b46f7efbccc97fd31dc1d97f198",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s06-subagent.tsx",
+      "size": 11369,
+      "sha256": "b9b2872f7f3119620d86b2549396dd4240a064cb0f881458d74257e076489ef5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s07-skill-loading.tsx",
+      "size": 15850,
+      "sha256": "1bef22a67a500ca6c8b70060721f444945779bff3adf9de4a69b0d2e23432ac8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s08-context-compact.tsx",
+      "size": 18284,
+      "sha256": "51c74e3e65bf6745276b100ee5dbdcfa23a6c1562a83831b7ef63b9cf75736a3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s09-memory.tsx",
+      "size": 15168,
+      "sha256": "14418c2d2f7121bfae34aceb100857d06f662916520135955a7c200096a10de1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s10-task-system.tsx",
+      "size": 8622,
+      "sha256": "56e4c999a2abcc3b0be137a87e652cd1f6671e51a9e7c70cc4b574f6d676204e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s11-background-tasks.tsx",
+      "size": 19191,
+      "sha256": "22879d05d8c71d49a096a341a26db22cba161f9a0feb418f66ed9cc44b6c4e62",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s12-cron-scheduler.tsx",
+      "size": 9025,
+      "sha256": "17d4852b62966edc77e7730ec4155bde396e790b8d0063ab28b45a1c43047adb",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s13-team-runtime.tsx",
+      "size": 12081,
+      "sha256": "634461cd97476df24bd22b61ce9fb7470f9e3c769aae5ca9219116358a861ce5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s14-mcp-tools.tsx",
+      "size": 9843,
+      "sha256": "1eabb175c34ff2cef88e687658099c2ca748a69a58f2580acf71a1e1f74c4b6b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/s15-integrated-harness.tsx",
+      "size": 15146,
+      "sha256": "b9058ea7be51e731e68c6189091860c6baaf87011a5a2a16a977dbe69939c9fd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/shared/mechanism-flow.tsx",
+      "size": 8685,
+      "sha256": "165c3e7e14816b5ba442a4702fcf1d002b25f7bc772a95c92719157c5b5ca397",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/components/visualizations/shared/step-controls.tsx",
+      "size": 3386,
+      "sha256": "ded376e26076a1e1c5d54a1ac3f0cdba32b03d73373c7b3f6a9bc892db50ba52",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s01.json",
+      "size": 6505,
+      "sha256": "07a8650f82f61b81b52a5df5a89e3ec414f55c0b654c525702b04ccc86816cd4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s02.json",
+      "size": 6713,
+      "sha256": "252275ea949957d0009659c29d909445f61d381724c0ecd9bd7f2a35d2217f0c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s03.json",
+      "size": 2976,
+      "sha256": "f561ecc7d73c3994dec5982c561fb809aefd761adc126b5414cb6edb80c9323a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s04.json",
+      "size": 2705,
+      "sha256": "bf6a41d3524a62a576ce5ea2ce949907b910f3a4a679eaaea6d5131b070d4129",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s05.json",
+      "size": 2754,
+      "sha256": "dfa0e1e7d4edbaf131f4d05d6ecabe638280848a147477124e055d456bb3b8b6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s06.json",
+      "size": 2587,
+      "sha256": "271bd7302b029ac74959c22b6c55dc5d976b367ccb98599895fd2c89d8dbfe1f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s07.json",
+      "size": 2819,
+      "sha256": "807194d06497b55ccbf04192bd5df1ee731d787cc7716e01afb9009976c14893",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s08.json",
+      "size": 2702,
+      "sha256": "cecb60822667070dbb583b3a44379c528abe1d30d7db0bfa8c54d7ce21650501",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s09.json",
+      "size": 2668,
+      "sha256": "398f69e75c0b0e7c15431f8039d45a12c1d9157fbeb183221f992fc0e9aa508d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s10.json",
+      "size": 2729,
+      "sha256": "497aadab788d6e0d56d990467e85af94125a6d5b7f1249143c0709f619a14794",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s11.json",
+      "size": 3949,
+      "sha256": "b0dd45dc26be6f5b2d9060fc61d4e1f67ed9bb76ce06f35019ab124fd9787690",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s12.json",
+      "size": 3319,
+      "sha256": "b84958141c2a938abb647a836426de159b69d837c8acae8714b96a4b5bcb80ff",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s13.json",
+      "size": 7562,
+      "sha256": "b3be15e360a71b77a0e17b79b5a70ea8ecbf48760e4032ae683df7c2baa95128",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s14.json",
+      "size": 3036,
+      "sha256": "2a2c08ff4c1019af0a05f13129f7931288cd6cd2d9375e1e8f66fe59fa5660f2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s15.json",
+      "size": 3292,
+      "sha256": "bc78c79a14b7f515eaf7d51b929228a17e2d3384ca05935594dc6ae7b0df638c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s16.json",
+      "size": 2961,
+      "sha256": "f76ee29a220d9cc4d4229abec0d354c5a11f47724021990c64c461fc6ee3ed8d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/annotations/s17.json",
+      "size": 3352,
+      "sha256": "1f84c4df4ed0a1989bfee2ad015bf3cbcd1bdd49e4ab96e9f10cfbb9f9faa821",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/execution-flows.ts",
+      "size": 24258,
+      "sha256": "7450b6f82e8477bbdcbde96370bc25f00be77f909942c767bb5dc8eab2102fb8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/generated/docs.json",
+      "size": 469138,
+      "sha256": "ad9dd7ce9bc84bdb7388a3da561e9f9cf2177133af71722115c4da0fa056bc94",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/generated/versions.json",
+      "size": 561460,
+      "sha256": "1b37cf331531feb32a102bc2590fc1385dc7244ab6450db5566a8dc724b50ec7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s01.json",
+      "size": 1589,
+      "sha256": "ad45e429361d69c95e2b95a5152bde9b7f724bf8a4a3adb9e544dc5e8965eac4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s02.json",
+      "size": 1428,
+      "sha256": "7fcc8f9db64f508bd5cd47397abe3d144823ac96552c312c8f105d0f4073e94e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s03.json",
+      "size": 1407,
+      "sha256": "641c51c4136ddf06b5681f882f1652435dc70f2b4673dd1ad872eebe9d24006b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s04.json",
+      "size": 1554,
+      "sha256": "6fb3843a1e195ba446031c6b5afa4b701baae94fef1794454712d1ec62ee7507",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s05.json",
+      "size": 1574,
+      "sha256": "f9bd7669a0081d4795e7f36bd916ab037abc49c08a6bcf304cc99b152ecdbd92",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s06.json",
+      "size": 1532,
+      "sha256": "fdf08d24894f3322ec5f910d39129a3f7e8cd1779ec70c250ef59a7c20ddc6be",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s07.json",
+      "size": 1257,
+      "sha256": "564743e212eb99795ff3c0259e25849be91988f16fb47ce0ca561d19249d9c4b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s08.json",
+      "size": 1336,
+      "sha256": "9b5805fb298537c4d90852b1fcc626ebbe9191bb2945211982dd0e001934b04b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s09.json",
+      "size": 1151,
+      "sha256": "1a506b4c23cef54618e589c37d7af979911bb4aaad0d6cad5426023b4ececb79",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s10.json",
+      "size": 1587,
+      "sha256": "cd0c58db499fc3f2b55d4131a4ecf48155d738b14db09d7ca31c1d92684d8be3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s11.json",
+      "size": 1711,
+      "sha256": "c91522aa14415d660ecb4a32af9031a6409f328221d97337732b2d40b0f329f5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s12.json",
+      "size": 1809,
+      "sha256": "68d80d945de456dc760222347bed794fbb24329828b23028ba9be8614e76ac4b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s13.json",
+      "size": 5811,
+      "sha256": "138efc65464b4e723561363e314f6397e878ebd68fb0abaf8c8521a2bf8aae8a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s14.json",
+      "size": 1633,
+      "sha256": "1e4496ffad9a281e669504c3979b3abdcc83c45d8af666aa518fa5fdaeb8def9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s15.json",
+      "size": 4392,
+      "sha256": "b16d14a3e6810c8f93238148d64dc80ef6232d5851b793df3ce88c85b0cb5f16",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s16.json",
+      "size": 4943,
+      "sha256": "ffbecc7ce0ef468d72b2bc2a4821a60e8673c3d6c7173a573533241cecfd9e10",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/data/scenarios/s17.json",
+      "size": 1830,
+      "sha256": "f9887307afe74069cd730c853b9ed74ed46781aaf998951cba6ca4449307c98e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/hooks/useDarkMode.ts",
+      "size": 1753,
+      "sha256": "477f04a47032e856cbd062c80ad4a8fd9345bbc4d4b46beba8b832f701769eaa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/hooks/useSimulator.ts",
+      "size": 2305,
+      "sha256": "72c824d4ffdce5f50095266d0f10febdbf3efd36c1d78f59bff788844168b5f1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/hooks/useSteppedVisualization.ts",
+      "size": 2031,
+      "sha256": "562321bf5eb6ccd79756b8041e840d95cb93c996cd39cf6ba694eb76f62ae6e9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/i18n/messages/en.json",
+      "size": 4763,
+      "sha256": "bb839c2aee33a0d7a965f3d304f9782c66911e58670db14bbd39c029301fa0fe",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/i18n/messages/ja.json",
+      "size": 5776,
+      "sha256": "487325b5df82dc8166e3fbb796917d92d6cf98eaaf5e0475273891aa238a3268",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "web/src/i18n/messages/zh.json",
+      "size": 4608,
+      "sha256": "dddbab1762ff50a0ca7f2a69ec487a724689f2da4d02aa3e865fbc4ce9c4b9bc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "web/src/lib/constants.ts",
+      "size": 6111,
+      "sha256": "731ba4a73e0d6ac5dcfc8d1ccdf5d6daf8530ec2f8c5dfda66237b1f4bfcfc02",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/lib/i18n-server.ts",
+      "size": 584,
+      "sha256": "5ddad93751db87ef4387696e4dd6803273239f3971469b65185bf7114cc2f7c0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/lib/i18n.tsx",
+      "size": 1007,
+      "sha256": "60440e57fccb0ce1bc543e9e0e46b863b5ffc8ede83708181f22dbe356305ee0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/lib/utils.ts",
+      "size": 118,
+      "sha256": "647f240bb444fad298a5ba852d5eaca476ea86025bd625147941a9b3c75340ac",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/src/types/agent-data.ts",
+      "size": 1555,
+      "sha256": "47e5d126e6197f1996fa7c1521ee6af954730440230779d4180e6435771bcd0c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/tsconfig.json",
+      "size": 670,
+      "sha256": "846b90d76af2b3878a21e855118d2152bf15f24d28bab6c52afd4b456dc7b186",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "web/vercel.json",
+      "size": 356,
+      "sha256": "40d30a25847d98b0675ae4e9bcd31a04c4a3dfd77b7f3f38a1008060ed0b8e7a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

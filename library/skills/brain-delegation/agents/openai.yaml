@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Delegation"
+  short_description: "Split independent work with explicit contracts"
+  default_prompt: "Use $brain-delegation to handle this work with its focused workflow."

@@ -1,0 +1,94 @@
+{
+  "repo": "awesome-mcp-servers-main",
+  "snapshotSha256": "8760cef33ef3877e1c662abfaf396a8fc3d2a6f06b837797a922e9b50af61389",
+  "files": [
+    {
+      "path": ".github/workflows/check-glama.yml",
+      "size": 15798,
+      "sha256": "997f85dc57dd9e505f75132c8ca2f6c5e7d042f08827ca1978f71f71798b9ad7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 2694,
+      "sha256": "d788ffc846c65c22eb8cd78f545ba49c6aa8cb5bc5d38c091afffe738d78b750",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1125,
+      "sha256": "8cb2c0a4c6590502ffb793005c0f1b440ca4db34dcc209bbe9cf34d3b52a7e07",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README-fa-ir.md",
+      "size": 305613,
+      "sha256": "0b93adc8b7582fc02b68176acee79ee474eb3d058b1288da3ffe1d051fc2359b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README-ja.md",
+      "size": 116488,
+      "sha256": "5cef05ce0051a88ae5ee29178fc57b1b09af3683cedb6e572af5cd946539589f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README-ko.md",
+      "size": 103792,
+      "sha256": "9519485a71fb8bd22b05c57f50b700242519ab7103ff6621299aa069eee471cd",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README-pt_BR.md",
+      "size": 83241,
+      "sha256": "989480bac9cb864657653bdc9fe4de4eb8de00c01bcf2b97b523c0501eb853c7",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README-th.md",
+      "size": 185184,
+      "sha256": "9400a8adecc0c2db30f713b257c9429286e62b392a4f42bc05a421674ea741c3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README-zh_TW.md",
+      "size": 75903,
+      "sha256": "79ac3123a73ef35297b65b64618e79e0dea13b01f384c4ddbefd1ddd63302966",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README-zh.md",
+      "size": 101129,
+      "sha256": "e9782882137d60c88f373a1d002ff02ad1b1dc65ec4572b8b34099cfa232b677",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README.md",
+      "size": 1339093,
+      "sha256": "d7012abf5a5019f2ff0b66dff3832b2b0c1e8c9dd672f382f3ae677d3b878874",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

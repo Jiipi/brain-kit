@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Implementation"
+  short_description: "Make minimal, evidence-driven repository changes"
+  default_prompt: "Use $brain-implementation to handle this work with its focused workflow."

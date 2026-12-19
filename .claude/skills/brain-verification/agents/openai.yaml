@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Verification"
+  short_description: "Prove outcomes with risk-proportional checks"
+  default_prompt: "Use $brain-verification to handle this work with its focused workflow."

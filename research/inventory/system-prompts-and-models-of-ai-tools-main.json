@@ -1,0 +1,894 @@
+{
+  "repo": "system-prompts-and-models-of-ai-tools-main",
+  "snapshotSha256": "a77308eb122151f6bf29cb612245a75ee23dae95041c234a8ed069a72f55c181",
+  "files": [
+    {
+      "path": ".github/FUNDING.yml",
+      "size": 97,
+      "sha256": "652301751aec9049e980aca5b4305b6b2a4db2383b52fce9a2dcc72486255bb8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Amp/claude-4-sonnet.yaml",
+      "size": 66230,
+      "sha256": "51e213431ff8fea6ddf7b12c8b112fd0838f328eb52d9a4b9b1cea5bcd118124",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Amp/gpt-5.yaml",
+      "size": 62239,
+      "sha256": "e13bb11bc19ffa1c7d0d03d2b6c1105f244fe4a83425ba0a54b2bd32a1b75a5e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Amp/README.md",
+      "size": 614,
+      "sha256": "4ca2aa087423a160d8d95f5cc20f7c225fcee0115165d5012160e53f2c415b50",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Amp/view-thread-yaml.png",
+      "size": 37173,
+      "sha256": "b4750ce6ca22fa094b105758b67e776192214e85c0cb9a082be868c37aab7e61",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "Anthropic/Claude Code/Prompt.txt",
+      "size": 13019,
+      "sha256": "281b3455da9a49f1ca042601f2a1c1f4694137f06de09514762b6507f88af972",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude Code/Tools.json",
+      "size": 48962,
+      "sha256": "9ee1436ccc92f9003fc8eb60ce023657a2055c49d9b4b9bbe88b8f39c4ab8fa4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude Code 2.0.txt",
+      "size": 57324,
+      "sha256": "3faaec1c4aa292e433c00800546a80ae15a31560fc36a50691d707eeb6ca3767",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude Fable 5.txt",
+      "size": 119995,
+      "sha256": "920d838534e1d06c719f1748729a6b1bb9ac65657b0af511e4e34877f1a4f953",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude for Chrome/Prompt.txt",
+      "size": 43595,
+      "sha256": "bcf1f1e1d1ad0d1a5c1089b8b9f92aa584b252ab1be426e352a946abeb310f03",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude for Chrome/Tools.json",
+      "size": 24056,
+      "sha256": "6980566027f6a3b83f2f0c381f4eb1b12cf50eb090147dd3e7667d36b6019b65",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude Sonnet 4.6.txt",
+      "size": 98989,
+      "sha256": "327989e919f8dc79c42f3b0f8ca466fcc3adc4aa6bac2d005abc4e5cfb6bcbea",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude Sonnet 5 Tools.txt",
+      "size": 33246,
+      "sha256": "9877cbb8bc77a9bbde24393dd0961f9b1dc4611ef9fc4bc3ad58e6a84e6a1588",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Claude Sonnet 5.txt",
+      "size": 55746,
+      "sha256": "a825ca2c1ab3c9070a800fff06cb2cb23cec255de0d6ff79f609f6e77c3f0247",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Anthropic/Sonnet 4.5 Prompt.txt",
+      "size": 43200,
+      "sha256": "3fe1599c9c6cfce4d05de9c497ab48280f3f0e329d6ee87b9e0479daa0c9806d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "assets/latitude-dark.png",
+      "size": 14444,
+      "sha256": "f3f61b54b369876163d9c6fd5d465e0279bcc699a8a8a25b32cfa0cf8ca1b627",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/tembo-dark.png",
+      "size": 19313,
+      "sha256": "e0de59426b0773e155602f841008c856dc83ec2d34bb6e1cb8da4120d7368975",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/tembo-light.png",
+      "size": 19346,
+      "sha256": "c7cb6362eaaaed8b163f6bb142e1b94101c168055874081abcede29c9035835d",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "Augment Code/claude-4-sonnet-agent-prompts.txt",
+      "size": 10836,
+      "sha256": "d4d2239d8c827a1532d7b3b6c335f2f1cf97839834a4e796ae817294ea257cd7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Augment Code/claude-4-sonnet-tools.json",
+      "size": 28992,
+      "sha256": "44304e0ff21623151d8c479caa9033c9c61629f8e2842722e76c357e8d4db9fd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Augment Code/gpt-5-agent-prompts.txt",
+      "size": 15035,
+      "sha256": "46163da651515f97c5dbc1d53b558b64081420edc68ea381fe8d8eedf7041fc0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Augment Code/gpt-5-tools.json",
+      "size": 19181,
+      "sha256": "2870be55958c405528a7c93d94d5ad4177d2bcfc2372a4051d9a864e26ba4463",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cluely/Default Prompt.txt",
+      "size": 4534,
+      "sha256": "f724d4c6df15229e84ad98f00ecb6db252b30c7fba04e703168ced9fab642e1f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cluely/Enterprise Prompt.txt",
+      "size": 21306,
+      "sha256": "3abed886b802fced45ed5668dc3cae0780c18ee1db20628a2bacd024b28ce6c2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CodeBuddy Prompts/Chat Prompt.txt",
+      "size": 1558,
+      "sha256": "c8c01fab68fad836ac3c5655ebce8300217e33fbc6208a5a748d335ec5dfbed5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "CodeBuddy Prompts/Craft Prompt.txt",
+      "size": 40617,
+      "sha256": "40508d2c78f0704a473f3083666adcdcde98bfe75c6ac243f6688ee37237b581",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Comet Assistant/System Prompt.txt",
+      "size": 53840,
+      "sha256": "f503605a6a9196d0a43f12078c7f80e8dea3896bf73bb97f03608d3a40bd24aa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Comet Assistant/tools.json",
+      "size": 7559,
+      "sha256": "9ec55c214550e07074b16d0decf11692bc7c3417d8d7700194a350928e51e915",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Agent CLI Prompt 2025-08-07.txt",
+      "size": 14067,
+      "sha256": "7bc79653ca2c2c113e2cf60ea44a89991155be82d815c95096d30cc0b540027c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Agent Prompt 2.0.txt",
+      "size": 38844,
+      "sha256": "999452424931d76f705b7d1e3bd971ea3c4028a9c957d2cd4e6b4378e1331c6c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Agent Prompt 2025-09-03.txt",
+      "size": 19028,
+      "sha256": "4cea174cfe85b5125f03b80b3c3e8acfb8fc4c2b00666172886da6d5f315862e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Agent Prompt v1.0.txt",
+      "size": 9023,
+      "sha256": "2a610285f244117721e9200230bdcdbcf735541e5971c121a196579b174b3bcb",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Agent Prompt v1.2.txt",
+      "size": 32197,
+      "sha256": "b425c42900a5738911eecf82b69a5e96b02949c6815cf15fa9dd1f15e9fb05c8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Agent Tools v1.0.json",
+      "size": 23545,
+      "sha256": "ed9113196d044aefdc8e3301b280c0611b6418bc0fff3f681998581c11620d57",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Cursor Prompts/Chat Prompt.txt",
+      "size": 12569,
+      "sha256": "8c171212485164b1a6440b940771e41355288b2d686114d469180b886d0a359c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Devin AI/DeepWiki Prompt.txt",
+      "size": 5505,
+      "sha256": "291db45e3f07eff73dfaaee7b310c38460099ca4ecb12bfded397ec19045911e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Devin AI/Prompt.txt",
+      "size": 34714,
+      "sha256": "cf3014c72f70ea0486ef100bf49fb782f5a0d9cef7de34c35f51f4c0eff7785f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "dia/Prompt.txt",
+      "size": 17194,
+      "sha256": "95d0115edf48d204ecd6d0721ea786db899d6d9355a371369b4d358327b693da",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Emergent/Prompt.txt",
+      "size": 37424,
+      "sha256": "9619d1f728c375139e427a8daa6e9dcc2266617982eade1f29f64810c6e0623e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Emergent/Tools.json",
+      "size": 7880,
+      "sha256": "bd79526e64624c9cd23bded3dfa5acb82f8a687e464f6898853cba878931634f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Google/Antigravity/Fast Prompt.txt",
+      "size": 40995,
+      "sha256": "362e936b326e4d739fac708b2d6b505b1b5a915cf1b3f1ae1b919ca2571214a9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Google/Antigravity/planning-mode.txt",
+      "size": 22325,
+      "sha256": "f632e7d98d3ed8be67275d326d7a36d8fb0a945d222ade1881092befc357a2e6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Google/Gemini/AI Studio vibe-coder.txt",
+      "size": 62552,
+      "sha256": "81584a270aa62d798c1598aa74dbed88bc9e3a761b810bc3556e248fd631af40",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Junie/Prompt.txt",
+      "size": 6184,
+      "sha256": "1ec6d3b7482247f8c1da9c1632116391ad8210ac96d99212da0a9cc2c9d8611d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Kiro/Mode_Clasifier_Prompt.txt",
+      "size": 2883,
+      "sha256": "9077bd26f8ae0063dececbde971eb41bfbcf47d581261043ef1ff174841b2eaa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Kiro/Spec_Prompt.txt",
+      "size": 31947,
+      "sha256": "565a9ec47511d8044927ed00f37470638333de1c30684b0c96c42f5b10afa6ea",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Kiro/Vibe_Prompt.txt",
+      "size": 14151,
+      "sha256": "775282f6fb703d43253f704cae23b1b2d0523a12ab02b4271db1ffbbbec4501d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Leap.new/Prompts.txt",
+      "size": 52456,
+      "sha256": "5df68301f439f7abe54794350ee70c46648366ef9162d1a12428c55a04b9d67a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Leap.new/tools.json",
+      "size": 16553,
+      "sha256": "1d4ab1f4c34412de4d25061e83c08799f49bde75f7c2a4e2ecd10a1cd833e77e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "LICENSE.md",
+      "size": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Lovable/Agent Prompt.txt",
+      "size": 20301,
+      "sha256": "a1e151e6af8fd2a13d4ffde10d044a47e78342e99714c239332d102bf19c57e8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Lovable/Agent Tools.json",
+      "size": 27944,
+      "sha256": "f1c7771d6b929a6b37a6b5d37479eb4572ad4261c1839ae6459540fac2429430",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Manus Agent Tools & Prompt/Agent loop.txt",
+      "size": 2147,
+      "sha256": "2ee373d3c5f1837e25e750872887c8874d4b1847e56ac0e268d979b0f27675f3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Manus Agent Tools & Prompt/Modules.txt",
+      "size": 12224,
+      "sha256": "091c8eb2bc485a49c11e24b409f6947b39ee3c1895383b96317e0ea93960dd3e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Manus Agent Tools & Prompt/Prompt.txt",
+      "size": 10209,
+      "sha256": "c13fa64374c80dc7b48243f48c94e831ea228da1d1917cb3698521606180cda1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Manus Agent Tools & Prompt/tools.json",
+      "size": 18501,
+      "sha256": "87b9ead0071ebce94ff86c94e2582f9af8cbc29e2ea31dc8420de3fe318c6945",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "NotionAi/Prompt.txt",
+      "size": 32081,
+      "sha256": "13829c8f4368e2abb1acec94395a015ef0433ec7b4c23f8705e0b462df22c70d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "NotionAi/tools.json",
+      "size": 34889,
+      "sha256": "54e16853006d57e929f06cd44a52fd07fd5aab38e8c636edecb9133011cf7fe9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/Bolt/Prompt.txt",
+      "size": 21945,
+      "sha256": "a3a121ab8d8b234e0450fdde523e577ee34d09d12a0fa5f0ae8fa5736ee50994",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/Cline/Prompt.txt",
+      "size": 47083,
+      "sha256": "1c37f28688b8d8a251f7c39be7edda839a66c80dcf11cc5d46a7a1b0ab5629fd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/Codex CLI/openai-codex-cli-system-prompt-20250820.txt",
+      "size": 23864,
+      "sha256": "71a13ba45fc6633f98198f6d2691cddfdc6ab066cb58253b6d984c20ded702fc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/Codex CLI/Prompt.txt",
+      "size": 4848,
+      "sha256": "df0ada4b6d7be3289a4ec7f0d1fac2d1221059007a915faa329b6703e2b2bad8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/Gemini CLI/google-gemini-cli-system-prompt.txt",
+      "size": 18976,
+      "sha256": "a26189fe989091568af9b9f7f83975f18ed77158538dae4fb35567b815c3d54a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/Lumo/Prompt.txt",
+      "size": 8253,
+      "sha256": "18c0882e25e0e55861b0ae973e0a39f92142f2285bd4c5aafd8508b141f2070c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Open Source prompts/RooCode/Prompt.txt",
+      "size": 43961,
+      "sha256": "82a4af9d996907d7f4256062ca194df992864baa77b5a807e5a4d507ad0b8608",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Orchids.app/Decision-making prompt.txt",
+      "size": 6820,
+      "sha256": "d1cd0ce67c5a22c20ce0b8ef010d5ea49f015b5ff922fca4d970afd7cb7f344b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Orchids.app/System Prompt.txt",
+      "size": 58779,
+      "sha256": "06a722c3ebbad5749b8483a4b3c73e441c72a86b9714ea04cd0ae0c38e0b231a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Perplexity/Prompt.txt",
+      "size": 9585,
+      "sha256": "aead2f394deadfcb402c48559529309a7820aadb52d72955b699f016b5df6445",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke agent.txt",
+      "size": 12159,
+      "sha256": "cece6bfbb1460a04bd1b022942f32767026b55dfc2be98822cd5074a9bd2eac4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke_p1.txt",
+      "size": 10153,
+      "sha256": "8ee5c1f0cc0b7d16175a8d321368728005ab404c56a166f8496683b0432f5d3f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke_p2.txt",
+      "size": 2440,
+      "sha256": "fb9378a11a55dfef90e7e47e706654e01d550410bf72d8da4f58d08dd7fb912e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke_p3.txt",
+      "size": 5493,
+      "sha256": "2c5440ca3302127384a773ac52125924f41fed62bd14ec465003b31979eb0f52",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke_p4.txt",
+      "size": 5890,
+      "sha256": "5b05ef5e6323d3a1fc105e2a227d7be428507bdb32c19cd04c0edc405c6819ed",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke_p5.txt",
+      "size": 1158,
+      "sha256": "9ba529f9f4ba79a4ab4c9172317a4e0c3e66ce070ec5044d38a05246624d1332",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Poke/Poke_p6.txt",
+      "size": 1783,
+      "sha256": "74a60148120ea434cb364563e5b7640236d98478897ff1441ab57a6285b84058",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Qoder/prompt.txt",
+      "size": 18620,
+      "sha256": "8b4a2bcbe4c0441f2230e545d4af8080f6b5c849932e9919b97744081af5a87f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Qoder/Quest Action.txt",
+      "size": 12357,
+      "sha256": "60dd1526a8cf037fe1ebf15955dc32321de0270a245162a5b8cf658f68fa304d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Qoder/Quest Design.txt",
+      "size": 26165,
+      "sha256": "59924fe4c90a4a1d377c48af7bbf89eaf307e29cb57763d63d0aa9a14cfe76d3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.md",
+      "size": 2052,
+      "sha256": "13bd1e88a01de77b6681c55f1d8cd71d9facb0c4906c92e254c7db98f7f31dfe",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Replit/Prompt.txt",
+      "size": 8110,
+      "sha256": "4918e9bf213597c1539ac08b0965e7b6bf9f4534c30640ea8931ba519678654d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Replit/Tools.json",
+      "size": 25003,
+      "sha256": "2259ac4f1dc1c3ebe179a6646609af1265da07188c1e833af617b90849d48586",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Same.dev/Prompt.txt",
+      "size": 34890,
+      "sha256": "ef11f8520d54bbb6b92ea987221955bec9e88a686218a4f1af4ba9103cd459d4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Same.dev/Tools.json",
+      "size": 22357,
+      "sha256": "420148b5fb4d1e113410dce03cdc08748c4e65f7593d3617bff47bea8f23aded",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Trae/Builder Prompt.txt",
+      "size": 18569,
+      "sha256": "ba1e10afc6aa978b7668273643687303bfd98448c749aad6da75db5bd8d3b43b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Trae/Builder Tools.json",
+      "size": 8264,
+      "sha256": "8de1dc8eb26be2304f5a1308ec13241adede2d7971c64f3ba7333995fa1c3bad",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Trae/Chat Prompt.txt",
+      "size": 8443,
+      "sha256": "2ae97aa8badea4fbdbc9ee63fe2fe83b911fa40128cfa0cd24bbf4d2d9ee61bc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Traycer AI/phase_mode_prompts.txt",
+      "size": 3842,
+      "sha256": "0fccb24a0d0e56ea29a157d42f772b1d959ff88ba4462659642b89aa6239f074",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Traycer AI/phase_mode_tools.json",
+      "size": 18618,
+      "sha256": "20f01bdcaad34335401a998bf71b864ed718554596ba4ab33cb328cd7673d1d7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Traycer AI/plan_mode_prompts",
+      "size": 6143,
+      "sha256": "b0f6a31c365f413f3820a78e169ae7cf034d976bcc689216e51fb9422966bee7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Traycer AI/plan_mode_tools.json",
+      "size": 16752,
+      "sha256": "0f2414324802d0069411fb3c0488c611c93342536b6a79939937da24e3a5ea2f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "v0 Prompts and Tools/Prompt.txt",
+      "size": 46186,
+      "sha256": "241401a44c24fe3b6e6465bf78947327d42dec84b04953fd752bbc70c504444d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "v0 Prompts and Tools/Tools.json",
+      "size": 28966,
+      "sha256": "3bd7797b58c4e4be17ab456d57cae00876dcc8bfafbfcebc231c1e83ebecd93b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/chat-titles.txt",
+      "size": 765,
+      "sha256": "a8dbeaedd2f6bd480c16f6545e2a29c1a26af4e7b84eeed1e182c0c98ef8445f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/claude-sonnet-4.txt",
+      "size": 9910,
+      "sha256": "0dd3f82bc7063a1a22e1a20b410e79b0f561b7ace0c9da29e28297b6b1dd3c81",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/gemini-2.5-pro.txt",
+      "size": 9909,
+      "sha256": "ca2b7e7ed0d30a55a8c101e9c3034ef3c5b4a5005977bf2695ec04b1ab09e62a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/gpt-4.1.txt",
+      "size": 11082,
+      "sha256": "0e4a5885dd4fe7371c3bbf4892d0c2a8cf8c73eb503f39cd02f2087d0fec9c5b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/gpt-4o.txt",
+      "size": 7876,
+      "sha256": "a38a22fac3628c1dd2c203298d0b83a6ead87b3ddf8d71159f41a37b9fc81eab",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/gpt-5-mini.txt",
+      "size": 25257,
+      "sha256": "b565da29e4dd015d70e2b41cadac40ac09b265c22aff01778e0abde7362c8f17",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/gpt-5.txt",
+      "size": 25579,
+      "sha256": "6439ea8ce2263ea2bb7e1f6487af2aa7e1ee3f4c0bf5a449ca1f8997a858b6fa",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/nes-tab-completion.txt",
+      "size": 8910,
+      "sha256": "d486cd14ae8a66c8d97201c831b2d024d6bcdcd278c9570849633ecbeeaf9814",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "VSCode Agent/Prompt.txt",
+      "size": 21032,
+      "sha256": "4d5525e70a8e15ab60368261aca73d1a361887c8ff09844937cffb73efb23cb3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Warp.dev/Prompt.txt",
+      "size": 14595,
+      "sha256": "f327447595c5a1f4637e5d01fe6fb62353a7d16cfd242ce44609dc4c34569844",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Windsurf/Prompt Wave 11.txt",
+      "size": 11699,
+      "sha256": "fc92ef70ca18cb3fbfd013f8e5e3990bc52c00527aa2aafd2ae37375e305a5ab",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Windsurf/Tools Wave 11.txt",
+      "size": 32843,
+      "sha256": "95c138da65b1a1e73b5e4170984b5d3fa59559e19a196e53989e3d77fd942013",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Xcode/DocumentAction.txt",
+      "size": 374,
+      "sha256": "1193d0978788594be85a949923ac9af628380d20081b9a8f42c0dd48207f9db5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Xcode/ExplainAction.txt",
+      "size": 245,
+      "sha256": "ee4aa3a933139e184c5190027b3095f02ae08b59f2e98deedb5f3e6c1495e72a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Xcode/MessageAction.txt",
+      "size": 235,
+      "sha256": "b18b38ec60aad2b5b1a4265935112549bca42f6feebe0874220e979dd3d27381",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Xcode/PlaygroundAction.txt",
+      "size": 414,
+      "sha256": "0f982f1967b9a3c9fcbd76092c362fe2c356bf35a0185607b0720a29a8f78ac5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Xcode/PreviewAction.txt",
+      "size": 1938,
+      "sha256": "497e1c4845a84810d5ca5003eaad3fd0669eaa9cba77de7158be074647d67c5e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Xcode/System.txt",
+      "size": 4009,
+      "sha256": "d67ef77c44cd2ebf7cb7c1435367ffcb307dff0e9ef3f544c7d5136326cc4060",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "Z.ai Code/prompt.txt",
+      "size": 9592,
+      "sha256": "1e62c474838e6ecc6378899747f80e1f481a7dbff2ea0b6ea4ce827a0fef22d8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

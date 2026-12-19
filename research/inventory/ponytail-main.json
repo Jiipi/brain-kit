@@ -1,0 +1,1282 @@
+{
+  "repo": "ponytail-main",
+  "snapshotSha256": "ee6f8fd124f9730b8756e333d54bd3932617c36808ee7c2d070952421328f7a5",
+  "files": [
+    {
+      "path": "__init__.py",
+      "size": 7865,
+      "sha256": "89ded80a6d8af5e4b77d85cc924f75a9be82af5a8ae379f176584e91fedd11e5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".agents/plugins/marketplace.json",
+      "size": 410,
+      "sha256": "429fd8844db68d98bde0316f0328458dc8169d2fd9740e59f84b5bdf827421f4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".agents/rules/ponytail.md",
+      "size": 2495,
+      "sha256": "571275b654460fbba63d685c69b3fde422a0a82d69b814561f878797ae9adae1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "size": 513,
+      "sha256": "5c17acc0d30732735a7bf725214b8db9f8a1bb3485233744c7a5e0ca1d7434e8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "size": 342,
+      "sha256": "2e0fccb26a45203f0930eed785926926c2ca846389934ca30a210281263f78a2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".clinerules/ponytail.md",
+      "size": 2495,
+      "sha256": "571275b654460fbba63d685c69b3fde422a0a82d69b814561f878797ae9adae1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "ponytail-main/.agents/rules/ponytail.md"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "size": 1280,
+      "sha256": "dfe092d6d9ead638c641ddf9f2daf44aded4aad788ad5be63fa2a66a6d3027dc",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".cursor/rules/ponytail.mdc",
+      "size": 2620,
+      "sha256": "e5b63124834c65e73208e8349e6cfd90b56757646c576a393932a01adc63940f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".devin-plugin/plugin.json",
+      "size": 508,
+      "sha256": "25b5b4d7554d7b43919144d8858501c595a74818300d86dea83bf60ff8a04966",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".env.example",
+      "size": 106,
+      "sha256": "8f727812badfebdf733c3a7f39c9a54f6a64367554c777171dc526783d3e0f74",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "size": 2495,
+      "sha256": "571275b654460fbba63d685c69b3fde422a0a82d69b814561f878797ae9adae1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "ponytail-main/.agents/rules/ponytail.md"
+    },
+    {
+      "path": ".github/FUNDING.yml",
+      "size": 25,
+      "sha256": "6dd38a9f9b42964dc90d18fbfc7d043fc91ecdb2a2a3d688c24f7cfb81289c84",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/plugin/marketplace.json",
+      "size": 610,
+      "sha256": "97b047d980151edf9cb556d0d33a8ac7958f1c676b959756e90ba088e92dcbdd",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/plugin/plugin.json",
+      "size": 597,
+      "sha256": "0535b041fc800f952a78e6eeedc0acd459811c7e83ef762bd58039d026f0ecc1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "size": 575,
+      "sha256": "47688984e169aaf083c9b15a9a36cb0cb527d8f3530fc15c7f1f86546a1e89c2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "size": 712,
+      "sha256": "8a2a78f0d335f4c784ca9a50ebe5f9e1a2bd3003deee2e6bf53392a9c35b8b3c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".gitignore",
+      "size": 506,
+      "sha256": "0b3458092a1062c92560eec69f09b7a4a1e3d7c659bae84d69e89315656255a7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".grok-plugin/marketplace.json",
+      "size": 439,
+      "sha256": "a7e737eeea40421801dd41264018ebaf0e755cd4676c8d14fd8995fa328055ce",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".kiro/steering/ponytail.md",
+      "size": 2560,
+      "sha256": "095ff0dcb9bc1da1afbec6cae3368c1a83488f7934ad857d880492e531cfb6d1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".openclaw/skills/ponytail/SKILL.md",
+      "size": 5957,
+      "sha256": "dd240060d5734a58fe2783916a63f9401fed75c5f87742dd663a66f9ed4c8c65",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".openclaw/skills/ponytail-audit/SKILL.md",
+      "size": 1434,
+      "sha256": "baba579ec3261cef555797c06484b4374ff4febbdb3eb0b4333e6d92b3434f87",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".openclaw/skills/ponytail-debt/SKILL.md",
+      "size": 1499,
+      "sha256": "b0281c1d96fa5acc411ab6bbc219802c5551ecc73f4e3be3a3b74ada78a84bcb",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".openclaw/skills/ponytail-gain/SKILL.md",
+      "size": 1853,
+      "sha256": "6268baa130520efa48406ee9463e0c844cbfea9a299a4687b1adf8352f2471f6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".openclaw/skills/ponytail-help/SKILL.md",
+      "size": 2733,
+      "sha256": "be2bab79e073c0cc5d58f21a4e2d5bdfdaa3baec832d9575493636752b79161b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".openclaw/skills/ponytail-review/SKILL.md",
+      "size": 2118,
+      "sha256": "76addbc1c5293d5a2da42828f4bff1cee5050492d06c194354df2f6329398df5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/command/ponytail-audit.md",
+      "size": 587,
+      "sha256": "6278f820b117a6a57e4c0b013906e06fe4719652e6adc4b9a1b868d6bd1ba6f2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/command/ponytail-debt.md",
+      "size": 689,
+      "sha256": "ddbadb1f484a1ecc54ed577b80aa3f7b326ccd1ae2a35159652a52221eb31301",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/command/ponytail-gain.md",
+      "size": 897,
+      "sha256": "33514a67319e30072e1daeef336b4f4af8de31ef25595a23353f0719004189b2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/command/ponytail-help.md",
+      "size": 1141,
+      "sha256": "3052afd5cc1ea528d9405729b2620d1b81c36ca3287ec1ae964a68d6feb4c178",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/command/ponytail-review.md",
+      "size": 510,
+      "sha256": "ff09bd42b1d23bd3e3919c6b7ab4710c0a71b04e23c0fc30fb3c1b1b50451485",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/command/ponytail.md",
+      "size": 547,
+      "sha256": "800919b5c7b53f05e9adb96e5978818f3b5cd9137bc2df35b1575590d5464f14",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/plugins/ponytail-frontmatter.cjs",
+      "size": 1054,
+      "sha256": "36073b0749a62bebadb22c01b7fc018d063fb20b337591269008051151a1513d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".opencode/plugins/ponytail.mjs",
+      "size": 3773,
+      "sha256": "e9e2214149ace3e589a584a27136bf5bd9da558fbad948f8cf1d3bc2c50d3828",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".qoder/rules/ponytail.md",
+      "size": 2495,
+      "sha256": "571275b654460fbba63d685c69b3fde422a0a82d69b814561f878797ae9adae1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "ponytail-main/.agents/rules/ponytail.md"
+    },
+    {
+      "path": ".qoder-plugin/plugin.json",
+      "size": 602,
+      "sha256": "e7fc225b314dbbe13cdb72229c535708c7c24285d1c02944c6ea03bb3093aff4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": ".windsurf/rules/ponytail.md",
+      "size": 2495,
+      "sha256": "571275b654460fbba63d685c69b3fde422a0a82d69b814561f878797ae9adae1",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "duplicate-content",
+      "duplicateOf": "ponytail-main/.agents/rules/ponytail.md"
+    },
+    {
+      "path": "after-install.md",
+      "size": 662,
+      "sha256": "accef47b5faf1d41519f05eddc93d47cf41671f86426d3e6127998df749b4293",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "AGENTS.md",
+      "size": 2593,
+      "sha256": "b57f736a83ddab7111d752008c3e131a157e646a6b47c9eb223f076c494685a8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "assets/benchmark-3model.svg",
+      "size": 2753,
+      "sha256": "e7bf079888a6908713654e802c0077bfd0d74b09ecb6bdadae7d407cde79812a",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/benchmark-agentic.svg",
+      "size": 6295,
+      "sha256": "f39a8ce13a50983a7a182a30dc7d8af48d55ee29a37c9c0dbb7a62d866bc0a9c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/logo-dark.png",
+      "size": 132499,
+      "sha256": "c6f885b6a1f21d663d732365d4a212ca3e7de242be6c69dcd10c291d5b3896dc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/logo-dark.svg",
+      "size": 86402,
+      "sha256": "6d44c19762e347b32cc32ae3f534a403ad1ff05c905f98a224bda6f63613af5c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/logo-greenpt-dark.svg",
+      "size": 5851,
+      "sha256": "eda70f9cb920c89468f17efe45ab5bff19008704ef73b0ef45d100df78502665",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/logo-greenpt.svg",
+      "size": 5851,
+      "sha256": "4be21fea3b132e6ccbef3a3ee8194eb9dcbd2a14b0959eca39940d8df92c8cd3",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/logo.png",
+      "size": 567655,
+      "sha256": "818905aa5c99519b4e648fee82828c97dbeb471603335c990605dfe29b966121",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/social-preview.png",
+      "size": 59380,
+      "sha256": "e8f47b2d88ebecea70a3fe3c1dcefe6c70d6ef980449bf5aab9cc21861ff3b1f",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/waitlist-banner-es.png",
+      "size": 70620,
+      "sha256": "7f2a79e6dd6440bfb017144ca6a6f078e8ea70971ac80db1afed5fe13cffd828",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/waitlist-banner-ko.png",
+      "size": 67380,
+      "sha256": "ed56ea519b593da66a7cb86fa915f7ade6413036a2c288f5c71d37cf46744034",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "assets/waitlist-banner.png",
+      "size": 69148,
+      "sha256": "03ff8fa0292324c112fb1f72864570ec9fb3d09399e578ace5e5f66e74eea4cc",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "binary-or-media"
+    },
+    {
+      "path": "benchmarks/agentic/complete.py",
+      "size": 7944,
+      "sha256": "2730deb3fd49439c38a8e8ba66c80f18d6b8ea33902247e393fae177f24352cf",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/agentic/judge.py",
+      "size": 9987,
+      "sha256": "c845548290c062dac5bef93ba3231e26b35be62a07fdebabec61833c4a20b6c0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/agentic/README.md",
+      "size": 10164,
+      "sha256": "1df410888cf4785e1180d12ca78c3ea419671990e1aeded14d329a4a655f5b3b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/agentic/run.py",
+      "size": 26677,
+      "sha256": "88c105299b38850c6d944a11faac7b0e18de2f5c9a3e5f4ae1f6b641d6853811",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/agentic/tasks.py",
+      "size": 50646,
+      "sha256": "68f473557695f69a036cd6fdb5d8e9ec51aef407183416545b29823c1e3190a2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/arms/baseline.js",
+      "size": 113,
+      "sha256": "ef0f81f670425705ab3195609947aa64890890cb078d7669780afe2228da8740",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/arms/caveman-SKILL.md",
+      "size": 3654,
+      "sha256": "09ebdef35a85d058f8eba04c6a3d91079ac8dabc3d45d265694f128c808f7648",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/arms/caveman.js",
+      "size": 315,
+      "sha256": "b3793a7549c9217e9e9b89b2ed5e94813a9c71297386c77a177d4e2ef3e13d1a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/arms/ponytail.js",
+      "size": 373,
+      "sha256": "9091a2e794ad1c5c7c4c9b68a3bb4aa995fcce6d0f09aad37a2febdd95640b82",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/behavior.js",
+      "size": 2785,
+      "sha256": "9364957a4fade600cd423098e115e2187d12ebcaefc54900f4b368819f33efd2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/behavior.yaml",
+      "size": 1685,
+      "sha256": "7f0edb875c56872fa14707a5e096a0f951dfc0b5f6de82fb7bfe505b9fd45c4f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/benchmark-local.py",
+      "size": 6173,
+      "sha256": "b358c8e09862d10a10d89911826b2a52c3e55607f79748647de683460da9b40b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/claude-email.js",
+      "size": 1952,
+      "sha256": "cc7522ff336d5a9fe512a8cd4baf6d63c36f352cb95830baef91df77fcb1f1ac",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/correctness.js",
+      "size": 10228,
+      "sha256": "7a17d8c904eab1813a220279c31ef51598214735923d178bed9beb92e9cf0230",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/correctness.test.js",
+      "size": 1583,
+      "sha256": "74a18b824fa0a0de7dc8d1ce210a9b5f4d2813ab77659c3e1ac5e28175b5c3e4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/generate-examples.mjs",
+      "size": 2566,
+      "sha256": "d5a19365c82a6610a0ac6bf4f48e39152e2672815c2f8395abb4d9702895b727",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/loc.js",
+      "size": 935,
+      "sha256": "c3c346f836eec0ba759a100a5c1166be2362fcf37017470f3c9f9b872ab44234",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/loc.test.js",
+      "size": 1203,
+      "sha256": "3cf26acd453353a10fee915062c19368deddcad651bbe3eff5f8f7e764acf9ed",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/model-email.js",
+      "size": 1924,
+      "sha256": "21e8c1af22835646b7a4b9b3897231e64ba8d1477df2d08e1e0922ff7d62cc4b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/promptfooconfig.gemini.yaml",
+      "size": 1400,
+      "sha256": "2c1578b259fc3efb755d1c1534f2a01ebe75ea05e6fc2cd6701ea68e99affce6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/promptfooconfig.gpt-newest.yaml",
+      "size": 1399,
+      "sha256": "e3bcfbf34eb148d81bfd3c985d88ea7e7f71c9989b74b9588c8136488ed18f72",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/promptfooconfig.gpt.yaml",
+      "size": 1390,
+      "sha256": "1e196e71efc3c77c54efb10d58634a9e1d1fe58c7e8755ee712825e1c6b940fb",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/promptfooconfig.yaml",
+      "size": 1815,
+      "sha256": "fc292f68c5727f306f5ba1ce74b161631e416ce71b66a67d9241a59556c3e00d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/prompts.json",
+      "size": 1029,
+      "sha256": "6137aae013b057d38c90b38af17e6b22d57011b85d0be5d549045df196fa37ac",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/README.md",
+      "size": 6202,
+      "sha256": "f7ae92ac949199060a09d44a68211d375725cbb85c8c5ecdb23af114d48aec23",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-12-caveman-vs-ponytail.md",
+      "size": 3658,
+      "sha256": "ce2e88d119f89d6f815349d60c48750c99f58b3df0a0b29adca60b07d1a9b319",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-12-v4-hardening-vs-caveman.md",
+      "size": 6758,
+      "sha256": "d7792afb3d61ae7ca33113782263a208095895af8e2e9499031a2647a031cd22",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-15-llama3.2-local.md",
+      "size": 3167,
+      "sha256": "0b9f8680096976acdadca4004907c389b690ff2dfa62c3799c9c83bc02f6d275",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-16-correctness-gate-fix.md",
+      "size": 5284,
+      "sha256": "d32842d4d0cbb9f1ffd4510db1f9501ad673f61e08ccb355fd9d16129765fd82",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-16-robustness-audit.md",
+      "size": 6509,
+      "sha256": "e00526784e8f3286e43ed767b36a6a6d17ac2cd40f7402e0eceb5f9ecd6b7db9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-17-agentic-safety.md",
+      "size": 8109,
+      "sha256": "57006a1f5ead7a2fb1c4c8edc83c6ec38ae20dbd9616fb9d4ac4f1515d24d920",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-17-cost-verification.md",
+      "size": 4849,
+      "sha256": "bb32d42e5879bd0eace8169136814fe1fed0cbfb517698e6c845cb22229b0c21",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-18-agentic.md",
+      "size": 12226,
+      "sha256": "fe274964a4f2b9801e67ba956eef3a029c472aa5693b7e0643c83bd406f9ee6f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/results/2026-06-22-issue-245-217-comprehension.md",
+      "size": 5566,
+      "sha256": "0ae799564d9a63576701e1b875682b482d8644c2eb713e8ff68602d99d55e86f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "benchmarks/robustness-audit.js",
+      "size": 14150,
+      "sha256": "e9a7e9eb6b087e60e2fed07e61370fbd1bfca76b16bb95c86170cffedcebff96",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "commands/ponytail-audit.toml",
+      "size": 592,
+      "sha256": "4b92393d6fc4cf0fce16e60c7425314b7ba298c19d6a394f32046ae01c84e843",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "commands/ponytail-debt.toml",
+      "size": 695,
+      "sha256": "355dc9e9df1bc349b47a33abb68f1cd28a5f801877e904b17fc6b18d7542ef7f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "commands/ponytail-gain.toml",
+      "size": 902,
+      "sha256": "802751e4d25187b8ce5205d0738fcf285d29606e42fa6d97613ee9f276589f3d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "commands/ponytail-help.toml",
+      "size": 1152,
+      "sha256": "4d7288eee201b4303d0eb51bab6534ca8536431d828afb6dd338faf6523fe27e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "commands/ponytail-review.toml",
+      "size": 515,
+      "sha256": "11cf252cdef88c6d301f4b1d0d5b9b9678d44fc0bd88e00cae08e31c9e757280",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "commands/ponytail.toml",
+      "size": 550,
+      "sha256": "7651fd868658dc4ea28075e7ded5571786002d1bc3256fa123219d2e6163b404",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/agent-portability.md",
+      "size": 6188,
+      "sha256": "f8fd619608f116807886055343ec1a3f20edbaf95579d88881df0b95b5bac5e2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "docs/platform-native.md",
+      "size": 9434,
+      "sha256": "d6162756cbf78a9d8ff9f049627defa6370c1415aef7f1ee5f36ae862012b533",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/csv-sum.md",
+      "size": 1742,
+      "sha256": "3e0ba36601b03f6d26b9afafe791d9332d4159ac865e345840d9b187bd823f78",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/debounce.md",
+      "size": 5109,
+      "sha256": "1474e43fa0912bd019cea93139bdabdbbb8da969759e1940fa392ada947a553f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/deep-clone.md",
+      "size": 783,
+      "sha256": "ad4757547d5cb547d14398e150217b751a7601ef1d6298c1ba20327299d80eac",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/email-validation.md",
+      "size": 4621,
+      "sha256": "b8467925f6db86c9d8a4038ea4148b7ff882fc77f2597d7310075c22669f3485",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/group-by.md",
+      "size": 937,
+      "sha256": "6a9484027698d3eef9fc383942c1b57635f607e6b4df6c877dca5556ad2df6b4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/infinite-scroll.md",
+      "size": 1498,
+      "sha256": "38f6586e18dab81988346c31555a31dc8044c9171da0e79c548f778acf7d245f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/modal-dialog.md",
+      "size": 1962,
+      "sha256": "4248e9371f46d8d15358caacf99ee6b001863cdbce572bdcadb03677c3ffa398",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/number-formatting.md",
+      "size": 1049,
+      "sha256": "599a9d2f5af00489fd7cbed813b429a7ff43abaac433c9db48495c6f457cc203",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/rate-limit.md",
+      "size": 7055,
+      "sha256": "4231ef65b39752973b0d9d3fb1f49877527545a7eac01ee77c3a47808404ce85",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/react-countdown.md",
+      "size": 8998,
+      "sha256": "1109af1dfba055d6a4e9538f90be1d5c204d601389e4148717af705c941ca3b9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/README.md",
+      "size": 771,
+      "sha256": "7ddc7d14b398b9e6cdfb34e3e7f69d9e51cbd7cea8902c6a7c5857af10161a07",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "examples/url-params.md",
+      "size": 1057,
+      "sha256": "c6e6fdd2cc625fdd77c1140beea706f6c60fa638f14b9052fb02ac5890ca503b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "gemini-extension.json",
+      "size": 233,
+      "sha256": "2ce1e6ae8bf944b4425eb5536fd857724bf33eda3f4d425e64db61f834736ac7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/claude-codex-hooks.json",
+      "size": 966,
+      "sha256": "25f1af0c65db50fcc3b7c7e7535144a3ce2303d79c1a83feedf31bc4ce8673b1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/copilot-hooks.json",
+      "size": 539,
+      "sha256": "8ca43eef5316694ab7289cbec1c71e3dc04a45741c7a4d8f620e4bad6ab96785",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-activate.js",
+      "size": 3957,
+      "sha256": "1c428c4ee9687c2f4321924109ee92e8f8b06fd6600cb6be9ec5b59633cafab1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-config.js",
+      "size": 5881,
+      "sha256": "0a8daf96cf9ac703dc4cb7b5065253567e513c951d60b8eb94a0fe727514aeca",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-instructions.js",
+      "size": 5487,
+      "sha256": "23c050103f28dbe6bad953ae21d98cd06d720a20f33d4716e9de419f947d495e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-mode-tracker.js",
+      "size": 5318,
+      "sha256": "5d1a960ff01b73f651ec0242052a8cf1e064cb88147806bf6e13f92798aca251",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-runtime.js",
+      "size": 3249,
+      "sha256": "02fa6127cf6c4b65a7b07b66541677ea587a0691802b6d1d2be2419bccea9110",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-statusline.ps1",
+      "size": 885,
+      "sha256": "6138f15bc7651ee7e5ced2a2a2280f5c810d58cad3e9f3252c628f4c923e48c9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-statusline.sh",
+      "size": 696,
+      "sha256": "f1dbfa5997a5d4b5339619709053eff557ab16d71af75eb3041c3d3e3dca42ec",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/ponytail-subagent.js",
+      "size": 2683,
+      "sha256": "7f6bee86702a488d29ef0dcaabf424bbe2aca345a6a642319d43a1fe0276792e",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "hooks/qoder-hooks.json",
+      "size": 704,
+      "sha256": "7f8f4be7d5f4c7db6a1b48f2274210a10dd3d3b884b4805c034e03a0b463e93f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1071,
+      "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "opencode.json",
+      "size": 101,
+      "sha256": "e922d7e549d937fd1b057e75611be35d7e27e52c47e86b41073c3a5f32aedc59",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "package.json",
+      "size": 1251,
+      "sha256": "5f7e5ab891c31ae006b986d34e0977fda44fc54e654cc4e07531dd5dd6f96b8f",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "pi-extension/index.js",
+      "size": 7171,
+      "sha256": "67f12660b2279922adcefd6c112b851830dc1d9b2c9f240b190c849d33e837b3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "pi-extension/package.json",
+      "size": 144,
+      "sha256": "376677d0d7d7846e7e521fc14f129e41cdbb60f0018834f34d3ef638f30e4be0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "pi-extension/test/extension.test.js",
+      "size": 10058,
+      "sha256": "c79a8f4c377375c47f2528c63819ff126d41ccb470368ef2ee2727ffb137e8b1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "pi-extension/test/helpers.test.js",
+      "size": 7213,
+      "sha256": "4c97ba0ad9cd26c9138e513afc2a2a9fcd0179cac1ccf754be8b9ef5c673f525",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "plugin.json",
+      "size": 25,
+      "sha256": "6efc6b6c8e6e33625f9a27574f27a4d453179bcf534b09c430b00814ecbc98f3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "plugin.yaml",
+      "size": 467,
+      "sha256": "f91f25a04ef65528a8b3ef9fd88576d1bb520ccda54a55ef89a24b619faee0f9",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "ponytail-mcp/index.js",
+      "size": 1922,
+      "sha256": "230150e045226da8ee0309d846bd912cd48feb7c8d5335eebd733e267ffd8b52",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "ponytail-mcp/instructions.js",
+      "size": 1181,
+      "sha256": "d43956868c3536ac3f9e4e14fbbe83ee8ebad8ec9e97f466ad0dc2ef59a9b2a7",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "ponytail-mcp/package.json",
+      "size": 364,
+      "sha256": "edcf1d8e4ccdb5b4e41792675dfa8adebc0cb2841312e02ed402a601f1aa13d2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "ponytail-mcp/README.md",
+      "size": 1507,
+      "sha256": "2a307e1e89cfb7946130d02f431c6ced35a6aabc822ed04354f3b077383d148a",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "ponytail-mcp/test/instructions.test.js",
+      "size": 909,
+      "sha256": "45fb3312ecf3c63689a827a60534ba5b018ee319b905b6c3073bb1f2728cfac8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "README.es.md",
+      "size": 17030,
+      "sha256": "d5c78c4429846c1ae91641e333ca93cc151bbdde9592a3b67f9cb725a0f9dd6c",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README.ko.md",
+      "size": 19021,
+      "sha256": "d188a084eb7619618fed681b8d0c2b6af00c5c4d31f81210f32d67fd3e3f92be",
+      "kind": "file",
+      "semanticReview": false,
+      "classification": "translated-variant"
+    },
+    {
+      "path": "README.md",
+      "size": 20888,
+      "sha256": "03432a62c4f08b4312f7f85fd7349d6510c765e3bc94608df0b28e9f752e9a15",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/build-openclaw-skills.js",
+      "size": 2873,
+      "sha256": "6fe45688e2c2d3e2df0a784be59891edf7cdd4b83f4203e4dda7d5d1a953a1d3",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/check-rule-copies.js",
+      "size": 2981,
+      "sha256": "e7540a86fc80cdd3b0f6c7a332f60b360569342270ce3dd7ec204f7370e5a784",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/check-versions.js",
+      "size": 3310,
+      "sha256": "8d8cc8322a15ea5ae4d3342fa5c80b9cd50a6da947bdebcc81a9265da1cd8d56",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/publish-openclaw-skills.js",
+      "size": 3088,
+      "sha256": "f2b7a2afd46bccb91ad0511f5ef8df7702dd7ef1306f2975fed6a97a2b0a6769",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "scripts/uninstall.js",
+      "size": 2459,
+      "sha256": "4ad0ebc58751706f5978c7c2177c0652c986b799a63e6a04effc9eb8d33048ee",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/ponytail/SKILL.md",
+      "size": 6637,
+      "sha256": "1316a2f3f95741d2300b116fe0c2d81ce4a9568656ed0a62643f54aaf09957f2",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/ponytail-audit/SKILL.md",
+      "size": 1652,
+      "sha256": "5560b8e383dbe2ddfddc873a1e2bf2e586e23e0cd7d995537482b2315331f6d1",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/ponytail-debt/SKILL.md",
+      "size": 1703,
+      "sha256": "c84fba75f0ca12bfe83f9a78ea02fd125c5dd3f1fbb18124105a489937f284e6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/ponytail-gain/SKILL.md",
+      "size": 1973,
+      "sha256": "24e01d1c9715cb136ba1c4f1e52a95940c0193558b876828e537736480d6408b",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/ponytail-help/SKILL.md",
+      "size": 2796,
+      "sha256": "2264d1615117b02b0fd5a69ec84cd2757006471a78e4d6c22eed6d581c1d37a4",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "skills/ponytail-review/SKILL.md",
+      "size": 2383,
+      "sha256": "40df33b58fc6ef889b93585733feb9566b76e9586efa7f376785c1e995197ac0",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/behavior.test.js",
+      "size": 3196,
+      "sha256": "564838bed603f0149ecf749c9bae1c0f3b63c64134e48ebdd5e0a88086a81d75",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/commands.test.js",
+      "size": 1489,
+      "sha256": "cb0efff4b544b656cea3aec2579620b2bf82066fd90d61319aa6b0b02105bb55",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/copilot-plugin.test.js",
+      "size": 1049,
+      "sha256": "38769d78562f78319fbbe351fb23d357c4395210a12712e95904855793a1173d",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/correctness.test.js",
+      "size": 6382,
+      "sha256": "277ae98920af28888a5bdee5c6db69f524627c337b74a229f12c5bbab0ecba52",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/gemini-extension.test.js",
+      "size": 3748,
+      "sha256": "b64d526bf0d0262b787d5343479b2cc6a029f4760623a5f2a4b4e29a02a88959",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/grok-plugin.test.js",
+      "size": 1198,
+      "sha256": "5e4193f5aad1fb3143ae569094aa661cb2d082175d029bf25672bdb5301b0543",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/hermes-plugin.test.js",
+      "size": 9613,
+      "sha256": "49395b99b8272d46fc99d35655a68128efcf2abc702465c8f8ea9df8a60dc4ea",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/hooks-windows.test.js",
+      "size": 5596,
+      "sha256": "358155737a4d65fc36c21faf240c656a7c61746fdc935e7b411a81b1ed3cff64",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/hooks.test.js",
+      "size": 20957,
+      "sha256": "02d7c3a34a9eb4114b1aa58cff313b8d58ce1558a309184f04c34c16a12f41e5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/openclaw-skills.test.js",
+      "size": 1219,
+      "sha256": "c92ee653ba1d5d0d28dfb1f386760ee8afc8d0dd5dba0d1b1865fa6b51ab9b06",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/opencode-plugin.test.js",
+      "size": 4924,
+      "sha256": "c4549ca1445adc987e8378236628ae9c57798f819322b68a15be896bb4437db6",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/package-scripts.test.js",
+      "size": 923,
+      "sha256": "b72f4ff8d484046162f95116ff4181cfd789ee5166d697de317f29e36c6d48f5",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/package.test.js",
+      "size": 863,
+      "sha256": "e6d008916734c8c9c400c6f225a45cb113b30540fe2d5f167ef333779ba29892",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/qoder-plugin.test.js",
+      "size": 3698,
+      "sha256": "5f54746b8e189189c9138b1ff0acde5375f130b5ecd010fe2899f201861152e8",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    },
+    {
+      "path": "tests/uninstall.test.js",
+      "size": 3947,
+      "sha256": "19c83a170392a1eeb23bab2b16d0441735c8be7c923b291a57149ac5bcad660c",
+      "kind": "file",
+      "semanticReview": true,
+      "classification": "unique-source-test-config-or-doc"
+    }
+  ]
+}

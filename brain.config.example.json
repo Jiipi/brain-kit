@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "hosts": ["codex", "claude", "antigravity"],
+  "guardedMode": true,
+  "requireMutationTask": false,
+  "coreSkills": [
+    "brain-orchestration",
+    "brain-repo-exploration",
+    "brain-planning",
+    "brain-implementation",
+    "brain-debugging",
+    "brain-review",
+    "brain-verification",
+    "brain-memory",
+    "brain-delegation",
+    "brain-simplification"
+  ],
+  "packs": {
+    "context-intelligence": false,
+    "web-ui": false,
+    "security": false,
+    "release": false,
+    "integrations": false,
+    "personal-context": false
+  },
+  "memory": {
+    "mode": "hybrid",
+    "searchLimit": 5
+  },
+  "personalContext": {
+    "catalogMaxChars": 900,
+    "searchLimit": 3,
+    "excerptMaxChars": 600
+  },
+  "context": {
+    "alwaysOnMaxBytes": 2048,
+    "sessionMaxChars": 6000
+  },
+  "stopGate": {
+    "enabled": true,
+    "maxContinuations": 2
+  }
+}

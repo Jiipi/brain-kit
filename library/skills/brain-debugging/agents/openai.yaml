@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Debugging"
+  short_description: "Trace failures to root causes and prevent regressions"
+  default_prompt: "Use $brain-debugging to handle this work with its focused workflow."

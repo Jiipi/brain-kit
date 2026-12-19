@@ -1,0 +1,61 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \".brain/bin/brain.mjs\" hook SessionStart --host codex",
+            "commandWindows": "node \".brain/bin/brain.mjs\" hook SessionStart --host codex",
+            "timeout": 5,
+            "statusMessage": "Loading Brain Kit context",
+            "additionalContextLimit": 1500
+          }
+        ],
+        "matcher": "startup|resume|clear|compact"
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \".brain/bin/brain.mjs\" hook PostCompact --host codex",
+            "commandWindows": "node \".brain/bin/brain.mjs\" hook PostCompact --host codex",
+            "timeout": 5,
+            "statusMessage": "Loading Brain Kit context",
+            "additionalContextLimit": 1500
+          }
+        ],
+        "matcher": "manual|auto"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \".brain/bin/brain.mjs\" hook PreToolUse --host codex",
+            "commandWindows": "node \".brain/bin/brain.mjs\" hook PreToolUse --host codex",
+            "timeout": 5,
+            "statusMessage": "Applying Brain Kit guardrail"
+          }
+        ],
+        "matcher": ".*"
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \".brain/bin/brain.mjs\" hook Stop --host codex",
+            "commandWindows": "node \".brain/bin/brain.mjs\" hook Stop --host codex",
+            "timeout": 10,
+            "statusMessage": "Applying Brain Kit guardrail"
+          }
+        ]
+      }
+    ]
+  }
+}

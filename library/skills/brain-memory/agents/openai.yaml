@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Memory"
+  short_description: "Retrieve and curate durable project knowledge safely"
+  default_prompt: "Use $brain-memory to handle this work with its focused workflow."

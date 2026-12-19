@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Review"
+  short_description: "Review code for concrete, prioritized engineering risks"
+  default_prompt: "Use $brain-review to handle this work with its focused workflow."

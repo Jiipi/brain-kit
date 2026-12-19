@@ -1,0 +1,1142 @@
+{
+  "version": 1,
+  "coverage": {
+    "totalRepositories": 31,
+    "sourceRepositories": 30,
+    "implementationRepositories": 1,
+    "implementationRepo": "brain-kit"
+  },
+  "sources": [
+    {
+      "repo": "agents-main",
+      "role": "Skill/plugin and cross-host adapter",
+      "purpose": "Large agentic plugin marketplace generated for multiple coding hosts.",
+      "architecture": "Canonical Markdown skills/agents plus adapter and validation scripts for many host layouts.",
+      "entrypoints": [
+        "plugins",
+        "scripts",
+        ".claude-plugin/marketplace.json"
+      ],
+      "patterns": [
+        "canonical content with generated adapters",
+        "catalog validation",
+        "progressive skill loading"
+      ],
+      "limits": [
+        "very large catalog",
+        "host behavior differs despite shared Markdown"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adapt canonical-source and generated-host-output architecture.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "466cd92bc4396dfd2d72da86275e541efae0049e5746bf00d26f8e4d8b243638",
+      "files": 1160,
+      "bytes": 7737550,
+      "semanticFiles": 1143,
+      "classifications": {
+        "unique-source-test-config-or-doc": 1143,
+        "duplicate-content": 9,
+        "generated-lockfile": 2,
+        "fixture-or-snapshot": 6
+      }
+    },
+    {
+      "repo": "andrej-karpathy-skills-main",
+      "role": "Skill/plugin and cross-host adapter",
+      "purpose": "Small collection of Karpathy-inspired coding-agent guidelines.",
+      "architecture": "Instruction documents and a compact skill package.",
+      "entrypoints": [
+        "CLAUDE.md",
+        "README.md",
+        "skills"
+      ],
+      "patterns": [
+        "simple code bias",
+        "autonomy with verification",
+        "concise guidance"
+      ],
+      "limits": [
+        "no license detected",
+        "attribution-inspired heuristics rather than a runtime"
+      ],
+      "license": "No license detected",
+      "decision": "reject-code",
+      "rationale": "Use only independently derived general engineering principles.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "383cedf9095bfecdfa48022e25e4d4380c5275cdd4eb23d8934c26091f324fd6",
+      "files": 9,
+      "bytes": 37694,
+      "semanticFiles": 8,
+      "classifications": {
+        "unique-source-test-config-or-doc": 8,
+        "translated-variant": 1
+      }
+    },
+    {
+      "repo": "awesome-claude-skills-master",
+      "role": "Skill/plugin and cross-host adapter",
+      "purpose": "Community collection of Claude skills across many domains.",
+      "architecture": "Skill directories and documentation aggregated from multiple contributors.",
+      "entrypoints": [
+        "README.md",
+        "skills"
+      ],
+      "patterns": [
+        "skill discoverability",
+        "domain pack separation",
+        "reference assets"
+      ],
+      "limits": [
+        "no repository-wide license detected",
+        "quality and provenance vary by contribution"
+      ],
+      "license": "No repository-wide license detected",
+      "decision": "reject-code",
+      "rationale": "Catalog research only; no content copied.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "1353c67901ccb9f5bdb8df420043ce6db1b29c8ccad4561a5758c00b9c57a5ca",
+      "files": 1142,
+      "bytes": 11643785,
+      "semanticFiles": 1028,
+      "classifications": {
+        "unique-source-test-config-or-doc": 1028,
+        "binary-or-media": 56,
+        "duplicate-content": 58
+      }
+    },
+    {
+      "repo": "awesome-mcp-servers-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "Curated directory of MCP servers and ecosystem resources.",
+      "architecture": "Documentation catalog with translated README variants.",
+      "entrypoints": [
+        "README.md"
+      ],
+      "patterns": [
+        "integration discovery",
+        "capability categorization"
+      ],
+      "limits": [
+        "links and availability age quickly",
+        "catalog entries are not security reviews"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Use only for landscape comparison; official server docs control presets.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "8760cef33ef3877e1c662abfaf396a8fc3d2a6f06b837797a922e9b50af61389",
+      "files": 11,
+      "bytes": 2330060,
+      "semanticFiles": 5,
+      "classifications": {
+        "unique-source-test-config-or-doc": 5,
+        "translated-variant": 6
+      }
+    },
+    {
+      "repo": "caveman-main",
+      "role": "Context and codebase understanding",
+      "purpose": "Agent runtime platform with memory, browsing, proxying, evaluation, and multi-language SDKs.",
+      "architecture": "Large Go/TypeScript/Python monorepo with engine services, CLI, UI, SDKs, MCP, and plugins.",
+      "entrypoints": [
+        "cmd",
+        "engine",
+        "packages/cli",
+        "packages/sdk"
+      ],
+      "patterns": [
+        "provider boundaries",
+        "memory lifecycle",
+        "portable kit concepts"
+      ],
+      "limits": [
+        "large platform outside scope",
+        "engine-linked directories use BSL-1.1"
+      ],
+      "license": "Mixed MIT and BSL-1.1",
+      "decision": "reject-code",
+      "rationale": "Conceptual comparison only; no Caveman code or BSL implementation is copied.",
+      "version": {
+        "value": "2.0.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "b9267f7ca65335b44d1b0fabb6951bed4fd62791bb1b5fb1dbb6cfe9715f9225",
+      "files": 1329,
+      "bytes": 15136055,
+      "semanticFiles": 1115,
+      "classifications": {
+        "unique-source-test-config-or-doc": 1115,
+        "duplicate-content": 66,
+        "fixture-or-snapshot": 72,
+        "build-or-vendored-artifact": 3,
+        "binary-or-media": 66,
+        "generated-lockfile": 7
+      }
+    },
+    {
+      "repo": "cc-switch-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "Desktop manager for coding-agent providers, MCP servers, prompts, and configuration.",
+      "architecture": "Tauri/Rust desktop backend with a TypeScript frontend and provider adapters.",
+      "entrypoints": [
+        "src",
+        "src-tauri/src/main.rs",
+        "src-tauri/src/lib.rs"
+      ],
+      "patterns": [
+        "multi-host config awareness",
+        "backup before config mutation",
+        "provider profile management"
+      ],
+      "limits": [
+        "desktop dashboard outside scope",
+        "manages credentials and global config"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adapt backup/preservation discipline only; reject dashboard and provider switching.",
+      "version": {
+        "value": "3.19.2",
+        "source": "package.json"
+      },
+      "snapshotSha256": "cc903eba4ae635bd0cec8ece19ed218ba60e720e3b904f25f550272ca19a03de",
+      "files": 1175,
+      "bytes": 44074850,
+      "semanticFiles": 784,
+      "classifications": {
+        "unique-source-test-config-or-doc": 784,
+        "binary-or-media": 253,
+        "translated-variant": 125,
+        "generated-lockfile": 2,
+        "duplicate-content": 11
+      }
+    },
+    {
+      "repo": "claude-code-best-practice-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "Reference collection for Claude Code configuration, rules, hooks, commands, and workflows.",
+      "architecture": "Documentation-first examples and configuration snippets.",
+      "entrypoints": [
+        "README.md",
+        "CLAUDE.md",
+        "examples"
+      ],
+      "patterns": [
+        "instruction hierarchy",
+        "hook review",
+        "practical workflow checklists"
+      ],
+      "limits": [
+        "snapshot advice can become stale",
+        "examples vary in production rigor"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Use as a checklist; official host documentation remains authoritative.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "0960ef54a7038f17d460b28d4a3a243c860568749e48ba41c1c1f78a86b12800",
+      "files": 454,
+      "bytes": 77486607,
+      "semanticFiles": 140,
+      "classifications": {
+        "binary-or-media": 307,
+        "oversized-data": 2,
+        "unique-source-test-config-or-doc": 140,
+        "duplicate-content": 5
+      }
+    },
+    {
+      "repo": "claude-code-router-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "Route Claude Code model requests across providers and transformations.",
+      "architecture": "TypeScript monorepo with CLI, proxy server, provider adapters, transformers, and UI.",
+      "entrypoints": [
+        "packages/cli",
+        "packages/core",
+        "packages/web"
+      ],
+      "patterns": [
+        "provider adapter isolation",
+        "configuration validation",
+        "routing observability"
+      ],
+      "limits": [
+        "model gateway is explicitly outside Brain Kit scope",
+        "credential and provider complexity"
+      ],
+      "license": "MIT",
+      "decision": "reject",
+      "rationale": "Brain Kit deliberately uses the host runtime/model path and builds no gateway.",
+      "version": {
+        "value": "3.0.20",
+        "source": "package.json"
+      },
+      "snapshotSha256": "0e0c3775a055424f3030a81a22749fe009e9eeafede279c7902dd2d2b3602671",
+      "files": 761,
+      "bytes": 44763937,
+      "semanticFiles": 610,
+      "classifications": {
+        "unique-source-test-config-or-doc": 610,
+        "binary-or-media": 56,
+        "translated-variant": 52,
+        "duplicate-content": 39,
+        "generated-lockfile": 2,
+        "oversized-data": 1,
+        "fixture-or-snapshot": 1
+      }
+    },
+    {
+      "repo": "claude-hud-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "Claude Code status line showing context, tools, agents, and task progress.",
+      "architecture": "TypeScript plugin reading host session state and rendering a terminal HUD.",
+      "entrypoints": [
+        "src/index.ts",
+        "src/cli.ts",
+        "plugin"
+      ],
+      "patterns": [
+        "compact state summary",
+        "non-invasive observability"
+      ],
+      "limits": [
+        "Claude-specific UI",
+        "dashboard/statusline outside core scope"
+      ],
+      "license": "MIT",
+      "decision": "reject",
+      "rationale": "Keep CLI status textual and avoid building a dashboard.",
+      "version": {
+        "value": "0.7.1",
+        "source": "package.json"
+      },
+      "snapshotSha256": "72adf452b655238f7ecca2d8e8c4bed524d37a86ff1ba8c383dbd77ca4917ca1",
+      "files": 373,
+      "bytes": 2219885,
+      "semanticFiles": 123,
+      "classifications": {
+        "unique-source-test-config-or-doc": 123,
+        "binary-or-media": 2,
+        "build-or-vendored-artifact": 240,
+        "generated-lockfile": 1,
+        "translated-variant": 3,
+        "fixture-or-snapshot": 4
+      }
+    },
+    {
+      "repo": "claude-mem-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "Persistent memory and context compression for Claude Code sessions.",
+      "architecture": "Plugin hooks feed a TypeScript service, searchable storage, worker processes, and a local viewer.",
+      "entrypoints": [
+        "src/cli.ts",
+        "src/services",
+        "plugin/hooks"
+      ],
+      "patterns": [
+        "lifecycle capture",
+        "compact catalog before retrieval",
+        "session restoration"
+      ],
+      "limits": [
+        "large runtime and storage stack",
+        "Claude-oriented",
+        "raw session capture conflicts with Brain Kit privacy goals"
+      ],
+      "license": "Apache-2.0",
+      "decision": "adapt",
+      "rationale": "Adapt catalog and retrieval ideas; reject transcript capture and runtime dependencies.",
+      "version": {
+        "value": "13.15.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "1ff969277411991de8a2ad21f1640868838edc1d11e5fd2f7dbee8478b53b16b",
+      "files": 951,
+      "bytes": 22443525,
+      "semanticFiles": 879,
+      "classifications": {
+        "unique-source-test-config-or-doc": 879,
+        "duplicate-content": 17,
+        "binary-or-media": 27,
+        "translated-variant": 21,
+        "fixture-or-snapshot": 2,
+        "generated-lockfile": 2,
+        "oversized-data": 2,
+        "build-or-vendored-artifact": 1
+      }
+    },
+    {
+      "repo": "claude-plugins-official-main",
+      "role": "Skill/plugin and cross-host adapter",
+      "purpose": "Official directory of Claude Code plugin examples and integrations.",
+      "architecture": "Marketplace metadata with plugin-local commands, skills, agents, hooks, and MCP descriptors.",
+      "entrypoints": [
+        ".claude-plugin/marketplace.json",
+        "plugins"
+      ],
+      "patterns": [
+        "plugin trust boundary",
+        "local manifests",
+        "opt-in integrations"
+      ],
+      "limits": [
+        "Claude-specific",
+        "third-party plugin dependencies need separate trust review"
+      ],
+      "license": "Apache-2.0",
+      "decision": "adapt",
+      "rationale": "Adapt trust and modular packaging concepts; Brain Kit remains standalone.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "4c432597a56b9f8a008e2c6e22c10a1b3bf82c62e854775ab9f80397095d0507",
+      "files": 443,
+      "bytes": 5666034,
+      "semanticFiles": 382,
+      "classifications": {
+        "unique-source-test-config-or-doc": 382,
+        "generated-lockfile": 4,
+        "duplicate-content": 52,
+        "binary-or-media": 5
+      }
+    },
+    {
+      "repo": "codegraph-main",
+      "role": "Context and codebase understanding",
+      "purpose": "Local semantic code graph and agent-facing code intelligence.",
+      "architecture": "TypeScript CLI/indexer with language parsing, graph storage, queries, and integrations.",
+      "entrypoints": [
+        "src/cli",
+        "src/index.ts",
+        "src/mcp"
+      ],
+      "patterns": [
+        "query-before-loading",
+        "local index",
+        "symbol and dependency graph"
+      ],
+      "limits": [
+        "index setup and freshness",
+        "runtime dependencies",
+        "language coverage varies"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Detect and guide existing CodeGraph usage only; do not embed it.",
+      "version": {
+        "value": "1.5.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "638c4e6fe5cd506c525c495b2959b206a61c1b9121df8d8e4954ccdc26b4f019",
+      "files": 809,
+      "bytes": 144014194,
+      "semanticFiles": 607,
+      "classifications": {
+        "unique-source-test-config-or-doc": 607,
+        "fixture-or-snapshot": 119,
+        "binary-or-media": 68,
+        "generated-lockfile": 5,
+        "oversized-data": 3,
+        "duplicate-content": 7
+      }
+    },
+    {
+      "repo": "codex-plugin-cc-main",
+      "role": "Skill/plugin and cross-host adapter",
+      "purpose": "Invoke Codex workflows from Claude Code through a plugin.",
+      "architecture": "Claude plugin metadata, commands, hooks, and TypeScript bridge scripts.",
+      "entrypoints": [
+        ".claude-plugin/plugin.json",
+        "src",
+        "hooks"
+      ],
+      "patterns": [
+        "cross-host boundary",
+        "explicit delegation contracts",
+        "host capability checks"
+      ],
+      "limits": [
+        "solves host-to-host invocation rather than shared local instructions",
+        "requires installed Codex"
+      ],
+      "license": "Apache-2.0",
+      "decision": "adapt",
+      "rationale": "Use compatibility lessons; do not make Brain Kit a host router.",
+      "version": {
+        "value": "1.0.6",
+        "source": "package.json"
+      },
+      "snapshotSha256": "1b66125069336374492ee617178f4a903f375e35638620ca68ffaca600feba22",
+      "files": 63,
+      "bytes": 383220,
+      "semanticFiles": 60,
+      "classifications": {
+        "unique-source-test-config-or-doc": 60,
+        "generated-lockfile": 1,
+        "duplicate-content": 2
+      }
+    },
+    {
+      "repo": "ECC-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "Cross-harness agent operating conventions, skills, hooks, rules, and installers.",
+      "architecture": "Large catalog with shared source and host-specific adapters, scripts, tests, and translated docs.",
+      "entrypoints": [
+        "skills",
+        "hooks",
+        "scripts",
+        "adapters"
+      ],
+      "patterns": [
+        "cross-host canonical source",
+        "validation",
+        "modular domain packs",
+        "event-specific hook catalog"
+      ],
+      "limits": [
+        "very broad context surface",
+        "many translated/duplicated documents"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adapt source-of-truth and adapter validation ideas while keeping a much smaller core.",
+      "version": {
+        "value": "2.2.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "223c7434da228220d262a0f1da79c199bc12af813ea38d183da3bd897e10394a",
+      "files": 3466,
+      "bytes": 51203062,
+      "semanticFiles": 1983,
+      "classifications": {
+        "unique-source-test-config-or-doc": 1983,
+        "translated-variant": 1398,
+        "duplicate-content": 24,
+        "generated-lockfile": 4,
+        "binary-or-media": 51,
+        "fixture-or-snapshot": 6
+      }
+    },
+    {
+      "repo": "firecrawl-mcp-server-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "MCP server for web search, scraping, extraction, and research workflows.",
+      "architecture": "TypeScript MCP server with tool registrations, clients, schemas, and tests.",
+      "entrypoints": [
+        "src/index.ts",
+        "src/tools",
+        "src/lib"
+      ],
+      "patterns": [
+        "tool schemas",
+        "environment-only credentials",
+        "cloud/self-hosted separation"
+      ],
+      "limits": [
+        "network/API service required",
+        "external data handling and cost"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Disabled preset guidance; no dependency or credential storage.",
+      "version": {
+        "value": "3.24.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "400c26020bffc79438667bdd70941a21ae16d8b84212fac843cbad9fe230d285",
+      "files": 86,
+      "bytes": 6793117,
+      "semanticFiles": 40,
+      "classifications": {
+        "unique-source-test-config-or-doc": 40,
+        "duplicate-content": 42,
+        "binary-or-media": 3,
+        "generated-lockfile": 1
+      }
+    },
+    {
+      "repo": "github-mcp-server-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "Official GitHub MCP server exposing repository and collaboration tools.",
+      "architecture": "Go server with toolsets, transports, GitHub clients, authorization, and tests.",
+      "entrypoints": [
+        "cmd/github-mcp-server/main.go",
+        "pkg",
+        "internal"
+      ],
+      "patterns": [
+        "explicit toolsets",
+        "least-privilege auth",
+        "read-only mode"
+      ],
+      "limits": [
+        "network and GitHub token required",
+        "large external tool surface"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Offer a disabled integration preset and environment-secret guidance only.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "2a7fa4d85b7d582674cc21ca9d0414ab487fe9c58f442ce20e3a9fb32d7cb272",
+      "files": 541,
+      "bytes": 4477980,
+      "semanticFiles": 352,
+      "classifications": {
+        "unique-source-test-config-or-doc": 352,
+        "generated-lockfile": 2,
+        "fixture-or-snapshot": 116,
+        "binary-or-media": 62,
+        "duplicate-content": 9
+      }
+    },
+    {
+      "repo": "graphify-8",
+      "role": "Context and codebase understanding",
+      "purpose": "Build and query knowledge graphs from source repositories.",
+      "architecture": "Python package with parsers, graph backends, CLI, MCP surface, and tests.",
+      "entrypoints": [
+        "graphify",
+        "pyproject.toml",
+        "tests"
+      ],
+      "patterns": [
+        "graph-backed exploration",
+        "incremental indexing",
+        "MCP query boundary"
+      ],
+      "limits": [
+        "external graph/runtime setup",
+        "too heavy for dependency-free core"
+      ],
+      "license": "Apache-2.0 and MIT components",
+      "decision": "adapt",
+      "rationale": "Optional detection and guidance only.",
+      "version": {
+        "value": "0.9.42",
+        "source": "pyproject.toml"
+      },
+      "snapshotSha256": "471e2c1afa6ba01fca9f8bc8e0e2999803414fafa446d0f5eba4cc6715a1b053",
+      "files": 800,
+      "bytes": 15633041,
+      "semanticFiles": 410,
+      "classifications": {
+        "unique-source-test-config-or-doc": 410,
+        "binary-or-media": 5,
+        "translated-variant": 11,
+        "duplicate-content": 264,
+        "fixture-or-snapshot": 109,
+        "generated-lockfile": 1
+      }
+    },
+    {
+      "repo": "gstack-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "End-to-end product engineering workflow skills plus a browser utility.",
+      "architecture": "Skill suite, installer, and a compiled browser/QA service.",
+      "entrypoints": [
+        "bin/gstack",
+        "skills",
+        "src"
+      ],
+      "patterns": [
+        "role-specific review passes",
+        "browser evidence",
+        "release readiness checks",
+        "durable decision lifecycle",
+        "session artifact recovery"
+      ],
+      "limits": [
+        "large opinionated suite",
+        "bundled browser runtime is outside core scope"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Use selected workflow and browser-QA concepts in optional packs.",
+      "version": {
+        "value": "1.62.0.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "e4f35fbd2f2b261454f68b09653de14630b3aeeb46ace7b223325f58a1239af5",
+      "files": 1183,
+      "bytes": 56070730,
+      "semanticFiles": 1095,
+      "classifications": {
+        "unique-source-test-config-or-doc": 1095,
+        "fixture-or-snapshot": 64,
+        "duplicate-content": 8,
+        "generated-lockfile": 2,
+        "build-or-vendored-artifact": 3,
+        "binary-or-media": 11
+      }
+    },
+    {
+      "repo": "learn-claude-code-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "Educational progression from a minimal tool loop to planning, subagents, context compaction, skills, and task tracking.",
+      "architecture": "Small Python agents organized as numbered stages, each adding one harness capability.",
+      "entrypoints": [
+        "agents/s01_agent_loop.py",
+        "agents/s15_reliable_agent.py",
+        "agents/s17_code_search.py"
+      ],
+      "patterns": [
+        "minimal inspect-act-observe loop",
+        "explicit tool contracts",
+        "bounded context recovery",
+        "single-active-step task tracking"
+      ],
+      "limits": [
+        "teaching implementation, not a portable host adapter",
+        "Python-specific examples"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adapt the loop and reliability concepts in new TypeScript; copy no implementation.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "ee5fa0ad72a5f6ad1bde06f12e397c1f263e7d1df2a845615fc782f50b270a4d",
+      "files": 411,
+      "bytes": 4242489,
+      "semanticFiles": 194,
+      "classifications": {
+        "unique-source-test-config-or-doc": 194,
+        "translated-variant": 62,
+        "binary-or-media": 80,
+        "generated-lockfile": 1,
+        "duplicate-content": 74
+      }
+    },
+    {
+      "repo": "multica-main",
+      "role": "Orchestration/UI/domain packs",
+      "purpose": "Platform for running and managing coding agents, skills, workspaces, and remote workflows.",
+      "architecture": "Large TypeScript monorepo with server, web/mobile apps, agent runtimes, database, and integrations.",
+      "entrypoints": [
+        "apps",
+        "packages",
+        "package.json"
+      ],
+      "patterns": [
+        "workspace lifecycle",
+        "skill registry",
+        "agent task state"
+      ],
+      "limits": [
+        "platform/dashboard far beyond scope",
+        "custom Apache-derived license adds conditions"
+      ],
+      "license": "Custom Apache-2.0-derived license with additional conditions",
+      "decision": "reject-code",
+      "rationale": "Conceptual comparison only; no Multica code or text copied.",
+      "version": {
+        "value": "0.2.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "b8ac6b99b7a07bff500c1ee399a4b3badf0f6fea439ff13e16cb46e9b0daf484",
+      "files": 4619,
+      "bytes": 62034449,
+      "semanticFiles": 4295,
+      "classifications": {
+        "unique-source-test-config-or-doc": 4295,
+        "build-or-vendored-artifact": 1,
+        "binary-or-media": 86,
+        "duplicate-content": 9,
+        "translated-variant": 218,
+        "generated-lockfile": 2,
+        "cryptographic-artifact": 2,
+        "fixture-or-snapshot": 6
+      }
+    },
+    {
+      "repo": "planning-with-files-master",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "Persist plans, findings, and progress in repository files for long tasks.",
+      "architecture": "A skill, hooks, templates, and helper scripts centered on three working files.",
+      "entrypoints": [
+        "skills/planning-with-files/SKILL.md",
+        "hooks",
+        "scripts"
+      ],
+      "patterns": [
+        "durable task checkpoints",
+        "plan/findings/progress separation",
+        "post-compaction recovery",
+        "structured progress summaries",
+        "untrusted plan-data framing"
+      ],
+      "limits": [
+        "file ceremony is heavy for small tasks",
+        "Claude-specific packaging"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Use durable task state and bounded recovery without forcing three files.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "680ef3f4e8405cfe4ec2d30b1bee1e7e517c345ed7894887338d1e4a7aac9d85",
+      "files": 606,
+      "bytes": 14175617,
+      "semanticFiles": 266,
+      "classifications": {
+        "unique-source-test-config-or-doc": 266,
+        "duplicate-content": 300,
+        "generated-lockfile": 1,
+        "translated-variant": 30,
+        "binary-or-media": 9
+      }
+    },
+    {
+      "repo": "playwright-mcp-main",
+      "role": "Tool/MCP/integration",
+      "purpose": "Browser automation through MCP using structured accessibility snapshots.",
+      "architecture": "Node MCP server wrapping Playwright browser tools and configuration.",
+      "entrypoints": [
+        "cli.js",
+        "index.js",
+        "package.json"
+      ],
+      "patterns": [
+        "accessibility-first browser state",
+        "structured browser actions",
+        "local QA"
+      ],
+      "limits": [
+        "browser install and runtime required",
+        "state-changing web actions need approval"
+      ],
+      "license": "Apache-2.0",
+      "decision": "adapt",
+      "rationale": "Guide optional browser QA; core stays browser-free.",
+      "version": {
+        "value": "0.0.79",
+        "source": "package.json"
+      },
+      "snapshotSha256": "9632244f4dcf3e74e7299814c603f646925b3c6e064a0ec8d7bb9ff5a6348012",
+      "files": 34,
+      "bytes": 200930,
+      "semanticFiles": 31,
+      "classifications": {
+        "unique-source-test-config-or-doc": 31,
+        "generated-lockfile": 1,
+        "cryptographic-artifact": 2
+      }
+    },
+    {
+      "repo": "ponytail-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "A minimalism-oriented agent plugin and skills package.",
+      "architecture": "TypeScript plugin plus workflow skills for planning, review, and simplification.",
+      "entrypoints": [
+        "src/index.ts",
+        "skills"
+      ],
+      "patterns": [
+        "delete-first simplification",
+        "small-change bias",
+        "senior review heuristics"
+      ],
+      "limits": [
+        "OpenCode and plugin assumptions",
+        "style is intentionally opinionated"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adapt minimal-change and simplification heuristics.",
+      "version": {
+        "value": "4.9.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "ee6f8fd124f9730b8756e333d54bd3932617c36808ee7c2d070952421328f7a5",
+      "files": 159,
+      "bytes": 1636232,
+      "semanticFiles": 142,
+      "classifications": {
+        "unique-source-test-config-or-doc": 142,
+        "duplicate-content": 4,
+        "binary-or-media": 11,
+        "translated-variant": 2
+      }
+    },
+    {
+      "repo": "repomix-main",
+      "role": "Context and codebase understanding",
+      "purpose": "Pack selected repository content into an AI-consumable artifact.",
+      "architecture": "TypeScript CLI and library with file selection, security checks, formatters, and tests.",
+      "entrypoints": [
+        "src/cli/cliRun.ts",
+        "src/index.ts",
+        "src/core"
+      ],
+      "patterns": [
+        "bounded repository packing",
+        "ignore/security filters",
+        "deterministic output"
+      ],
+      "limits": [
+        "packed context can be large or stale",
+        "content transmission needs explicit review"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Guide opt-in use in context-intelligence; never pack automatically.",
+      "version": {
+        "value": "1.18.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "0296ef2133eb391f52d7a45f5b4b682d6d114b9c4354e1b02f812e38b4b7ec61",
+      "files": 1182,
+      "bytes": 9170732,
+      "semanticFiles": 816,
+      "classifications": {
+        "unique-source-test-config-or-doc": 816,
+        "duplicate-content": 31,
+        "binary-or-media": 23,
+        "generated-lockfile": 6,
+        "translated-variant": 286,
+        "fixture-or-snapshot": 19,
+        "build-or-vendored-artifact": 1
+      }
+    },
+    {
+      "repo": "skills-main",
+      "role": "Skill/plugin and cross-host adapter",
+      "purpose": "Anthropic skill examples and document/media workflows.",
+      "architecture": "Independent skill directories with instructions, scripts, references, assets, and tests.",
+      "entrypoints": [
+        "skills/*/SKILL.md"
+      ],
+      "patterns": [
+        "progressive disclosure",
+        "skill-local references",
+        "artifact verification"
+      ],
+      "limits": [
+        "repository-wide license not declared in snapshot",
+        "domain skills exceed Brain Kit scope"
+      ],
+      "license": "No repository-wide license detected",
+      "decision": "reject-code",
+      "rationale": "Use only the public skill-structure concept; copy no content.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "ecb341c1e876ec77abbd4f222c298dfa4f90df1c76fd0d1e3055a7e02d8b24fe",
+      "files": 412,
+      "bytes": 10711482,
+      "semanticFiles": 121,
+      "classifications": {
+        "unique-source-test-config-or-doc": 121,
+        "duplicate-content": 291
+      }
+    },
+    {
+      "repo": "superpowers-main",
+      "role": "Agent loop, workflow, memory",
+      "purpose": "Composable engineering methodology skills for agents.",
+      "architecture": "Bootstrap instructions route work into narrowly scoped workflow skills and hooks.",
+      "entrypoints": [
+        "skills",
+        "hooks",
+        "lib/skills-core.js"
+      ],
+      "patterns": [
+        "progressive disclosure",
+        "verification before completion",
+        "workflow routing",
+        "bounded task briefs"
+      ],
+      "limits": [
+        "opinionated mandatory flows",
+        "host bootstrap assumptions"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adopt progressive disclosure and evidence discipline in independently written skills.",
+      "version": {
+        "value": "6.3.0",
+        "source": "package.json"
+      },
+      "snapshotSha256": "86c64d2bec9ff78e1f54f7712b10209211b50138442a2f2354d356c78d5ca01d",
+      "files": 195,
+      "bytes": 1711859,
+      "semanticFiles": 191,
+      "classifications": {
+        "unique-source-test-config-or-doc": 191,
+        "binary-or-media": 2,
+        "generated-lockfile": 1,
+        "duplicate-content": 1
+      }
+    },
+    {
+      "repo": "system-prompts-and-models-of-ai-tools-main",
+      "role": "Orchestration/UI/domain packs",
+      "purpose": "Collection of system prompts and model/tool material from many AI products.",
+      "architecture": "Documentation and prompt snapshots grouped by vendor/product.",
+      "entrypoints": [
+        "README.md",
+        "prompts"
+      ],
+      "patterns": [
+        "comparative prompt taxonomy"
+      ],
+      "limits": [
+        "GPL-3.0",
+        "provenance and freshness vary",
+        "prompt copying risks license and product mimicry"
+      ],
+      "license": "GPL-3.0",
+      "decision": "reject-code",
+      "rationale": "No prompt text copied; only high-level comparison informed clean-room requirements.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "a77308eb122151f6bf29cb612245a75ee23dae95041c234a8ed069a72f55c181",
+      "files": 111,
+      "bytes": 2441318,
+      "semanticFiles": 107,
+      "classifications": {
+        "unique-source-test-config-or-doc": 107,
+        "binary-or-media": 4
+      }
+    },
+    {
+      "repo": "taste-skill-main",
+      "role": "Orchestration/UI/domain packs",
+      "purpose": "Opinionated frontend design guidance intended to avoid generic generated interfaces.",
+      "architecture": "A focused design skill with references and visual assets.",
+      "entrypoints": [
+        "SKILL.md",
+        "references"
+      ],
+      "patterns": [
+        "design critique",
+        "anti-pattern catalog",
+        "visual intent before implementation"
+      ],
+      "limits": [
+        "subjective aesthetic defaults",
+        "not a browser verification system"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Use limited design-quality prompts in the optional web-ui pack.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "3b93769e9b1497283f59accd8e5bc5eb2142ba61a35608959cacbcb11257ae0f",
+      "files": 58,
+      "bytes": 1705785,
+      "semanticFiles": 39,
+      "classifications": {
+        "unique-source-test-config-or-doc": 39,
+        "duplicate-content": 1,
+        "binary-or-media": 18
+      }
+    },
+    {
+      "repo": "ui-ux-pro-max-skill-main",
+      "role": "Orchestration/UI/domain packs",
+      "purpose": "UI/UX design-system guidance, searchable style data, and stack-specific recommendations.",
+      "architecture": "Skill instructions, scripts, datasets, templates, and multi-host installers.",
+      "entrypoints": [
+        "SKILL.md",
+        "scripts",
+        "data",
+        "stack"
+      ],
+      "patterns": [
+        "design token selection",
+        "accessibility checklist",
+        "stack-aware guidance"
+      ],
+      "limits": [
+        "large generated/reference datasets",
+        "prescriptive recommendations need product context"
+      ],
+      "license": "MIT",
+      "decision": "adapt",
+      "rationale": "Adapt accessibility and browser-QA checklists; do not embed datasets.",
+      "version": {
+        "value": "snapshot (no release version detected)",
+        "source": "content inspection"
+      },
+      "snapshotSha256": "12b592e75170fcd19ad172f4339fd95d854d1f69d6a758492c97bcf48cbf56d2",
+      "files": 662,
+      "bytes": 21541211,
+      "semanticFiles": 289,
+      "classifications": {
+        "unique-source-test-config-or-doc": 289,
+        "duplicate-content": 348,
+        "binary-or-media": 8,
+        "fixture-or-snapshot": 13,
+        "generated-lockfile": 3,
+        "translated-variant": 1
+      }
+    },
+    {
+      "repo": "vibe-kanban-main",
+      "role": "Orchestration/UI/domain packs",
+      "purpose": "Kanban-style orchestration and workspace UI for coding-agent tasks.",
+      "architecture": "Rust backend/workspace with TypeScript web packages, remote components, and integrations.",
+      "entrypoints": [
+        "crates/server",
+        "packages/local-web",
+        "packages"
+      ],
+      "patterns": [
+        "task lifecycle visibility",
+        "workspace isolation",
+        "reviewable state transitions"
+      ],
+      "limits": [
+        "UI/orchestration platform outside scope",
+        "substantial runtime and database surface"
+      ],
+      "license": "Apache-2.0",
+      "decision": "adapt",
+      "rationale": "Adapt explicit task-state concepts without UI or server.",
+      "version": {
+        "value": "0.1.44",
+        "source": "package.json"
+      },
+      "snapshotSha256": "262be3e2fb86ba2386218f8f9fd22c70034a1ceae798c709ac49e988aecd98f7",
+      "files": 2203,
+      "bytes": 81347885,
+      "semanticFiles": 1816,
+      "classifications": {
+        "unique-source-test-config-or-doc": 1816,
+        "binary-or-media": 324,
+        "generated-lockfile": 5,
+        "duplicate-content": 34,
+        "translated-variant": 24
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.brain/bin/brain.mjs",
+              "hook",
+              "SessionStart",
+              "--host",
+              "claude"
+            ],
+            "timeout": 5,
+            "statusMessage": "Loading Brain Kit context"
+          }
+        ],
+        "matcher": "startup|resume|clear|compact|fork"
+      }
+    ],
+    "PostCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.brain/bin/brain.mjs",
+              "hook",
+              "PostCompact",
+              "--host",
+              "claude"
+            ],
+            "timeout": 5,
+            "statusMessage": "Loading Brain Kit context"
+          }
+        ],
+        "matcher": "manual|auto"
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.brain/bin/brain.mjs",
+              "hook",
+              "PreToolUse",
+              "--host",
+              "claude"
+            ],
+            "timeout": 5,
+            "statusMessage": "Applying Brain Kit guardrail"
+          }
+        ],
+        "matcher": ".*"
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node",
+            "args": [
+              "${CLAUDE_PROJECT_DIR}/.brain/bin/brain.mjs",
+              "hook",
+              "Stop",
+              "--host",
+              "claude"
+            ],
+            "timeout": 10,
+            "statusMessage": "Applying Brain Kit guardrail"
+          }
+        ]
+      }
+    ]
+  }
+}

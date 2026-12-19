@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brain Security"
+  short_description: "Threat-model and audit code in report-only mode"
+  default_prompt: "Use $brain-security to handle this work with its focused workflow."

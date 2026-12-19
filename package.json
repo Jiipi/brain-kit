@@ -1,0 +1,31 @@
+{
+  "name": "portable-agent-brain-kit",
+  "version": "0.7.0",
+  "description": "Local-first portable agent brain for Codex, Claude Code, and Antigravity",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "brain-kit": "bin/brain-kit.mjs"
+  },
+  "files": [
+    "bin/brain-kit.mjs",
+    "dist/portable/.brain"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/build-portable.mjs",
+    "setup": "node bin/brain-kit.mjs setup",
+    "test": "npm run build && node scripts/audit-core.test.mjs && node dist/tests/all.test.js",
+    "test:unit": "npm run build && node dist/tests/unit-only.test.js",
+    "audit:sources": "node scripts/audit-sources.mjs",
+    "audit:sources:check": "node scripts/audit-sources.mjs --check",
+    "hash:portable": "node scripts/hash-portable.mjs",
+    "validate:skills": "node scripts/validate-skills.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
